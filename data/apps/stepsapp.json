@@ -1,0 +1,55 @@
+{
+  "slug": "stepsapp",
+  "name": "StepsApp",
+  "tagline": "Fast, colorful pedometer and daily walking ring tracker with an explicit one-time Pro option.",
+  "summary": "StepsApp reads Apple Health motion data to deliver clear daily, weekly, and monthly step charts, wheelchair tracking, and Live Activities. Unlock Pro once instead of paying a recurring fitness fee.",
+  "skipIf": "You want GPS trail navigation or structured marathon training plans.",
+  "category": "health",
+  "tags": [
+    "steps",
+    "walking",
+    "pedometer",
+    "healthkit"
+  ],
+  "platforms": [
+    "ios",
+    "ipados",
+    "watchos",
+    "android"
+  ],
+  "pricing": {
+    "model": "lifetime-option",
+    "label": "Free · Lifetime option",
+    "upfrontPrice": 0,
+    "lifetimePrice": 29.99,
+    "subscriptionPrice": "Annual plan optional",
+    "notes": "Strong free step counter; StepsApp Pro offers a one-time Lifetime unlock for full analytics, custom themes, and unlimited history."
+  },
+  "developer": "StepsApp GmbH",
+  "website": "https://steps.app/",
+  "maintainerApp": false,
+  "stores": {
+    "apple": {
+      "id": "1037595083",
+      "bundleId": "com.gunthermarktl.stepapp",
+      "url": "https://apps.apple.com/us/app/stepsapp-pedometer/id1037595083",
+      "kind": "software",
+      "storePrice": 0,
+      "formattedPrice": "Free",
+      "rating": 4.81,
+      "ratingCount": 308002,
+      "version": "8.16.3",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4d/a7/47/4da7479b-dd21-2a95-966e-acb756ad0514/AppIconNew-0-0-1x_U007ephone-0-1-0-sRGB-0-85-220.png/256x256bb.jpg",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f8/f2/64/f8f2645a-f5b6-9c29-6e42-6b28783755a1/2259ae29-c352-4f85-87ff-2599f6490dd1_0_APP_IPHONE_55_0.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9a/69/cc/9a69cc0d-2126-bea8-d355-c8ddb847488b/3fb04dc2-bcb4-4a4d-8001-c7f8172fbdbd_2_APP_IPHONE_55_2.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5f/e4/f1/5fe4f1a0-3b1d-b532-2395-48be629f3d0d/7c337287-2418-4129-b3d1-7aa2b4e1ca2f_1_APP_IPHONE_55_1.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/db/2c/68/db2c682d-1567-ea6d-7e89-5cd9da01f19e/7f2c6ff9-cb33-46cc-abaf-434793b5cdd7_3_APP_IPHONE_55_3.png/392x696bb.png"
+      ]
+    },
+    "googlePlay": null,
+    "directUrl": null
+  },
+  "addedAt": "2026-12-08",
+  "verifiedAt": "2026-12-08"
+}

@@ -1,0 +1,55 @@
+{
+  "slug": "be-focused-pro",
+  "name": "Be Focused Pro",
+  "tagline": "Classic Pomodoro timer with task intervals, CSV export, and iCloud sync paid once.",
+  "summary": "Be Focused Pro pairs customizable work and break intervals with simple per-task progress tracking and daily goal reports across Apple devices. Pay once upfront instead of renting a timer every month.",
+  "skipIf": "You want gamified virtual forests, ambient audio mixers, or hard app-blocking via Screen Time.",
+  "category": "focus",
+  "tags": [
+    "pomodoro",
+    "timers",
+    "icloud",
+    "productivity"
+  ],
+  "platforms": [
+    "ios",
+    "ipados",
+    "macos",
+    "watchos"
+  ],
+  "pricing": {
+    "model": "pay-once",
+    "label": "$19.99 one-time",
+    "upfrontPrice": 19.99,
+    "lifetimePrice": 19.99,
+    "subscriptionPrice": null,
+    "notes": "One-time upfront purchase with no recurring subscription fees and no ads."
+  },
+  "developer": "Denys Ievenko",
+  "website": "https://xwavesoft.com/be-focused-pro-for-iphone-ipad-mac-os-x.html",
+  "maintainerApp": false,
+  "stores": {
+    "apple": {
+      "id": "953426154",
+      "bundleId": "com.xwavesoft.pomodoro",
+      "url": "https://apps.apple.com/us/app/be-focused-pro-focus-timer/id953426154",
+      "kind": "software",
+      "storePrice": 19.99,
+      "formattedPrice": "$19.99",
+      "rating": 4.64,
+      "ratingCount": 2979,
+      "version": "2.8",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ed/6b/a5/ed6ba540-2f46-cdfe-56a1-966890d2ead0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/256x256bb.jpg",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1f/58/03/1f580366-2bdd-baf2-233f-57fce6fcf085/1.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f4/76/66/f47666c5-bfa2-8bc6-ac0e-e08dd3f8c266/2.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c3/2f/e7/c32fe76e-3f33-e155-e57f-f87383bb53f0/3.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/46/c4/5b/46c45b39-1c35-00cf-51ca-efae896d32c4/4.png/320x480bb.jpg"
+      ]
+    },
+    "googlePlay": null,
+    "directUrl": null
+  },
+  "addedAt": "2026-12-08",
+  "verifiedAt": "2026-12-08"
+}

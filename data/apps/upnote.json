@@ -1,0 +1,56 @@
+{
+  "slug": "upnote",
+  "name": "UpNote",
+  "tagline": "Fast, clean cross-platform notebook with a single affordable lifetime unlock.",
+  "summary": "UpNote blends Apple Notes speed with nested notebooks, Markdown shortcuts, code blocks, and reliable sync across Apple and desktop platforms. Unlike most Evernote replacements, it still offers a permanent one-time lifetime upgrade.",
+  "skipIf": "You require open-source end-to-end encryption or local plain-text folder storage.",
+  "category": "productivity",
+  "tags": [
+    "notes",
+    "notebooks",
+    "cross-platform",
+    "sync"
+  ],
+  "platforms": [
+    "ios",
+    "ipados",
+    "macos",
+    "android",
+    "windows"
+  ],
+  "pricing": {
+    "model": "lifetime-option",
+    "label": "Free · $39.99 lifetime",
+    "upfrontPrice": 0,
+    "lifetimePrice": 39.99,
+    "subscriptionPrice": "$1.99/mo optional",
+    "notes": "Free up to 50 notes; unlock unlimited notes and sync forever with a one-time lifetime purchase (~$39.99) instead of subscribing."
+  },
+  "developer": "UpNote Pte. Ltd.",
+  "website": "https://getupnote.com/",
+  "maintainerApp": false,
+  "stores": {
+    "apple": {
+      "id": "1389634515",
+      "bundleId": "com.getupnote.ios",
+      "url": "https://apps.apple.com/us/app/upnote-notes-diary-journal/id1389634515",
+      "kind": "software",
+      "storePrice": 0,
+      "formattedPrice": "Free",
+      "rating": 4.69,
+      "ratingCount": 1076,
+      "version": "9.22.11",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f1/0c/70/f10c70e2-1b0e-6be8-acca-7187fcb8e4ae/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/256x256bb.jpg",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/74/37/2e/74372eae-d2b0-8550-25e2-4a93457565ff/d0ddf798-add0-4bfe-879c-357f97af258f_iphone-1-min.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/17/b9/be/17b9be84-3054-02a0-96b7-7f4f847a3638/89419369-3352-49c0-a176-33e52d6305c0_iphone-2-min.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9d/d3/14/9dd314ad-c864-1ff7-33c3-459f95795dec/35485d05-942f-48a9-b42a-ba13381f1dd9_iphone-3-min.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5f/f3/c4/5ff3c476-6ff2-ea86-e977-8c0e6e3f1b84/ddce7622-3ae7-472d-bb9f-5867eea772fb_iphone-4-min.png/392x696bb.png"
+      ]
+    },
+    "googlePlay": null,
+    "directUrl": null
+  },
+  "addedAt": "2026-12-08",
+  "verifiedAt": "2026-12-08"
+}

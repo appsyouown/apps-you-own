@@ -1,0 +1,54 @@
+{
+  "slug": "ia-writer",
+  "name": "iA Writer",
+  "tagline": "Distraction-free Markdown writing studio with Focus Mode and syntax highlighting.",
+  "summary": "iA Writer strips writing back to clean typography, Focus Mode sentence dimming, style checks, and plain-text files synced over iCloud. Pay once upfront and keep your manuscripts in standard files you can open anywhere.",
+  "skipIf": "You need heavy page layout tools, academic citation managers, or collaborative commenting.",
+  "category": "productivity",
+  "tags": [
+    "writing",
+    "markdown",
+    "plain-text",
+    "icloud"
+  ],
+  "platforms": [
+    "ios",
+    "ipados",
+    "macos"
+  ],
+  "pricing": {
+    "model": "pay-once",
+    "label": "$19.99 one-time",
+    "upfrontPrice": 19.99,
+    "lifetimePrice": 19.99,
+    "subscriptionPrice": null,
+    "notes": "Single upfront App Store purchase for iOS and iPadOS (separate one-time license for macOS). Zero recurring fees."
+  },
+  "developer": "Information Architects AG",
+  "website": "https://ia.net/writer",
+  "maintainerApp": false,
+  "stores": {
+    "apple": {
+      "id": "775737172",
+      "bundleId": "pro.writer",
+      "url": "https://apps.apple.com/us/app/ia-writer-markdown-editor/id775737172",
+      "kind": "software",
+      "storePrice": 19.99,
+      "formattedPrice": "$19.99",
+      "rating": 4.56,
+      "ratingCount": 1573,
+      "version": "8.2.4",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9d/ce/15/9dce152b-ea77-58e1-2df1-38966f390115/Writer-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/256x256bb.jpg",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b7/32/47/b73247fe-c630-d58c-f731-30cde2fd865b/iPhone__U00286.9-inch_U0029_01.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/53/42/ea/5342eab9-135b-a1ee-7c89-d2506dc9cd4b/iPhone__U00286.9-inch_U0029_02.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/40/43/ff/4043ffe6-954e-f534-d218-dc5f411918aa/iPhone__U00286.9-inch_U0029_03.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/58/64/65/58646569-284f-bbe8-b55c-bc61c5435789/iPhone__U00286.9-inch_U0029_04.png/320x480bb.jpg"
+      ]
+    },
+    "googlePlay": null,
+    "directUrl": null
+  },
+  "addedAt": "2026-12-08",
+  "verifiedAt": "2026-12-08"
+}

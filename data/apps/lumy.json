@@ -1,0 +1,55 @@
+{
+  "slug": "lumy",
+  "name": "Lumy",
+  "tagline": "Golden hour, blue hour, sun azimuth, and moonrise planner for photographers and filmmakers.",
+  "summary": "Lumy gives landscape photographers and cinematographers instant Lock Screen widgets, Watch complications, and location-based sun/moon timing so you never miss good light. Paid once upfront.",
+  "skipIf": "You want full 3D terrain shadow simulation (look at PhotoPills or Sun Seeker instead).",
+  "category": "creative",
+  "tags": [
+    "photography",
+    "golden-hour",
+    "widgets",
+    "apple-watch"
+  ],
+  "platforms": [
+    "ios",
+    "ipados",
+    "macos",
+    "watchos"
+  ],
+  "pricing": {
+    "model": "pay-once",
+    "label": "$6.99 one-time",
+    "upfrontPrice": 6.99,
+    "lifetimePrice": 6.99,
+    "subscriptionPrice": null,
+    "notes": "Single $6.99 upfront universal purchase across Apple devices. Zero subscription."
+  },
+  "developer": "Raja Vijayaraman",
+  "website": "https://lumy.app/",
+  "maintainerApp": false,
+  "stores": {
+    "apple": {
+      "id": "908905093",
+      "bundleId": "com.appatakkars.lumy",
+      "url": "https://apps.apple.com/us/app/lumy/id908905093",
+      "kind": "software",
+      "storePrice": 6.99,
+      "formattedPrice": "$6.99",
+      "rating": 4.81,
+      "ratingCount": 2504,
+      "version": "2026.2.4",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/95/a4/33/95a43399-296b-e9b3-0ed7-744f83af262c/lumy_v1-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/256x256bb.jpg",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ce/69/9c/ce699cdb-6980-ac3a-4a48-87c17587f033/03_APP_IPHONE_65.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/42/52/21/425221b3-af9d-c950-f912-3d4c9ddc046e/02_APP_IPHONE_65.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e0/53/75/e05375fa-95aa-99f5-b79b-5cfd49b17b27/06_APP_IPHONE_65.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/96/8b/82/968b82f6-2afe-4cc9-b3e6-b786705866c2/07_APP_IPHONE_65.png/320x480bb.jpg"
+      ]
+    },
+    "googlePlay": null,
+    "directUrl": null
+  },
+  "addedAt": "2026-12-08",
+  "verifiedAt": "2026-12-08"
+}

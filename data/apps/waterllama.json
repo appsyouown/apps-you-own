@@ -1,0 +1,54 @@
+{
+  "slug": "waterllama",
+  "name": "Waterllama",
+  "tagline": "Playful hydration tracker with drink hydration ratios, Apple Watch sync, and a lifetime unlock.",
+  "summary": "Waterllama calculates hydration differently for water, coffee, tea, and smoothies while keeping logging effortless from Lock Screen widgets and Apple Watch. Offers a one-time Lifetime Pro purchase.",
+  "skipIf": "You also want full calorie, macro, and meal logging in the same app.",
+  "category": "health",
+  "tags": [
+    "hydration",
+    "water",
+    "apple-design-award",
+    "widgets"
+  ],
+  "platforms": [
+    "ios",
+    "ipados",
+    "watchos"
+  ],
+  "pricing": {
+    "model": "lifetime-option",
+    "label": "Free · Lifetime option",
+    "upfrontPrice": 0,
+    "lifetimePrice": 39.99,
+    "subscriptionPrice": "Annual plan optional",
+    "notes": "Free water tracking; Lifetime Pro unlocks custom beverages, hydration challenges, and full character collection in one purchase."
+  },
+  "developer": "Llama Luna Apps Inc",
+  "website": "https://waterllama.com/",
+  "maintainerApp": false,
+  "stores": {
+    "apple": {
+      "id": "1454778585",
+      "bundleId": "com.vitalii.water",
+      "url": "https://apps.apple.com/us/app/water-tracker-waterllama/id1454778585",
+      "kind": "software",
+      "storePrice": 0,
+      "formattedPrice": "Free",
+      "rating": 4.87,
+      "ratingCount": 166024,
+      "version": "1.94.30",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/31/b5/6c/31b56c91-99de-2aea-ed44-448ed05345d0/AppIcon-Main-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/256x256bb.jpg",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a9/04/e4/a904e43c-1136-5ab6-ef19-a5ddefa452db/094f4379-ff77-490a-80d4-f89ce9d37a85_1---water-tracker---water-reminder---drink.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a8/5e/41/a85e417c-4fea-ff6c-b7f7-190f88952443/180cb97f-35b4-4623-a4a8-e5d94ebbcda3_2---drink-water-tracker---drink-water-reminder---drink-tracker.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/23/ef/08/23ef0884-6a6e-1e31-803a-07321e4c4870/11c7ef47-7734-478b-ab82-9123e8f0dd80_3_-_waterminder_-_plant_nanny_-_water_reminder_free.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/aa/c1/bc/aac1bcd9-4a98-13f0-6659-b4be30472884/4befecc9-3f5b-408b-b198-4b628cffcbac_6_-_water_fasting_app_-_water_drinking_app.png/392x696bb.png"
+      ]
+    },
+    "googlePlay": null,
+    "directUrl": null
+  },
+  "addedAt": "2026-12-08",
+  "verifiedAt": "2026-12-08"
+}

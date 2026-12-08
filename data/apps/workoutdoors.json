@@ -1,0 +1,53 @@
+{
+  "slug": "workoutdoors",
+  "name": "WorkOutDoors",
+  "tagline": "Offline vector maps, GPX routing, and pro-grade customizable workout screens for Apple Watch.",
+  "summary": "WorkOutDoors brings Garmin-level trail maps, interval builders, and over 500 live data metrics straight to Apple Watch with full offline map downloads and Apple Health export for a single upfront fee.",
+  "skipIf": "You only track indoor gym lifting or prefer minimal defaults with zero screen customization.",
+  "category": "health",
+  "tags": [
+    "running",
+    "hiking",
+    "offline-maps",
+    "apple-watch"
+  ],
+  "platforms": [
+    "ios",
+    "watchos"
+  ],
+  "pricing": {
+    "model": "pay-once",
+    "label": "$8.99 one-time",
+    "upfrontPrice": 8.99,
+    "lifetimePrice": 8.99,
+    "subscriptionPrice": null,
+    "notes": "Single $8.99 upfront purchase with free offline OpenStreetMap downloads and zero subscription."
+  },
+  "developer": "Ian Muriss",
+  "website": "https://www.workoutdoors.net/",
+  "maintainerApp": false,
+  "stores": {
+    "apple": {
+      "id": "1241909999",
+      "bundleId": "net.workoutdoors.workoutdoors",
+      "url": "https://apps.apple.com/us/app/workoutdoors/id1241909999",
+      "kind": "software",
+      "storePrice": 8.99,
+      "formattedPrice": "$8.99",
+      "rating": 4.69,
+      "ratingCount": 1720,
+      "version": "6.4",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4d/6e/51/4d6e5100-2cc9-d2c9-fbed-9cbc67ddd821/AppIcon-0-0-1x_U007emarketing-0-6-0-0-GLES2_U002c0-85-220.png/256x256bb.jpg",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/03/65/ee/0365eee8-7548-384e-ad6a-206c5ecb484d/cbfa77e9-42c7-4bad-8b41-63383ec24b72_iPhone55_Screens.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4b/32/ac/4b32ac2b-db91-7dc5-563f-b63e9df95c73/2716732f-3dcd-4eaf-b353-0dc0e3c24f8e_iPhone55_Workout1.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a4/be/7d/a4be7da5-fe59-be89-58ca-7444bad760ad/e1311470-6236-49f7-b6f7-ce05c2b8220d_iPhone55_Workouts.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4b/1f/f2/4b1ff26c-1385-9834-3fa8-b9691f03adbb/461a9033-dbcf-4f66-8a60-d1693bc6cfd0_iPhone55_Settings.png/392x696bb.png"
+      ]
+    },
+    "googlePlay": null,
+    "directUrl": null
+  },
+  "addedAt": "2026-12-08",
+  "verifiedAt": "2026-12-08"
+}

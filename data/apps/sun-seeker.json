@@ -1,0 +1,55 @@
+{
+  "slug": "sun-seeker",
+  "name": "Sun Seeker",
+  "tagline": "3D AR solar path compass and flat map visualizer for photography, real estate, and garden planning.",
+  "summary": "Sun Seeker overlays the exact hourly arc of the sun onto your live camera view and satellite map for any date of the year, making it indispensable for checking apartment sunlight, solar panels, or backyard shade.",
+  "skipIf": "You only need simple sunrise and sunset timestamps that Apple Weather already provides.",
+  "category": "lifestyle",
+  "tags": [
+    "sunlight",
+    "ar",
+    "photography",
+    "gardening"
+  ],
+  "platforms": [
+    "ios",
+    "ipados",
+    "watchos",
+    "android"
+  ],
+  "pricing": {
+    "model": "pay-once",
+    "label": "$11.99 one-time",
+    "upfrontPrice": 11.99,
+    "lifetimePrice": 11.99,
+    "subscriptionPrice": null,
+    "notes": "Single $11.99 upfront purchase with zero subscription."
+  },
+  "developer": "Ajnaware Pty Ltd",
+  "website": "https://www.ozpda.com/sunseeker.php",
+  "maintainerApp": false,
+  "stores": {
+    "apple": {
+      "id": "330247123",
+      "bundleId": "com.yourcompany.SunSeeker",
+      "url": "https://apps.apple.com/us/app/sun-seeker-sunlight-tracker/id330247123",
+      "kind": "software",
+      "storePrice": 11.99,
+      "formattedPrice": "$11.99",
+      "rating": 4.83,
+      "ratingCount": 13024,
+      "version": "8.2.2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b5/d2/d6/b5d2d618-a95b-f7ea-1018-42596e12e22b/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/256x256bb.jpg",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/63/5c/a8/635ca8d7-c290-f317-8e74-e111af89e3ef/8a24f098-5561-4fb0-82d8-20e0e69697a8_SunSeeker4.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b1/86/84/b1868418-d7f7-9845-081e-bfd2b7596960/mzl.yjobswfh.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/16/f8/f8/16f8f84b-2d79-5bc9-4f87-2f39b523b7d7/mzl.ecnvwtfk.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/02/7a/71/027a714b-9922-5917-9ae5-ad90772c19f7/mzl.ojfotajy.jpg/392x696bb.jpg"
+      ]
+    },
+    "googlePlay": null,
+    "directUrl": null
+  },
+  "addedAt": "2026-12-08",
+  "verifiedAt": "2026-12-08"
+}

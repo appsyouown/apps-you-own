@@ -1,0 +1,56 @@
+{
+  "slug": "structured",
+  "name": "Structured",
+  "tagline": "Visual day timeline that turns calendars and tasks into a single scannable schedule.",
+  "summary": "Structured lays out every meeting, task, and free gap vertically on one clean timeline, making time visible for ADHD and visual thinkers. Offers a one-time Lifetime Pro unlock in addition to subscriptions.",
+  "skipIf": "You prefer loose unscheduled to-do lists rather than assigning times to tasks.",
+  "category": "focus",
+  "tags": [
+    "daily-planner",
+    "adhd",
+    "timeline",
+    "visual-schedule"
+  ],
+  "platforms": [
+    "ios",
+    "ipados",
+    "macos",
+    "watchos",
+    "android"
+  ],
+  "pricing": {
+    "model": "lifetime-option",
+    "label": "Free · ~$49.99 lifetime",
+    "upfrontPrice": 0,
+    "lifetimePrice": 49.99,
+    "subscriptionPrice": "$14.99/yr optional",
+    "notes": "Generous free timeline planner; Structured Pro (calendar sync, recurring tasks, Live Activities) offers a one-time Lifetime purchase."
+  },
+  "developer": "unorderly GmbH",
+  "website": "https://structured.app/",
+  "maintainerApp": false,
+  "stores": {
+    "apple": {
+      "id": "1499198946",
+      "bundleId": "com.leomehlig.today",
+      "url": "https://apps.apple.com/us/app/structured-daily-planner-todo/id1499198946",
+      "kind": "software",
+      "storePrice": 0,
+      "formattedPrice": "Free",
+      "rating": 4.79,
+      "ratingCount": 169786,
+      "version": "5.0.1",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/97/3e/25/973e2530-6714-c1c0-06aa-fee654f1d188/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/256x256bb.jpg",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a7/02/35/a70235c7-bf98-15a8-7cc3-e6c597c2ca2d/6.9_baseline_1.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/08/16/1f/08161f74-1e5b-3317-1a09-78fc6d0b4a87/6.9__baseline_2.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/94/42/97/944297ca-f55a-978e-b171-bbde2e547daf/6.9__baseline_3.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6c/ba/b0/6cbab027-4485-d218-a85f-52bbc4aa9889/6.9__baseline_4.jpg/320x480bb.jpg"
+      ]
+    },
+    "googlePlay": null,
+    "directUrl": null
+  },
+  "addedAt": "2026-12-08",
+  "verifiedAt": "2026-12-08"
+}

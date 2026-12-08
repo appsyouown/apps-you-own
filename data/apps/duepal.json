@@ -1,0 +1,55 @@
+{
+  "slug": "duepal",
+  "name": "Due Pal",
+  "tagline": "Always-visible Lock Screen and Watch countdowns to daily milestones for tackling time blindness.",
+  "summary": "Due Pal automatically counts down to fixed parts of your day like leaving the house, lunch, or wrapping up work on Lock Screen widgets and Apple Watch, so remaining time stays concrete without starting manual timers.",
+  "skipIf": "You want a full project task list or multi-person shared calendar app.",
+  "category": "focus",
+  "tags": [
+    "time-blindness",
+    "countdowns",
+    "adhd",
+    "widgets"
+  ],
+  "platforms": [
+    "ios",
+    "ipados",
+    "macos",
+    "watchos"
+  ],
+  "pricing": {
+    "model": "lifetime-option",
+    "label": "Free · $79.99 lifetime",
+    "upfrontPrice": 0,
+    "lifetimePrice": 79.99,
+    "subscriptionPrice": "$29.99/yr optional",
+    "notes": "Free core includes 2 dues and 2 countdowns; optional $79.99 one-time Lifetime Pro (or $29.99/yr) unlocks all widget sizes, silent-mode alarms, and holiday skipping."
+  },
+  "developer": "帅 陈",
+  "website": "https://duepal.app/",
+  "maintainerApp": true,
+  "stores": {
+    "apple": {
+      "id": "6756181712",
+      "bundleId": "com.elevenapril.DuePal",
+      "url": "https://apps.apple.com/us/app/due-pal-adhd-visual-timer/id6756181712",
+      "kind": "software",
+      "storePrice": 0,
+      "formattedPrice": "Free",
+      "rating": 5,
+      "ratingCount": 2,
+      "version": "4.10.1",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/04/37/3c/04373cad-b46f-0bb5-4f2c-285bd9abbdbe/DuePal-0-0-1x_U007epad-0-1-85-220.png/256x256bb.jpg",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c7/1f/be/c71fbed3-919e-42d6-09c0-bd672e25c21b/01.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/91/c7/de/91c7de37-9cf1-94aa-9801-cc6649017df9/02.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/93/87/ef/9387ef15-a36e-cde1-dd37-c69f80d6a54f/03.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/95/1f/fb/951ffb1d-8bfa-f34a-c31e-96c252f4166e/04.png/320x480bb.jpg"
+      ]
+    },
+    "googlePlay": null,
+    "directUrl": null
+  },
+  "addedAt": "2026-12-08",
+  "verifiedAt": "2026-12-08"
+}

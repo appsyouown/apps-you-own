@@ -1,0 +1,53 @@
+{
+  "slug": "autosleep",
+  "name": "AutoSleep",
+  "tagline": "Automatic Apple Watch sleep stage, readiness, and sleep-bank tracker with zero subscription.",
+  "summary": "AutoSleep analyzes Apple Watch sleep duration, heart rate dips, blood oxygen, and sleep debt completely on-device without accounts or monthly fees. Pay once and own years of detailed sleep analytics.",
+  "skipIf": "You do not wear an Apple Watch to bed or prefer an ultra-minimal single-score summary.",
+  "category": "health",
+  "tags": [
+    "sleep",
+    "apple-watch",
+    "privacy",
+    "healthkit"
+  ],
+  "platforms": [
+    "ios",
+    "watchos"
+  ],
+  "pricing": {
+    "model": "pay-once",
+    "label": "$9.99 one-time",
+    "upfrontPrice": 9.99,
+    "lifetimePrice": 9.99,
+    "subscriptionPrice": null,
+    "notes": "Single $9.99 upfront purchase. No account required, 100% private on-device data, zero subscription."
+  },
+  "developer": "TANTSISSA HOLDINGS PTY LTD",
+  "website": "https://autosleepapp.tantsissa.com/",
+  "maintainerApp": false,
+  "stores": {
+    "apple": {
+      "id": "1164801111",
+      "bundleId": "com.tantsissa.AutoSleep",
+      "url": "https://apps.apple.com/us/app/autosleep-watch-sleep-tracker/id1164801111",
+      "kind": "software",
+      "storePrice": 9.99,
+      "formattedPrice": "$9.99",
+      "rating": 4.7,
+      "ratingCount": 61997,
+      "version": "6.19",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/33/b8/2e/33b82e2d-8824-30f9-78a9-9dd70fa0384f/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/256x256bb.jpg",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a1/4a/8b/a14a8b86-a283-f6a2-30a1-edbf118c7ba4/Slice_1.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5a/b0/02/5ab00260-5da2-b070-5de4-5eee1dd40e64/Slice_2.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d5/a0/8e/d5a08e1b-40c5-e3e3-d6bf-5a31a6fb1c94/Slice_3.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0e/2b/62/0e2b6212-d5c4-bb99-20cf-5e89756841f3/Slice_4.png/320x480bb.jpg"
+      ]
+    },
+    "googlePlay": null,
+    "directUrl": null
+  },
+  "addedAt": "2026-12-08",
+  "verifiedAt": "2026-12-08"
+}

@@ -1,0 +1,54 @@
+{
+  "slug": "yoink",
+  "name": "Yoink",
+  "tagline": "Temporary drag-and-drop shelf and clipboard history manager for moving files smoothly across apps.",
+  "summary": "Yoink holds dragged files, links, images, and copied snippets in an accessible shelf synced via iCloud Handoff so you never fumble split-screen drag gestures on iPhone, iPad, or Mac.",
+  "skipIf": "You rarely move files or multiple snippets between apps on your iPhone or iPad.",
+  "category": "utilities",
+  "tags": [
+    "clipboard",
+    "drag-and-drop",
+    "productivity",
+    "ipad"
+  ],
+  "platforms": [
+    "ios",
+    "ipados",
+    "macos"
+  ],
+  "pricing": {
+    "model": "pay-once",
+    "label": "$5.99 one-time",
+    "upfrontPrice": 5.99,
+    "lifetimePrice": 5.99,
+    "subscriptionPrice": null,
+    "notes": "Single $5.99 upfront purchase for iOS/iPadOS (separate one-time macOS license). Zero subscription."
+  },
+  "developer": "Matthias Gansrigler-Hrad",
+  "website": "https://eternalstorms.at/yoink/",
+  "maintainerApp": false,
+  "stores": {
+    "apple": {
+      "id": "1260915283",
+      "bundleId": "at.EternalStorms.YoinkiOS",
+      "url": "https://apps.apple.com/us/app/yoink-improved-drag-and-drop/id1260915283",
+      "kind": "software",
+      "storePrice": 5.99,
+      "formattedPrice": "$5.99",
+      "rating": 4.73,
+      "ratingCount": 1041,
+      "version": "2.5.6",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9e/b8/d5/9eb8d5a1-2f16-bc08-2563-0d3f2f24f247/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/256x256bb.jpg",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/2a/be/a7/2abea775-1b45-b2f3-e766-1db70450b1ea/mzl.ifgswdap.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/e4/3a/68/e43a68ff-3d6e-2dda-b287-840fc0c35e6e/mzl.wduvorep.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/ad/49/8b/ad498b25-197b-559b-5b1d-4fc865718e21/mzl.pfzjybzy.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/69/89/e3/6989e300-17f7-660f-4955-aa92105d9816/mzl.zpoqvrdy.jpg/392x696bb.jpg"
+      ]
+    },
+    "googlePlay": null,
+    "directUrl": null
+  },
+  "addedAt": "2026-12-08",
+  "verifiedAt": "2026-12-08"
+}

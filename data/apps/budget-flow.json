@@ -1,0 +1,55 @@
+{
+  "slug": "budget-flow",
+  "name": "Budget Flow",
+  "tagline": "Modern Apple-native expense tracker with receipt scanning, shared books, and a lifetime license.",
+  "summary": "Budget Flow pairs crisp SwiftUI design across iPhone, iPad, Mac, and Watch with Shared iCloud budget books, receipt OCR, and Shortcuts automation. Unlock everything permanently with a single Lifetime option.",
+  "skipIf": "You want automatic brokerage net-worth aggregation or US credit-card sync.",
+  "category": "finance",
+  "tags": [
+    "expenses",
+    "swiftui",
+    "shared-budget",
+    "macos"
+  ],
+  "platforms": [
+    "ios",
+    "ipados",
+    "macos",
+    "watchos"
+  ],
+  "pricing": {
+    "model": "lifetime-option",
+    "label": "Free · Lifetime option",
+    "upfrontPrice": 0,
+    "lifetimePrice": 49.99,
+    "subscriptionPrice": "Annual plan optional",
+    "notes": "Free core tracking; Lifetime Pro one-time purchase unlocks unlimited categories, shared iCloud books, and CSV/PDF export."
+  },
+  "developer": "Fabian Hasse",
+  "website": "https://budget-flow.app/",
+  "maintainerApp": false,
+  "stores": {
+    "apple": {
+      "id": "1640091876",
+      "bundleId": "com.fabian.hasse.haushaltsbuch",
+      "url": "https://apps.apple.com/us/app/budget-flow-expense-tracker/id1640091876",
+      "kind": "software",
+      "storePrice": 0,
+      "formattedPrice": "Free",
+      "rating": 4.77,
+      "ratingCount": 356,
+      "version": "4.1.2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/80/70/89/807089d1-1274-353c-5c7a-89aaa1c378d6/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/256x256bb.jpg",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9f/76/8f/9f768f96-497f-430e-c4f5-bfdcd7adb1bc/iPhone-0-Transaction-View.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/59/24/60/59246043-b889-9d2e-c224-5ed6de47e4c9/iPhone-1-Dashboard-View.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9b/2e/89/9b2e89f8-1eeb-9136-00f2-4a87350bae15/iPhone-2-Devices.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/92/a9/82/92a98287-5a8e-4310-3c23-ba5cc5329ef9/iPhone-3-Add-Transactions-View.png/320x480bb.jpg"
+      ]
+    },
+    "googlePlay": null,
+    "directUrl": null
+  },
+  "addedAt": "2026-12-08",
+  "verifiedAt": "2026-12-08"
+}

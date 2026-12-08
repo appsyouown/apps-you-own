@@ -1,0 +1,55 @@
+{
+  "slug": "streaks",
+  "name": "Streaks",
+  "tagline": "Apple Design Award habit tracker with deep Apple Health auto-completion and no subscription.",
+  "summary": "Streaks tracks up to 24 daily or scheduled habits with crisp widgets, Apple Watch complications, and automatic completion wired directly to Apple Health metrics like steps, sleep, and mindfulness.",
+  "skipIf": "You want social accountability groups or free-form journaling alongside each habit check-in.",
+  "category": "health",
+  "tags": [
+    "habits",
+    "healthkit",
+    "apple-design-award",
+    "apple-watch"
+  ],
+  "platforms": [
+    "ios",
+    "ipados",
+    "macos",
+    "watchos"
+  ],
+  "pricing": {
+    "model": "pay-once",
+    "label": "$5.99 one-time",
+    "upfrontPrice": 5.99,
+    "lifetimePrice": 5.99,
+    "subscriptionPrice": null,
+    "notes": "Single $5.99 upfront purchase across iOS, iPadOS, and watchOS (separate one-time macOS app). Zero subscriptions."
+  },
+  "developer": "Crunchy Bagel Pty Ltd",
+  "website": "https://streaksapp.com/",
+  "maintainerApp": false,
+  "stores": {
+    "apple": {
+      "id": "963034692",
+      "bundleId": "com.streaksapp.streak",
+      "url": "https://apps.apple.com/us/app/streaks/id963034692",
+      "kind": "software",
+      "storePrice": 5.99,
+      "formattedPrice": "$5.99",
+      "rating": 4.81,
+      "ratingCount": 27359,
+      "version": "11.6.1",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e5/45/49/e54549c4-3a60-e1df-3033-6deb56a97872/orange_normal-0-0-1x_U007epad-0-1-0-85-220.png/256x256bb.jpg",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9d/a4/ec/9da4ece5-35ab-49ed-8fcc-a3cbd3733213/iPhone_18_Pro_Max-05-tasks.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9f/4f/7c/9f4f7c8c-1596-df27-531c-82a8786c230e/iPhone_18_Pro_Max-10-stats.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cf/5a/9b/cf5a9ba7-6575-f0d6-3504-7a0f80153531/iPhone_18_Pro_Max-15-notes.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bf/67/21/bf672177-5d18-61ff-a07c-ad7c05ef757a/iPhone_18_Pro_Max-20-add-health.png/320x480bb.jpg"
+      ]
+    },
+    "googlePlay": null,
+    "directUrl": null
+  },
+  "addedAt": "2026-12-08",
+  "verifiedAt": "2026-12-08"
+}

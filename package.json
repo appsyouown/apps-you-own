@@ -1,0 +1,17 @@
+{
+  "name": "apps-you-own",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Open, curated database of Apple apps you actually own (pay-once, lifetime unlock, and genuinely free) + daily deal radar powering appsyouown.com.",
+  "scripts": {
+    "validate": "node scripts/validate.mjs",
+    "build": "node scripts/build.mjs",
+    "sync:store": "node scripts/sync-store.mjs",
+    "radar:deals": "node scripts/check-deals.mjs",
+    "check": "node scripts/validate.mjs && node scripts/build.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

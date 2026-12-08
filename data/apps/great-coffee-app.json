@@ -1,0 +1,53 @@
+{
+  "slug": "great-coffee-app",
+  "name": "The Great Coffee App",
+  "tagline": "Illustrated specialty coffee drink encyclopedia and espresso ratio reference for $2.99.",
+  "summary": "The Great Coffee App breaks down 16 classic espresso and milk beverages with layered ratio diagrams, brew notes, and clean visual guides. A crisp single-purpose utility paid once upfront.",
+  "skipIf": "You want a personal bean-dial-in timer and pour-over extraction log.",
+  "category": "food",
+  "tags": [
+    "coffee",
+    "reference",
+    "barista",
+    "guide"
+  ],
+  "platforms": [
+    "ios",
+    "ipados"
+  ],
+  "pricing": {
+    "model": "pay-once",
+    "label": "$2.99 one-time",
+    "upfrontPrice": 2.99,
+    "lifetimePrice": 2.99,
+    "subscriptionPrice": null,
+    "notes": "Single $2.99 upfront purchase. No ads, no accounts, no recurring fees."
+  },
+  "developer": "Baglan Dosmagambetov",
+  "website": "https://apps.apple.com/us/app/id534220544",
+  "maintainerApp": false,
+  "stores": {
+    "apple": {
+      "id": "534220544",
+      "bundleId": "com.mobicreators.GreatCoffeeApp",
+      "url": "https://apps.apple.com/us/app/the-great-coffee-app/id534220544",
+      "kind": "software",
+      "storePrice": 2.99,
+      "formattedPrice": "$2.99",
+      "rating": 4.67,
+      "ratingCount": 190,
+      "version": "3.4.2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple124/v4/01/69/0b/01690bcc-2a50-dd57-c942-09a2a3a908d8/AppIcon-0-0-1x_U007emarketing-0-0-0-10-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/256x256bb.jpg",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple118/v4/82/5c/ac/825cac97-af5a-5329-a1cd-b91070c84fec/mzl.hbtqaasa.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple128/v4/0c/a8/5d/0ca85dfb-45b6-f75f-ca42-9361bf689bd5/mzl.fcabpifn.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple128/v4/2a/33/98/2a339820-5b8c-9583-d870-4c8f43c41588/mzl.ajothobx.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple118/v4/a4/0c/00/a40c0059-cddd-1946-789a-1b0e20ba63d8/mzl.tbaywnol.png/392x696bb.png"
+      ]
+    },
+    "googlePlay": null,
+    "directUrl": null
+  },
+  "addedAt": "2026-12-08",
+  "verifiedAt": "2026-12-08"
+}

@@ -1,0 +1,54 @@
+{
+  "slug": "musicbox",
+  "name": "MusicBox",
+  "tagline": "Read-later inbox for albums and tracks so music recommendations stop getting lost in chats.",
+  "summary": "MusicBox saves albums and songs from Apple Music, Spotify, or Bandcamp into a tagged listen-later queue with smart filters and widgets, unlocked permanently with a modest one-time purchase.",
+  "skipIf": "You already manage everything inside a single streaming playlist without metadata tags.",
+  "category": "lifestyle",
+  "tags": [
+    "music",
+    "albums",
+    "listen-later",
+    "indie"
+  ],
+  "platforms": [
+    "ios",
+    "ipados",
+    "macos"
+  ],
+  "pricing": {
+    "model": "pay-once",
+    "label": "Free core · ~$2.99 unlock",
+    "upfrontPrice": 0,
+    "lifetimePrice": 2.99,
+    "subscriptionPrice": null,
+    "notes": "Free starter inbox; single one-time unlock removes item caps across Apple devices with zero subscription."
+  },
+  "developer": "Loop Apps LTDA",
+  "website": "https://marcosatanaka.com/",
+  "maintainerApp": false,
+  "stores": {
+    "apple": {
+      "id": "1614730313",
+      "bundleId": "br.com.marcosatanaka.musicbox",
+      "url": "https://apps.apple.com/us/app/musicbox-catalog-and-organize/id1614730313",
+      "kind": "software",
+      "storePrice": 0,
+      "formattedPrice": "Free",
+      "rating": 4.75,
+      "ratingCount": 227,
+      "version": "1.8.8",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/46/54/74/46547489-b9e2-4e68-8f4a-cd6d51d110a6/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/256x256bb.jpg",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3a/20/29/3a20299d-cb53-cab7-453d-c2162957cf0a/slice1.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1f/59/cb/1f59cb0c-ba78-ccb2-c119-6064072420fb/slice2.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/da/90/fb/da90fb73-809a-0dfe-23dd-482f69fed0f9/slice3.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2e/4d/a3/2e4da3b6-b473-4c19-4e93-2e1b1b9ffd0b/slice4.png/320x480bb.jpg"
+      ]
+    },
+    "googlePlay": null,
+    "directUrl": null
+  },
+  "addedAt": "2026-12-08",
+  "verifiedAt": "2026-12-08"
+}

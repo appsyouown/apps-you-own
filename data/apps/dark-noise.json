@@ -1,0 +1,54 @@
+{
+  "slug": "dark-noise",
+  "name": "Dark Noise",
+  "tagline": "Native ambient soundscape mixer with 50+ studio sounds, Shortcuts, and widgets.",
+  "summary": "Dark Noise blends crisp rain, cafe, brown noise, and custom layered mixes in a fast native Apple app with sleep timers and Siri Shortcuts. Offers a clear one-time Lifetime unlock alongside its optional Pro plan.",
+  "skipIf": "You want guided meditations, bedtime stories, or music streaming playlists.",
+  "category": "focus",
+  "tags": [
+    "ambient-sound",
+    "white-noise",
+    "sleep",
+    "shortcuts"
+  ],
+  "platforms": [
+    "ios",
+    "ipados",
+    "macos"
+  ],
+  "pricing": {
+    "model": "lifetime-option",
+    "label": "Free · Lifetime option",
+    "upfrontPrice": 0,
+    "lifetimePrice": 49.99,
+    "subscriptionPrice": "$9.99/yr optional",
+    "notes": "Free core sound library; Pro features (custom mixes, full catalog, icons) available via one-time Lifetime purchase or yearly plan."
+  },
+  "developer": "Dark Noise LLC",
+  "website": "https://darknoise.app/",
+  "maintainerApp": false,
+  "stores": {
+    "apple": {
+      "id": "1465439395",
+      "bundleId": "com.charliemchapman.dark-noise",
+      "url": "https://apps.apple.com/us/app/dark-noise-ambient-sounds/id1465439395",
+      "kind": "software",
+      "storePrice": 0,
+      "formattedPrice": "Free",
+      "rating": 4.79,
+      "ratingCount": 3735,
+      "version": "3.6.1",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a0/69/9f/a0699f97-150e-1f12-e13b-3972adb7bad3/dark-noise-primary-0-0-1x_U007epad-0-1-0-85-220.png/256x256bb.jpg",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f1/4c/b6/f14cb64e-f4e8-0fc4-353e-2b1348b3cdf6/pr_source.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a1/63/7e/a1637e0a-ec73-ae27-3b3a-33fc86dce6b4/pr_source.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/09/83/53/09835394-c3d1-4c1f-6895-e887c32b6f73/268c2fb4-ab55-4967-ac5a-70a7094566bf_screenshot_iphone_6s_03.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a8/c1/65/a8c16595-fe2c-307c-eae3-62cbc39b0f9c/b0c64921-83a0-480e-b3e5-8607af2db5a7_screenshot_iphone_6s_04.png/392x696bb.png"
+      ]
+    },
+    "googlePlay": null,
+    "directUrl": null
+  },
+  "addedAt": "2026-12-08",
+  "verifiedAt": "2026-12-08"
+}

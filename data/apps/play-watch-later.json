@@ -1,0 +1,54 @@
+{
+  "slug": "play-watch-later",
+  "name": "Play",
+  "tagline": "Save YouTube and web videos to a calm watch-later queue without algorithmic distractions.",
+  "summary": "Play acts like Instapaper for video: share videos from Safari or YouTube, tag and filter by duration, sync over iCloud, and watch cleanly without getting sucked into recommendations.",
+  "skipIf": "You only watch inside the official YouTube app and never curate a separate video queue.",
+  "category": "reading",
+  "tags": [
+    "youtube",
+    "watch-later",
+    "video-queue",
+    "indie"
+  ],
+  "platforms": [
+    "ios",
+    "ipados",
+    "macos"
+  ],
+  "pricing": {
+    "model": "pay-once",
+    "label": "Free core · ~$6.99 unlock",
+    "upfrontPrice": 0,
+    "lifetimePrice": 6.99,
+    "subscriptionPrice": null,
+    "notes": "Free core queue; one-time unlock adds unlimited videos, custom tags, and Apple TV/Mac sync with no recurring subscription."
+  },
+  "developer": "Loop Apps LTDA",
+  "website": "https://marcosatanaka.com/",
+  "maintainerApp": false,
+  "stores": {
+    "apple": {
+      "id": "1596506190",
+      "bundleId": "br.com.marcosatanaka.play",
+      "url": "https://apps.apple.com/us/app/play-save-videos-watch-later/id1596506190",
+      "kind": "software",
+      "storePrice": 0,
+      "formattedPrice": "Free",
+      "rating": 4.74,
+      "ratingCount": 515,
+      "version": "3.0.5",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0d/47/0b/0d470bce-445c-3b6b-3ead-0df60b74760d/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/256x256bb.jpg",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/40/34/7a/40347ac1-16d3-55b9-e574-65d0ba5f8889/slice1.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e1/02/03/e102036c-088f-5f6f-b6f9-5714f456246e/slice2.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/18/fb/b3/18fbb360-55ee-43b1-b9a0-78ff02726c6f/slice3.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7d/a0/eb/7da0eba9-bbc2-aedf-ca3c-9f230e7211c9/slice4.png/320x480bb.jpg"
+      ]
+    },
+    "googlePlay": null,
+    "directUrl": null
+  },
+  "addedAt": "2026-12-08",
+  "verifiedAt": "2026-12-08"
+}

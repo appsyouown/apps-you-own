@@ -1,0 +1,4265 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-08T07:03:42.106Z",
+  "updatedDate": "2026-12-08",
+  "stats": {
+    "totalApps": 73,
+    "payOnceCount": 35,
+    "lifetimeOptionCount": 24,
+    "freeForeverCount": 14,
+    "activeDealsCount": 0,
+    "archivedDealsCount": 0
+  },
+  "categories": [
+    {
+      "slug": "productivity",
+      "name": "Productivity",
+      "shortName": "Productivity",
+      "description": "Task managers, note-taking apps, and daily planners you can buy once or use free forever without a monthly seat tax.",
+      "count": 9
+    },
+    {
+      "slug": "focus",
+      "name": "Focus & Timers",
+      "shortName": "Focus",
+      "description": "Pomodoro timers, ADHD visual countdowns, ambient soundscapes, and time blockers with clear one-time pricing.",
+      "count": 8
+    },
+    {
+      "slug": "health",
+      "name": "Health & Fitness",
+      "shortName": "Health",
+      "description": "Sleep trackers, workout logs, habit trackers, and symptom journals that respect your wallet and your data.",
+      "count": 9
+    },
+    {
+      "slug": "finance",
+      "name": "Finance & Budgets",
+      "shortName": "Finance",
+      "description": "Expense trackers, personal budgets, and smart calculators that never charge a recurring fee just to log spending.",
+      "count": 4
+    },
+    {
+      "slug": "food",
+      "name": "Food & Cooking",
+      "shortName": "Food",
+      "description": "Recipe managers, meal planners, and specialty coffee guides you buy once and keep in your kitchen for years.",
+      "count": 5
+    },
+    {
+      "slug": "plants",
+      "name": "Plants & Nature",
+      "shortName": "Plants",
+      "description": "Plant care journals, bonsai logs, and citizen-science nature identifiers without forced subscription paywalls.",
+      "count": 5
+    },
+    {
+      "slug": "creative",
+      "name": "Creative & Audio",
+      "shortName": "Creative",
+      "description": "Illustration studios, photo editors, sheet music readers, and music players built on one-time ownership.",
+      "count": 8
+    },
+    {
+      "slug": "reading",
+      "name": "Reading & Learning",
+      "shortName": "Reading",
+      "description": "RSS readers, read-later bookmark managers, flashcard tools, and library apps with transparent pricing.",
+      "count": 7
+    },
+    {
+      "slug": "utilities",
+      "name": "Utilities & Privacy",
+      "shortName": "Utilities",
+      "description": "Password managers, Safari blockers, calculators, local file sharing, and macOS power utilities you actually own.",
+      "count": 11
+    },
+    {
+      "slug": "lifestyle",
+      "name": "Lifestyle & Media",
+      "shortName": "Lifestyle",
+      "description": "Offline maps, sun trackers, media logs, journals, and travel tools free from subscription lock-in.",
+      "count": 7
+    }
+  ],
+  "deals": {
+    "active": [],
+    "history": []
+  },
+  "apps": [
+    {
+      "slug": "paprika-4",
+      "name": "Paprika Recipe Manager 4",
+      "tagline": "Battle-tested recipe organizer, meal planner, and pantry grocery list with zero subscription.",
+      "summary": "Paprika has been the gold standard for subscription-free recipe management for over a decade, offering fast web clipping, automatic ingredient scaling, aisle-sorted grocery lists, and free cloud sync across devices.",
+      "skipIf": "You want a minimalist social recipe feed rather than a utilitarian personal cookbook.",
+      "category": "food",
+      "tags": [
+        "recipes",
+        "meal-planning",
+        "grocery-list",
+        "cross-platform"
+      ],
+      "platforms": [
+        "ios",
+        "ipados",
+        "macos",
+        "watchos",
+        "android",
+        "windows"
+      ],
+      "pricing": {
+        "model": "pay-once",
+        "label": "One-time purchase",
+        "upfrontPrice": 0,
+        "lifetimePrice": 4.99,
+        "subscriptionPrice": null,
+        "notes": "Sold as a one-time purchase per platform with free Paprika Cloud Sync and zero recurring subscription."
+      },
+      "developer": "Hindsight Labs LLC",
+      "website": "https://www.paprikaapp.com/",
+      "maintainerApp": false,
+      "stores": {
+        "apple": {
+          "id": "1303222868",
+          "bundleId": "com.hindsightlabs.paprika.ios.v3",
+          "url": "https://apps.apple.com/us/app/paprika-recipe-manager-4/id1303222868",
+          "kind": "software",
+          "storePrice": 0,
+          "formattedPrice": "Free",
+          "rating": 4.89,
+          "ratingCount": 54819,
+          "version": "4.0.27",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/21/18/db/2118dbfd-a1ec-600c-164e-e75160d9ea49/Paprika4-Cutout-Curl-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/256x256bb.jpg",
+          "screenshots": [
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9d/a9/fb/9da9fb1f-e019-c924-5e90-ba90b7e3a575/01-recipes.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d1/9c/ac/d19cacd4-de8d-4667-22f0-105f3951c516/02-recipe.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8b/40/cc/8b40ccac-4e86-ef78-2f62-6b0cb83eb256/04-groceries.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/97/13/5f/97135fd3-4999-78c1-c0bf-bd3a950afd2e/05-meals.png/320x480bb.jpg"
+          ]
+        },
+        "googlePlay": null,
+        "directUrl": null
+      },
+      "addedAt": "2026-12-08",
+      "verifiedAt": "2026-12-08",
+      "popularityScore": 30.589,
+      "activeDeals": [],
+      "dealHistory": []
+    },
+    {
+      "slug": "autosleep",
+      "name": "AutoSleep",
+      "tagline": "Automatic Apple Watch sleep stage, readiness, and sleep-bank tracker with zero subscription.",
+      "summary": "AutoSleep analyzes Apple Watch sleep duration, heart rate dips, blood oxygen, and sleep debt completely on-device without accounts or monthly fees. Pay once and own years of detailed sleep analytics.",
+      "skipIf": "You do not wear an Apple Watch to bed or prefer an ultra-minimal single-score summary.",
+      "category": "health",
+      "tags": [
+        "sleep",
+        "apple-watch",
+        "privacy",
+        "healthkit"
+      ],
+      "platforms": [
+        "ios",
+        "watchos"
+      ],
+      "pricing": {
+        "model": "pay-once",
+        "label": "$9.99 one-time",
+        "upfrontPrice": 9.99,
+        "lifetimePrice": 9.99,
+        "subscriptionPrice": null,
+        "notes": "Single $9.99 upfront purchase. No account required, 100% private on-device data, zero subscription."
+      },
+      "developer": "TANTSISSA HOLDINGS PTY LTD",
+      "website": "https://autosleepapp.tantsissa.com/",
+      "maintainerApp": false,
+      "stores": {
+        "apple": {
+          "id": "1164801111",
+          "bundleId": "com.tantsissa.AutoSleep",
+          "url": "https://apps.apple.com/us/app/autosleep-watch-sleep-tracker/id1164801111",
+          "kind": "software",
+          "storePrice": 9.99,
+          "formattedPrice": "$9.99",
+          "rating": 4.7,
+          "ratingCount": 61997,
+          "version": "6.19",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/33/b8/2e/33b82e2d-8824-30f9-78a9-9dd70fa0384f/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/256x256bb.jpg",
+          "screenshots": [
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a1/4a/8b/a14a8b86-a283-f6a2-30a1-edbf118c7ba4/Slice_1.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5a/b0/02/5ab00260-5da2-b070-5de4-5eee1dd40e64/Slice_2.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d5/a0/8e/d5a08e1b-40c5-e3e3-d6bf-5a31a6fb1c94/Slice_3.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0e/2b/62/0e2b6212-d5c4-bb99-20cf-5e89756841f3/Slice_4.png/320x480bb.jpg"
+          ]
+        },
+        "googlePlay": null,
+        "directUrl": null
+      },
+      "addedAt": "2026-12-08",
+      "verifiedAt": "2026-12-08",
+      "popularityScore": 29.732,
+      "activeDeals": [],
+      "dealHistory": []
+    },
+    {
+      "slug": "forscore",
+      "name": "forScore",
+      "tagline": "Professional sheet music PDF reader with setlists, pedal page turns, and annotations paid once.",
+      "summary": "forScore is the default stage sheet-music reader for orchestral and gigging musicians, supporting Bluetooth foot pedals, Apple Pencil markings, setlists, and half-page turns in a one-time upfront app.",
+      "skipIf": "You want interactive guitar tab playback or MIDI notation composing.",
+      "category": "creative",
+      "tags": [
+        "sheet-music",
+        "pdf",
+        "musicians",
+        "ipad"
+      ],
+      "platforms": [
+        "ios",
+        "ipados",
+        "macos"
+      ],
+      "pricing": {
+        "model": "pay-once",
+        "label": "$24.99 one-time",
+        "upfrontPrice": 24.99,
+        "lifetimePrice": 24.99,
+        "subscriptionPrice": null,
+        "notes": "Universal $24.99 one-time purchase covers every core performance feature (optional Pro add-on exists only for power extras like Face Gestures)."
+      },
+      "developer": "forScore LLC",
+      "website": "https://forscore.co/",
+      "maintainerApp": false,
+      "stores": {
+        "apple": {
+          "id": "363738376",
+          "bundleId": "com.mgsdevelopment.forscore",
+          "url": "https://apps.apple.com/us/app/forscore/id363738376",
+          "kind": "software",
+          "storePrice": 24.99,
+          "formattedPrice": "$24.99",
+          "rating": 4.8,
+          "ratingCount": 43866,
+          "version": "15.2.6",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4f/d3/74/4fd37470-6739-cbe7-297f-6942f39728da/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/256x256bb.jpg",
+          "screenshots": [
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ed/0e/47/ed0e477d-501e-9468-58da-438189ecdcda/EN-69-1.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4f/66/dc/4f66dc4c-94c5-9466-2d47-cdd3fb3b25be/EN-69-2.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/24/7d/49/247d496b-0110-ee0f-8ed9-c7ebea30f571/EN-69-3.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/14/11/46/141146c4-d4c0-73a5-0381-3378e04ff329/EN-69-4.png/320x480bb.jpg"
+          ]
+        },
+        "googlePlay": null,
+        "directUrl": null
+      },
+      "addedAt": "2026-12-08",
+      "verifiedAt": "2026-12-08",
+      "popularityScore": 29.413,
+      "activeDeals": [],
+      "dealHistory": []
+    },
+    {
+      "slug": "things-3",
+      "name": "Things 3",
+      "tagline": "Polished Apple-native task manager sold as a one-time purchase per platform.",
+      "summary": "Things 3 pairs fast keyboard shortcuts, Areas, Projects, and calendar integration with an uncluttered design that stays out of your way. You buy each platform once and sync free through Things Cloud without paying a monthly subscription.",
+      "skipIf": "You need shared team workspaces, web access on Windows or Linux, or file attachments inside tasks.",
+      "category": "productivity",
+      "tags": [
+        "tasks",
+        "gtd",
+        "icloud-alternative",
+        "apple-design-award"
+      ],
+      "platforms": [
+        "ios",
+        "ipados",
+        "macos",
+        "watchos"
+      ],
+      "pricing": {
+        "model": "pay-once",
+        "label": "$9.99 one-time",
+        "upfrontPrice": 9.99,
+        "lifetimePrice": 9.99,
+        "subscriptionPrice": null,
+        "notes": "Sold once per platform ($9.99 iPhone & Watch, separate one-time licenses for iPad and Mac). Free Things Cloud sync, zero subscription."
+      },
+      "developer": "Cultured Code GmbH & Co. KG",
+      "website": "https://culturedcode.com/things/",
+      "maintainerApp": false,
+      "stores": {
+        "apple": {
+          "id": "904237743",
+          "bundleId": "com.culturedcode.ThingsiPhone",
+          "url": "https://apps.apple.com/us/app/things-3/id904237743",
+          "kind": "software",
+          "storePrice": 9.99,
+          "formattedPrice": "$9.99",
+          "rating": 4.82,
+          "ratingCount": 28157,
+          "version": "3.25.3",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/78/3c/8d/783c8d18-e284-9a0c-3cc5-9907be288273/AppIcon-0-0-1x_U007ephone-0-0-0-1-0-0-85-220.png/256x256bb.jpg",
+          "screenshots": [
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/dd/90/f1/dd90f12b-031e-3d72-cb97-b8e49620662c/iPhone_14_Pro_Max_-_1.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2e/6d/72/2e6d725b-c69b-23bf-a1d4-56ff00a0983c/iPhone_14_Pro_Max_-_2.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/83/b6/6c/83b66cba-31d3-b2b1-3725-b0b8d962d26d/iPhone_14_Pro_Max_-_3.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/14/15/7c/14157c4e-f416-c285-7bb4-4c57ec0aff50/iPhone_14_Pro_Max_-_4.png/320x480bb.jpg"
+          ]
+        },
+        "googlePlay": null,
+        "directUrl": null
+      },
+      "addedAt": "2026-12-08",
+      "verifiedAt": "2026-12-08",
+      "popularityScore": 28.311,
+      "activeDeals": [],
+      "dealHistory": []
+    },
+    {
+      "slug": "streaks",
+      "name": "Streaks",
+      "tagline": "Apple Design Award habit tracker with deep Apple Health auto-completion and no subscription.",
+      "summary": "Streaks tracks up to 24 daily or scheduled habits with crisp widgets, Apple Watch complications, and automatic completion wired directly to Apple Health metrics like steps, sleep, and mindfulness.",
+      "skipIf": "You want social accountability groups or free-form journaling alongside each habit check-in.",
+      "category": "health",
+      "tags": [
+        "habits",
+        "healthkit",
+        "apple-design-award",
+        "apple-watch"
+      ],
+      "platforms": [
+        "ios",
+        "ipados",
+        "macos",
+        "watchos"
+      ],
+      "pricing": {
+        "model": "pay-once",
+        "label": "$5.99 one-time",
+        "upfrontPrice": 5.99,
+        "lifetimePrice": 5.99,
+        "subscriptionPrice": null,
+        "notes": "Single $5.99 upfront purchase across iOS, iPadOS, and watchOS (separate one-time macOS app). Zero subscriptions."
+      },
+      "developer": "Crunchy Bagel Pty Ltd",
+      "website": "https://streaksapp.com/",
+      "maintainerApp": false,
+      "stores": {
+        "apple": {
+          "id": "963034692",
+          "bundleId": "com.streaksapp.streak",
+          "url": "https://apps.apple.com/us/app/streaks/id963034692",
+          "kind": "software",
+          "storePrice": 5.99,
+          "formattedPrice": "$5.99",
+          "rating": 4.81,
+          "ratingCount": 27359,
+          "version": "11.6.1",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e5/45/49/e54549c4-3a60-e1df-3033-6deb56a97872/orange_normal-0-0-1x_U007epad-0-1-0-85-220.png/256x256bb.jpg",
+          "screenshots": [
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9d/a4/ec/9da4ece5-35ab-49ed-8fcc-a3cbd3733213/iPhone_18_Pro_Max-05-tasks.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9f/4f/7c/9f4f7c8c-1596-df27-531c-82a8786c230e/iPhone_18_Pro_Max-10-stats.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cf/5a/9b/cf5a9ba7-6575-f0d6-3504-7a0f80153531/iPhone_18_Pro_Max-15-notes.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bf/67/21/bf672177-5d18-61ff-a07c-ad7c05ef757a/iPhone_18_Pro_Max-20-add-health.png/320x480bb.jpg"
+          ]
+        },
+        "googlePlay": null,
+        "directUrl": null
+      },
+      "addedAt": "2026-12-08",
+      "verifiedAt": "2026-12-08",
+      "popularityScore": 28.173,
+      "activeDeals": [],
+      "dealHistory": []
+    },
+    {
+      "slug": "procreate",
+      "name": "Procreate",
+      "tagline": "Industry-standard iPad illustration and painting studio sold for a single $12.99 payment.",
+      "summary": "Procreate delivers 120fps Apple Pencil responsiveness, hundreds of customizable brushes, animation assist, and high-res CMYK/PSD export without a single subscription tier. The gold standard for owning creative tools.",
+      "skipIf": "You need vector illustration (Bezier workflows) or a native macOS desktop app.",
+      "category": "creative",
+      "tags": [
+        "illustration",
+        "drawing",
+        "ipad",
+        "apple-pencil"
+      ],
+      "platforms": [
+        "ipados"
+      ],
+      "pricing": {
+        "model": "pay-once",
+        "label": "$12.99 one-time",
+        "upfrontPrice": 12.99,
+        "lifetimePrice": 12.99,
+        "subscriptionPrice": null,
+        "notes": "Single $12.99 upfront iPad purchase with years of free major updates and zero subscriptions."
+      },
+      "developer": "Savage Interactive Pty Ltd",
+      "website": "https://procreate.com/",
+      "maintainerApp": false,
+      "stores": {
+        "apple": {
+          "id": "425073498",
+          "bundleId": "au.com.savageinteractive.procreate",
+          "url": "https://apps.apple.com/us/app/procreate/id425073498",
+          "kind": "software",
+          "storePrice": 12.99,
+          "formattedPrice": "$12.99",
+          "rating": 4.42,
+          "ratingCount": 51183,
+          "version": "5.4.15",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/60/60/a1/6060a16d-f36e-9bc9-cdd2-a77fd6abc420/AppIcon-0-0-1x_U007emarketing-0-5-0-85-220.png/256x256bb.jpg",
+          "screenshots": [
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0a/ff/53/0aff5369-6507-af49-9372-78312812bfd0/2.png/552x414bb.png",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a0/59/7d/a0597dfa-434b-e969-13bd-d7363146cebb/3.png/552x414bb.png",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ae/c3/95/aec395b1-d24f-73e6-7065-e0452d2fdf60/4.png/552x414bb.png",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b6/1d/69/b61d6918-774e-83bc-3f2f-71eee9717842/5.png/552x414bb.png"
+          ]
+        },
+        "googlePlay": null,
+        "directUrl": null
+      },
+      "addedAt": "2026-12-08",
+      "verifiedAt": "2026-12-08",
+      "popularityScore": 27.475,
+      "activeDeals": [],
+      "dealHistory": []
+    },
+    {
+      "slug": "multitimer",
+      "name": "MultiTimer",
+      "tagline": "Customizable multi-timer boards for cooking, workouts, Pomodoro blocks, and routines.",
+      "summary": "MultiTimer lets you run multiple countdowns, stopwatches, interval routines, and stepped timers simultaneously in color-coded visual boards with Live Activities and Apple Watch support.",
+      "skipIf": "You only need a single basic countdown timer that Apple Clock already handles.",
+      "category": "focus",
+      "tags": [
+        "timers",
+        "routines",
+        "live-activities",
+        "apple-watch"
+      ],
+      "platforms": [
+        "ios",
+        "ipados",
+        "macos",
+        "watchos"
+      ],
+      "pricing": {
+        "model": "pay-once",
+        "label": "Free core · ~$7.99 unlock",
+        "upfrontPrice": 0,
+        "lifetimePrice": 7.99,
+        "subscriptionPrice": null,
+        "notes": "Free starter boards with a one-time Pro unlock for unlimited boards, timers, and sync. No subscription required."
+      },
+      "developer": "PERSAPPS (PERSEPS), TOO",
+      "website": "https://persapps.com/",
+      "maintainerApp": false,
+      "stores": {
+        "apple": {
+          "id": "973421278",
+          "bundleId": "ru.persapps.FastTimer",
+          "url": "https://apps.apple.com/us/app/multitimer-multiple-timers/id973421278",
+          "kind": "software",
+          "storePrice": 0,
+          "formattedPrice": "Free",
+          "rating": 4.74,
+          "ratingCount": 15776,
+          "version": "7.10.1",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6b/4c/e2/6b4ce28f-dbc4-f5f1-70a8-71e34d902a26/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/256x256bb.jpg",
+          "screenshots": [
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0e/57/02/0e57029e-7740-ac7d-f27c-2d738b70e50a/14fc3b00-c142-4b46-b458-50725402cf6d_En_5.5_1.png/392x696bb.png",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5e/09/d4/5e09d4b2-a045-8973-65e1-d4bf39de74cf/9edc6b6f-b870-431e-83eb-75c358d3204b_En_5.5_2.png/392x696bb.png",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4c/77/d9/4c77d958-11ca-197c-568b-bc0e82abb1fc/46aa2514-07ab-4fef-b846-5086fdcdeac3_En_5.5_3.png/392x696bb.png",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ba/d4/6d/bad46d9f-aa95-5530-2be4-1ae459befa42/2b7a5055-fe1f-4183-84dd-46fe6de1660a_En_5.5_4.png/392x696bb.png"
+          ]
+        },
+        "googlePlay": null,
+        "directUrl": null
+      },
+      "addedAt": "2026-12-08",
+      "verifiedAt": "2026-12-08",
+      "popularityScore": 26.268,
+      "activeDeals": [],
+      "dealHistory": []
+    },
+    {
+      "slug": "sun-seeker",
+      "name": "Sun Seeker",
+      "tagline": "3D AR solar path compass and flat map visualizer for photography, real estate, and garden planning.",
+      "summary": "Sun Seeker overlays the exact hourly arc of the sun onto your live camera view and satellite map for any date of the year, making it indispensable for checking apartment sunlight, solar panels, or backyard shade.",
+      "skipIf": "You only need simple sunrise and sunset timestamps that Apple Weather already provides.",
+      "category": "lifestyle",
+      "tags": [
+        "sunlight",
+        "ar",
+        "photography",
+        "gardening"
+      ],
+      "platforms": [
+        "ios",
+        "ipados",
+        "watchos",
+        "android"
+      ],
+      "pricing": {
+        "model": "pay-once",
+        "label": "$11.99 one-time",
+        "upfrontPrice": 11.99,
+        "lifetimePrice": 11.99,
+        "subscriptionPrice": null,
+        "notes": "Single $11.99 upfront purchase with zero subscription."
+      },
+      "developer": "Ajnaware Pty Ltd",
+      "website": "https://www.ozpda.com/sunseeker.php",
+      "maintainerApp": false,
+      "stores": {
+        "apple": {
+          "id": "330247123",
+          "bundleId": "com.yourcompany.SunSeeker",
+          "url": "https://apps.apple.com/us/app/sun-seeker-sunlight-tracker/id330247123",
+          "kind": "software",
+          "storePrice": 11.99,
+          "formattedPrice": "$11.99",
+          "rating": 4.83,
+          "ratingCount": 13024,
+          "version": "8.2.2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b5/d2/d6/b5d2d618-a95b-f7ea-1018-42596e12e22b/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/256x256bb.jpg",
+          "screenshots": [
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/63/5c/a8/635ca8d7-c290-f317-8e74-e111af89e3ef/8a24f098-5561-4fb0-82d8-20e0e69697a8_SunSeeker4.png/392x696bb.png",
+            "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b1/86/84/b1868418-d7f7-9845-081e-bfd2b7596960/mzl.yjobswfh.jpg/392x696bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/16/f8/f8/16f8f84b-2d79-5bc9-4f87-2f39b523b7d7/mzl.ecnvwtfk.jpg/392x696bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/02/7a/71/027a714b-9922-5917-9ae5-ad90772c19f7/mzl.ojfotajy.jpg/392x696bb.jpg"
+          ]
+        },
+        "googlePlay": null,
+        "directUrl": null
+      },
+      "addedAt": "2026-12-08",
+      "verifiedAt": "2026-12-08",
+      "popularityScore": 26.236,
+      "activeDeals": [],
+      "dealHistory": []
+    },
+    {
+      "slug": "heartwatch",
+      "name": "HeartWatch",
+      "tagline": "Deep Apple Watch heart rate, HRV, and workout zone dashboard paid once.",
+      "summary": "HeartWatch turns raw Apple Health heart measurements into color-coded daily trends for waking, resting, workout, and sleeping pulses. Like sister app AutoSleep, everything runs locally with a single upfront purchase.",
+      "skipIf": "You want guided workout videos or use a Garmin/Fitbit instead of Apple Watch.",
+      "category": "health",
+      "tags": [
+        "heart-rate",
+        "hrv",
+        "apple-watch",
+        "healthkit"
+      ],
+      "platforms": [
+        "ios",
+        "watchos"
+      ],
+      "pricing": {
+        "model": "pay-once",
+        "label": "$8.99 one-time",
+        "upfrontPrice": 8.99,
+        "lifetimePrice": 8.99,
+        "subscriptionPrice": null,
+        "notes": "Single $8.99 upfront App Store purchase. Zero recurring fees and zero cloud tracking."
+      },
+      "developer": "TANTSISSA HOLDINGS PTY LTD",
+      "website": "https://heartwatch.tantsissa.com/",
+      "maintainerApp": false,
+      "stores": {
+        "apple": {
+          "id": "1062745479",
+          "bundleId": "com.tantsissa.Heartbeat",
+          "url": "https://apps.apple.com/us/app/heartwatch-heart-rate-monitor/id1062745479",
+          "kind": "software",
+          "storePrice": 8.99,
+          "formattedPrice": "$8.99",
+          "rating": 4.68,
+          "ratingCount": 13654,
+          "version": "4.10",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/94/06/9b/94069b9f-c96c-279a-6d34-8fecf4aa7f9d/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/256x256bb.jpg",
+          "screenshots": [
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/62/91/95/629195c1-b029-e397-5451-f512840caaca/Frame_1_no_alpha.png/392x696bb.png",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/42/53/cb/4253cba3-2422-3258-ceac-80fa425b0efb/Frame_2_no_alpha.png/392x696bb.png",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e2/43/8e/e2438ebf-e9d8-807c-91ca-3c8347a2117b/Frame_3_no_alpha.png/392x696bb.png",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/59/a9/30/59a930cd-eb4c-553f-0c82-4f7c741fc4ed/Frame_4_no_alpha.png/392x696bb.png"
+          ]
+        },
+        "googlePlay": null,
+        "directUrl": null
+      },
+      "addedAt": "2026-12-08",
+      "verifiedAt": "2026-12-08",
+      "popularityScore": 25.548,
+      "activeDeals": [],
+      "dealHistory": []
+    },
+    {
+      "slug": "waterllama",
+      "name": "Waterllama",
+      "tagline": "Playful hydration tracker with drink hydration ratios, Apple Watch sync, and a lifetime unlock.",
+      "summary": "Waterllama calculates hydration differently for water, coffee, tea, and smoothies while keeping logging effortless from Lock Screen widgets and Apple Watch. Offers a one-time Lifetime Pro purchase.",
+      "skipIf": "You also want full calorie, macro, and meal logging in the same app.",
+      "category": "health",
+      "tags": [
+        "hydration",
+        "water",
+        "apple-design-award",
+        "widgets"
+      ],
+      "platforms": [
+        "ios",
+        "ipados",
+        "watchos"
+      ],
+      "pricing": {
+        "model": "lifetime-option",
+        "label": "Free · Lifetime option",
+        "upfrontPrice": 0,
+        "lifetimePrice": 39.99,
+        "subscriptionPrice": "Annual plan optional",
+        "notes": "Free water tracking; Lifetime Pro unlocks custom beverages, hydration challenges, and full character collection in one purchase."
+      },
+      "developer": "Llama Luna Apps Inc",
+      "website": "https://waterllama.com/",
+      "maintainerApp": false,
+      "stores": {
+        "apple": {
+          "id": "1454778585",
+          "bundleId": "com.vitalii.water",
+          "url": "https://apps.apple.com/us/app/water-tracker-waterllama/id1454778585",
+          "kind": "software",
+          "storePrice": 0,
+          "formattedPrice": "Free",
+          "rating": 4.87,
+          "ratingCount": 166024,
+          "version": "1.94.30",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/31/b5/6c/31b56c91-99de-2aea-ed44-448ed05345d0/AppIcon-Main-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/256x256bb.jpg",
+          "screenshots": [
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a9/04/e4/a904e43c-1136-5ab6-ef19-a5ddefa452db/094f4379-ff77-490a-80d4-f89ce9d37a85_1---water-tracker---water-reminder---drink.png/392x696bb.png",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a8/5e/41/a85e417c-4fea-ff6c-b7f7-190f88952443/180cb97f-35b4-4623-a4a8-e5d94ebbcda3_2---drink-water-tracker---drink-water-reminder---drink-tracker.png/392x696bb.png",
+            "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/23/ef/08/23ef0884-6a6e-1e31-803a-07321e4c4870/11c7ef47-7734-478b-ab82-9123e8f0dd80_3_-_waterminder_-_plant_nanny_-_water_reminder_free.png/392x696bb.png",
+            "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/aa/c1/bc/aac1bcd9-4a98-13f0-6659-b4be30472884/4befecc9-3f5b-408b-b198-4b628cffcbac_6_-_water_fasting_app_-_water_drinking_app.png/392x696bb.png"
+          ]
+        },
+        "googlePlay": null,
+        "directUrl": null
+      },
+      "addedAt": "2026-12-08",
+      "verifiedAt": "2026-12-08",
+      "popularityScore": 25.072,
+      "activeDeals": [],
+      "dealHistory": []
+    },
+    {
+      "slug": "stepsapp",
+      "name": "StepsApp",
+      "tagline": "Fast, colorful pedometer and daily walking ring tracker with an explicit one-time Pro option.",
+      "summary": "StepsApp reads Apple Health motion data to deliver clear daily, weekly, and monthly step charts, wheelchair tracking, and Live Activities. Unlock Pro once instead of paying a recurring fitness fee.",
+      "skipIf": "You want GPS trail navigation or structured marathon training plans.",
+      "category": "health",
+      "tags": [
+        "steps",
+        "walking",
+        "pedometer",
+        "healthkit"
+      ],
+      "platforms": [
+        "ios",
+        "ipados",
+        "watchos",
+        "android"
+      ],
+      "pricing": {
+        "model": "lifetime-option",
+        "label": "Free · Lifetime option",
+        "upfrontPrice": 0,
+        "lifetimePrice": 29.99,
+        "subscriptionPrice": "Annual plan optional",
+        "notes": "Strong free step counter; StepsApp Pro offers a one-time Lifetime unlock for full analytics, custom themes, and unlimited history."
+      },
+      "developer": "StepsApp GmbH",
+      "website": "https://steps.app/",
+      "maintainerApp": false,
+      "stores": {
+        "apple": {
+          "id": "1037595083",
+          "bundleId": "com.gunthermarktl.stepapp",
+          "url": "https://apps.apple.com/us/app/stepsapp-pedometer/id1037595083",
+          "kind": "software",
+          "storePrice": 0,
+          "formattedPrice": "Free",
+          "rating": 4.81,
+          "ratingCount": 308002,
+          "version": "8.16.3",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4d/a7/47/4da7479b-dd21-2a95-966e-acb756ad0514/AppIconNew-0-0-1x_U007ephone-0-1-0-sRGB-0-85-220.png/256x256bb.jpg",
+          "screenshots": [
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f8/f2/64/f8f2645a-f5b6-9c29-6e42-6b28783755a1/2259ae29-c352-4f85-87ff-2599f6490dd1_0_APP_IPHONE_55_0.png/392x696bb.png",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9a/69/cc/9a69cc0d-2126-bea8-d355-c8ddb847488b/3fb04dc2-bcb4-4a4d-8001-c7f8172fbdbd_2_APP_IPHONE_55_2.png/392x696bb.png",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5f/e4/f1/5fe4f1a0-3b1d-b532-2395-48be629f3d0d/7c337287-2418-4129-b3d1-7aa2b4e1ca2f_1_APP_IPHONE_55_1.png/392x696bb.png",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/db/2c/68/db2c682d-1567-ea6d-7e89-5cd9da01f19e/7f2c6ff9-cb33-46cc-abaf-434793b5cdd7_3_APP_IPHONE_55_3.png/392x696bb.png"
+          ]
+        },
+        "googlePlay": null,
+        "directUrl": null
+      },
+      "addedAt": "2026-12-08",
+      "verifiedAt": "2026-12-08",
+      "popularityScore": 24.763,
+      "activeDeals": [],
+      "dealHistory": []
+    },
+    {
+      "slug": "structured",
+      "name": "Structured",
+      "tagline": "Visual day timeline that turns calendars and tasks into a single scannable schedule.",
+      "summary": "Structured lays out every meeting, task, and free gap vertically on one clean timeline, making time visible for ADHD and visual thinkers. Offers a one-time Lifetime Pro unlock in addition to subscriptions.",
+      "skipIf": "You prefer loose unscheduled to-do lists rather than assigning times to tasks.",
+      "category": "focus",
+      "tags": [
+        "daily-planner",
+        "adhd",
+        "timeline",
+        "visual-schedule"
+      ],
+      "platforms": [
+        "ios",
+        "ipados",
+        "macos",
+        "watchos",
+        "android"
+      ],
+      "pricing": {
+        "model": "lifetime-option",
+        "label": "Free · ~$49.99 lifetime",
+        "upfrontPrice": 0,
+        "lifetimePrice": 49.99,
+        "subscriptionPrice": "$14.99/yr optional",
+        "notes": "Generous free timeline planner; Structured Pro (calendar sync, recurring tasks, Live Activities) offers a one-time Lifetime purchase."
+      },
+      "developer": "unorderly GmbH",
+      "website": "https://structured.app/",
+      "maintainerApp": false,
+      "stores": {
+        "apple": {
+          "id": "1499198946",
+          "bundleId": "com.leomehlig.today",
+          "url": "https://apps.apple.com/us/app/structured-daily-planner-todo/id1499198946",
+          "kind": "software",
+          "storePrice": 0,
+          "formattedPrice": "Free",
+          "rating": 4.79,
+          "ratingCount": 169786,
+          "version": "5.0.1",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/97/3e/25/973e2530-6714-c1c0-06aa-fee654f1d188/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/256x256bb.jpg",
+          "screenshots": [
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a7/02/35/a70235c7-bf98-15a8-7cc3-e6c597c2ca2d/6.9_baseline_1.jpg/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/08/16/1f/08161f74-1e5b-3317-1a09-78fc6d0b4a87/6.9__baseline_2.jpg/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/94/42/97/944297ca-f55a-978e-b171-bbde2e547daf/6.9__baseline_3.jpg/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6c/ba/b0/6cbab027-4485-d218-a85f-52bbc4aa9889/6.9__baseline_4.jpg/320x480bb.jpg"
+          ]
+        },
+        "googlePlay": null,
+        "directUrl": null
+      },
+      "addedAt": "2026-12-08",
+      "verifiedAt": "2026-12-08",
+      "popularityScore": 24.66,
+      "activeDeals": [],
+      "dealHistory": []
+    },
+    {
+      "slug": "darkroom",
+      "name": "Darkroom",
+      "tagline": "Fast native photo and video color-grading studio wired directly into Apple Photos with Forever unlock.",
+      "summary": "Darkroom edits directly on top of your Apple Photos library with zero duplicate imports, offering RAW curves, masks, video LUTs, and batch presets across iOS, iPadOS, and macOS with a one-time Forever option.",
+      "skipIf": "You need full Adobe Lightroom cloud catalog syncing to Windows.",
+      "category": "creative",
+      "tags": [
+        "photo-editor",
+        "video-editing",
+        "apple-photos",
+        "raw"
+      ],
+      "platforms": [
+        "ios",
+        "ipados",
+        "macos"
+      ],
+      "pricing": {
+        "model": "lifetime-option",
+        "label": "Free · Forever unlock",
+        "upfrontPrice": 0,
+        "lifetimePrice": 74.99,
+        "subscriptionPrice": "Annual plan optional",
+        "notes": "Strong free photo editor; Darkroom+ (video grading, masks, curves, Mac app) can be unlocked permanently via the Forever one-time purchase."
+      },
+      "developer": "Bergen Co.",
+      "website": "https://darkroom.co/",
+      "maintainerApp": false,
+      "stores": {
+        "apple": {
+          "id": "953286746",
+          "bundleId": "co.bergen.Darkroom",
+          "url": "https://apps.apple.com/us/app/darkroom-photo-video-editor/id953286746",
+          "kind": "software",
+          "storePrice": 0,
+          "formattedPrice": "Free",
+          "rating": 4.78,
+          "ratingCount": 29402,
+          "version": "7.7.1",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/30/c6/e3/30c6e311-56b3-bdde-b2b0-1f59eb1744c5/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/256x256bb.jpg",
+          "screenshots": [
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e4/7b/bc/e47bbcef-41ba-7fa0-4c6f-72efbd1be995/860502cb-b72a-474e-b89c-bcec75b94d34_55-1-masks.jpg/392x696bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9f/7d/4c/9f7d4c2f-bade-194a-eb3e-7ce1c60a0496/5ea2eb45-1299-46ee-875a-0746c380cb3f_55-2-sell.jpg/392x696bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/24/61/08/246108f9-1efe-3b43-59e9-6fabd260e122/9b66e9ba-536c-4b30-bc2e-5afa6288b487_55-3-presets.jpg/392x696bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3d/b4/e0/3db4e046-c41d-5bbd-4c3c-f4e6120cc1e7/8fe53768-1bf0-4553-9c40-b0362e59088e_55-4-grade.jpg/392x696bb.jpg"
+          ]
+        },
+        "googlePlay": null,
+        "directUrl": null
+      },
+      "addedAt": "2026-12-08",
+      "verifiedAt": "2026-12-08",
+      "popularityScore": 22.428,
+      "activeDeals": [],
+      "dealHistory": []
+    },
+    {
+      "slug": "merlin-bird-id",
+      "name": "Merlin Bird ID",
+      "tagline": "100% free bird sound and photo identifier built by the Cornell Lab of Ornithology.",
+      "summary": "Merlin Bird ID listens in real time to identify singing birds around your yard or trail offline, paired with high-resolution field guides and photo ID. Completely free forever with zero ads or subscriptions.",
+      "skipIf": "You are looking strictly for indoor botanical or garden maintenance tracking.",
+      "category": "plants",
+      "tags": [
+        "nature",
+        "birds",
+        "sound-id",
+        "offline"
+      ],
+      "platforms": [
+        "ios",
+        "ipados",
+        "android"
+      ],
+      "pricing": {
+        "model": "free-forever",
+        "label": "Free forever",
+        "upfrontPrice": 0,
+        "lifetimePrice": 0,
+        "subscriptionPrice": null,
+        "notes": "100% free forever, funded by the Cornell Lab of Ornithology. Offline regional bird packs included free."
+      },
+      "developer": "Cornell University",
+      "website": "https://merlin.allaboutbirds.org/",
+      "maintainerApp": false,
+      "stores": {
+        "apple": {
+          "id": "773457673",
+          "bundleId": "edu.cornell.birds.merlin",
+          "url": "https://apps.apple.com/us/app/merlin-bird-id-by-cornell-lab/id773457673",
+          "kind": "software",
+          "storePrice": 0,
+          "formattedPrice": "Free",
+          "rating": 4.86,
+          "ratingCount": 114093,
+          "version": "4.3.1",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4c/9b/65/4c9b6580-123e-956d-bae3-9b10f5c9d23e/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/256x256bb.jpg",
+          "screenshots": [
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/72/97/bd/7297bddd-890e-e372-5d30-801a716d73c2/a6b7e521-aa2e-49a0-9db6-39fcd401273b_1.png/392x696bb.png",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/33/6b/81/336b8145-24cb-666f-4767-27b018dfc17b/8bbdc76c-95c9-4549-81f1-61b2de3a91d5_2.png/392x696bb.png",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e6/c7/b7/e6c7b78b-36b9-617e-97af-829ec6675c69/078e6700-6b93-4c27-a6c5-0988f9e1c859_3.png/392x696bb.png",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e3/62/ff/e362ffc7-ce82-f469-82c3-424586be813c/aa96ddf1-ce06-4cc8-80c8-ea2de4f73c25_7.png/392x696bb.png"
+          ]
+        },
+        "googlePlay": null,
+        "directUrl": null
+      },
+      "addedAt": "2026-12-08",
+      "verifiedAt": "2026-12-08",
+      "popularityScore": 22.4,
+      "activeDeals": [],
+      "dealHistory": []
+    },
+    {
+      "slug": "libby",
+      "name": "Libby",
+      "tagline": "Borrow ebooks, audiobooks, and magazines 100% free with your public library card.",
+      "summary": "Libby connects directly to thousands of public libraries so you can read on iPhone, iPad, or Kindle and listen to audiobooks in CarPlay without paying a monthly Audible or Kindle Unlimited subscription.",
+      "skipIf": "You want instant zero-wait access to brand-new bestsellers without library hold queues.",
+      "category": "reading",
+      "tags": [
+        "ebooks",
+        "audiobooks",
+        "library",
+        "reading"
+      ],
+      "platforms": [
+        "ios",
+        "ipados",
+        "android",
+        "web"
+      ],
+      "pricing": {
+        "model": "free-forever",
+        "label": "Free forever",
+        "upfrontPrice": 0,
+        "lifetimePrice": 0,
+        "subscriptionPrice": null,
+        "notes": "100% free forever with any participating public library card. Zero ads or in-app purchases."
+      },
+      "developer": "OverDrive, Inc.",
+      "website": "https://libbyapp.com/",
+      "maintainerApp": false,
+      "stores": {
+        "apple": {
+          "id": "1076402606",
+          "bundleId": "com.overdrive.dewey",
+          "url": "https://apps.apple.com/us/app/libby-the-library-app/id1076402606",
+          "kind": "software",
+          "storePrice": 0,
+          "formattedPrice": "Free",
+          "rating": 4.85,
+          "ratingCount": 4662188,
+          "version": "9.2.7",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/10/23/62/10236224-4fbf-2e10-1026-2b6857694d43/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/256x256bb.jpg",
+          "screenshots": [
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/95/65/a3/9565a318-058e-706f-413f-11afed8c7cf4/01-libby-app-store.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/89/a1/ff/89a1ff3c-4d4d-e54b-5744-404461a8123d/02-libby-app-store.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fe/43/bb/fe43bba9-1ed5-4ffc-44ea-a22a057b868e/03-libby-app-store.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/be/0a/28/be0a2857-33eb-114b-b0ec-5d6bb59fc952/04-libby-app-store.png/320x480bb.jpg"
+          ]
+        },
+        "googlePlay": null,
+        "directUrl": null
+      },
+      "addedAt": "2026-12-08",
+      "verifiedAt": "2026-12-08",
+      "popularityScore": 22.353,
+      "activeDeals": [],
+      "dealHistory": []
+    },
+    {
+      "slug": "sorted-3",
+      "name": "Sorted³",
+      "tagline": "Unified timeline that auto-schedules tasks, calendar events, and notes into your day.",
+      "summary": "Sorted³ combines time blocking with one-tap auto-scheduling so late meetings automatically ripple through the rest of your afternoon. The Pro unlock is a one-time purchase with zero recurring fee.",
+      "skipIf": "You only want a simple checklist without assigning durations or time blocks.",
+      "category": "productivity",
+      "tags": [
+        "time-blocking",
+        "calendar",
+        "tasks",
+        "planning"
+      ],
+      "platforms": [
+        "ios",
+        "ipados",
+        "macos",
+        "watchos"
+      ],
+      "pricing": {
+        "model": "pay-once",
+        "label": "Free core · ~$14.99 unlock",
+        "upfrontPrice": 0,
+        "lifetimePrice": 14.99,
+        "subscriptionPrice": null,
+        "notes": "Free core app with a single one-time Pro unlock on iOS/iPadOS (separate one-time macOS unlock). No subscription tier."
+      },
+      "developer": "StaySorted Limited",
+      "website": "https://www.sortedapp.com/",
+      "maintainerApp": false,
+      "stores": {
+        "apple": {
+          "id": "1306893526",
+          "bundleId": "com.staysorted.Sorted",
+          "url": "https://apps.apple.com/us/app/sorted-calendar-notes-tasks/id1306893526",
+          "kind": "software",
+          "storePrice": 0,
+          "formattedPrice": "Free",
+          "rating": 4.67,
+          "ratingCount": 4065,
+          "version": "3.15",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/76/00/f2/7600f2ef-1b86-1408-88d0-0fd8929bac73/AppIcon-0-0-1x_U007emarketing-0-0-0-8-0-0-85-220.png/256x256bb.jpg",
+          "screenshots": [
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource124/v4/42/37/18/423718eb-712b-a5b5-16f8-13d6e685d476/67610611-f3dc-45d7-a366-07db76c43bc5_iPhone8Plus-01.png/392x696bb.png",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource124/v4/ec/1d/e5/ec1de5b4-6eda-59d0-8519-62301fa7ab92/6ec52690-1d73-4a9e-8b83-03f8ad3935ba_iPhone8Plus-02.png/392x696bb.png",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource114/v4/a4/79/0a/a4790a4c-ce55-f827-8182-d2878a75c179/a52270c6-8b4f-4207-a255-d355d19b34a9_iPhone8Plus-03.png/392x696bb.png",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource124/v4/6b/cc/af/6bccafd6-f376-f7ea-3b18-6dec59fa162c/922a0317-8d43-4496-95a5-d08829373621_iPhone8Plus-04.png/392x696bb.png"
+          ]
+        },
+        "googlePlay": null,
+        "directUrl": null
+      },
+      "addedAt": "2026-12-08",
+      "verifiedAt": "2026-12-08",
+      "popularityScore": 22.254,
+      "activeDeals": [],
+      "dealHistory": []
+    },
+    {
+      "slug": "apple-journal",
+      "name": "Journal",
+      "tagline": "Private on-device daily journal built by Apple with photo, location, and workout reflection prompts.",
+      "summary": "Apple Journal turns everyday moments, photos, music, and workouts into private writing prompts locked behind Face ID and encrypted iCloud sync completely free forever.",
+      "skipIf": "You need multi-journal tags, Markdown export, or full Mac/web access (look at Obsidian or Day One).",
+      "category": "lifestyle",
+      "tags": [
+        "journaling",
+        "privacy",
+        "diary",
+        "apple"
+      ],
+      "platforms": [
+        "ios",
+        "ipados"
+      ],
+      "pricing": {
+        "model": "free-forever",
+        "label": "Free forever",
+        "upfrontPrice": 0,
+        "lifetimePrice": 0,
+        "subscriptionPrice": null,
+        "notes": "100% free from Apple with end-to-end encrypted iCloud backup and zero subscription."
+      },
+      "developer": "Apple Inc.",
+      "website": "https://www.apple.com/ios/",
+      "maintainerApp": false,
+      "stores": {
+        "apple": {
+          "id": "6447391597",
+          "bundleId": "com.apple.journal",
+          "url": "https://apps.apple.com/us/app/journal/id6447391597",
+          "kind": "software",
+          "storePrice": 0,
+          "formattedPrice": "Free",
+          "rating": 4.77,
+          "ratingCount": 351151,
+          "version": "1.12",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/21/ac/78/21ac7835-8a35-8137-b912-890e3d7f1043/journalCalistoga-0-0-1x_U007epad-0-1-85-220.png/256x256bb.jpg",
+          "screenshots": [
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/67/79/99/677999e4-bf5e-8e56-ba4b-99215cd96d22/iPhone_0_Hero.PNG/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1a/2c/da/1a2cdae8-2f8f-7b89-5086-c439ad048dfe/iPhone_1_Prompts.PNG/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c5/8c/e2/c58ce216-6b0d-c67c-f72a-92f965656446/iPhone_1_Sidebar.PNG/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d3/f1/7c/d3f17cbc-41c7-ce16-4950-96de22b575a8/iPhone_2_Suggestions.png/320x480bb.jpg"
+          ]
+        },
+        "googlePlay": null,
+        "directUrl": null
+      },
+      "addedAt": "2026-12-08",
+      "verifiedAt": "2026-12-08",
+      "popularityScore": 21.985,
+      "activeDeals": [],
+      "dealHistory": []
+    },
+    {
+      "slug": "goblin-tools",
+      "name": "Goblin Tools",
+      "tagline": "Neurodivergent toolkit that breaks overwhelming tasks into tiny concrete steps for $0.99.",
+      "summary": "Goblin Tools packs Magic ToDo task breakdown, Formalizer tone rewriting, Estimator time guesses, and Chef meal ideas into one straightforward utility. The mobile app costs $0.99 once to fund server costs with no subscription.",
+      "skipIf": "You want offline-only processing or a traditional calendar-linked task manager.",
+      "category": "focus",
+      "tags": [
+        "adhd",
+        "task-breakdown",
+        "neurodivergent",
+        "accessibility"
+      ],
+      "platforms": [
+        "ios",
+        "ipados",
+        "android",
+        "web"
+      ],
+      "pricing": {
+        "model": "pay-once",
+        "label": "$0.99 one-time",
+        "upfrontPrice": 0.99,
+        "lifetimePrice": 0.99,
+        "subscriptionPrice": null,
+        "notes": "Single $0.99 upfront purchase on iOS (web version is free). Zero ads and zero subscription."
+      },
+      "developer": "Skyhook",
+      "website": "https://goblin.tools/",
+      "maintainerApp": false,
+      "stores": {
+        "apple": {
+          "id": "6449003064",
+          "bundleId": "com.goblintools",
+          "url": "https://apps.apple.com/us/app/goblin-tools/id6449003064",
+          "kind": "software",
+          "storePrice": 0.99,
+          "formattedPrice": "$0.99",
+          "rating": 4.76,
+          "ratingCount": 3084,
+          "version": "2.1.1",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/78/bf/c9/78bfc938-dc36-764d-16a7-46bc36731f2b/AppIcon-1x_U007epad-0-1-85-220-0.png/256x256bb.jpg",
+          "screenshots": [
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a3/d7/11/a3d71155-27e2-919f-c489-a15d2cf41f24/30e52f3b-a155-4043-b758-23a38e1d4488_IMG_0012.PNG/392x696bb.png"
+          ]
+        },
+        "googlePlay": null,
+        "directUrl": null
+      },
+      "addedAt": "2026-12-08",
+      "verifiedAt": "2026-12-08",
+      "popularityScore": 21.932,
+      "activeDeals": [],
+      "dealHistory": []
+    },
+    {
+      "slug": "infuse",
+      "name": "Infuse",
+      "tagline": "Reference-grade media player for Plex, Jellyfin, NAS, and local MKV/HDR videos with Lifetime Pro.",
+      "summary": "Infuse plays virtually any video format smoothly across iPhone, iPad, Mac, and Apple TV with automatic artwork, Trakt sync, and Spatial Audio. Offers a Family-Shareable Lifetime Pro unlock.",
+      "skipIf": "You only watch streaming services like Netflix or Apple TV+ and own no local media files.",
+      "category": "lifestyle",
+      "tags": [
+        "video-player",
+        "plex",
+        "nas",
+        "apple-tv"
+      ],
+      "platforms": [
+        "ios",
+        "ipados",
+        "macos"
+      ],
+      "pricing": {
+        "model": "lifetime-option",
+        "label": "Free · $99.99 lifetime",
+        "upfrontPrice": 0,
+        "lifetimePrice": 99.99,
+        "subscriptionPrice": "$12.99/yr optional",
+        "notes": "Free standard player; Infuse Pro (4K HDR, Dolby, cloud/NAS streaming) offers a Family-Shareable one-time Lifetime purchase."
+      },
+      "developer": "Firecore, LLC",
+      "website": "https://firecore.com/infuse",
+      "maintainerApp": false,
+      "stores": {
+        "apple": {
+          "id": "1136220934",
+          "bundleId": "com.firecore.infuse",
+          "url": "https://apps.apple.com/us/app/infuse/id1136220934",
+          "kind": "software",
+          "storePrice": 0,
+          "formattedPrice": "Free",
+          "rating": 4.67,
+          "ratingCount": 28808,
+          "version": "8.5.12",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f9/b0/28/f9b0288d-2537-4556-9f8a-bdd6ed2b4060/AppIcon-0-0-1x_U007epad-0-11-0-0-0-0-85-220.png/256x256bb.jpg",
+          "screenshots": [
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f2/14/57/f21457e4-1c35-9b02-c048-25e612ad89ca/01-library-en.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1d/ad/a8/1dada8bc-63da-f724-c84b-563db37c4762/02-movie-detail-en.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/46/d5/92/46d5925f-671b-cc8b-d320-efff9220b6df/03-find-fast-en.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5f/ee/ec/5feeec83-55fd-ef9d-08e2-97666c4ec905/04-by-genre-en.png/320x480bb.jpg"
+          ]
+        },
+        "googlePlay": null,
+        "directUrl": null
+      },
+      "addedAt": "2026-12-08",
+      "verifiedAt": "2026-12-08",
+      "popularityScore": 21.868,
+      "activeDeals": [],
+      "dealHistory": []
+    },
+    {
+      "slug": "lumy",
+      "name": "Lumy",
+      "tagline": "Golden hour, blue hour, sun azimuth, and moonrise planner for photographers and filmmakers.",
+      "summary": "Lumy gives landscape photographers and cinematographers instant Lock Screen widgets, Watch complications, and location-based sun/moon timing so you never miss good light. Paid once upfront.",
+      "skipIf": "You want full 3D terrain shadow simulation (look at PhotoPills or Sun Seeker instead).",
+      "category": "creative",
+      "tags": [
+        "photography",
+        "golden-hour",
+        "widgets",
+        "apple-watch"
+      ],
+      "platforms": [
+        "ios",
+        "ipados",
+        "macos",
+        "watchos"
+      ],
+      "pricing": {
+        "model": "pay-once",
+        "label": "$6.99 one-time",
+        "upfrontPrice": 6.99,
+        "lifetimePrice": 6.99,
+        "subscriptionPrice": null,
+        "notes": "Single $6.99 upfront universal purchase across Apple devices. Zero subscription."
+      },
+      "developer": "Raja Vijayaraman",
+      "website": "https://lumy.app/",
+      "maintainerApp": false,
+      "stores": {
+        "apple": {
+          "id": "908905093",
+          "bundleId": "com.appatakkars.lumy",
+          "url": "https://apps.apple.com/us/app/lumy/id908905093",
+          "kind": "software",
+          "storePrice": 6.99,
+          "formattedPrice": "$6.99",
+          "rating": 4.81,
+          "ratingCount": 2504,
+          "version": "2026.2.4",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/95/a4/33/95a43399-296b-e9b3-0ed7-744f83af262c/lumy_v1-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/256x256bb.jpg",
+          "screenshots": [
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ce/69/9c/ce699cdb-6980-ac3a-4a48-87c17587f033/03_APP_IPHONE_65.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/42/52/21/425221b3-af9d-c950-f912-3d4c9ddc046e/02_APP_IPHONE_65.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e0/53/75/e05375fa-95aa-99f5-b79b-5cfd49b17b27/06_APP_IPHONE_65.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/96/8b/82/968b82f6-2afe-4cc9-b3e6-b786705866c2/07_APP_IPHONE_65.png/320x480bb.jpg"
+          ]
+        },
+        "googlePlay": null,
+        "directUrl": null
+      },
+      "addedAt": "2026-12-08",
+      "verifiedAt": "2026-12-08",
+      "popularityScore": 21.59,
+      "activeDeals": [],
+      "dealHistory": []
+    },
+    {
+      "slug": "be-focused-pro",
+      "name": "Be Focused Pro",
+      "tagline": "Classic Pomodoro timer with task intervals, CSV export, and iCloud sync paid once.",
+      "summary": "Be Focused Pro pairs customizable work and break intervals with simple per-task progress tracking and daily goal reports across Apple devices. Pay once upfront instead of renting a timer every month.",
+      "skipIf": "You want gamified virtual forests, ambient audio mixers, or hard app-blocking via Screen Time.",
+      "category": "focus",
+      "tags": [
+        "pomodoro",
+        "timers",
+        "icloud",
+        "productivity"
+      ],
+      "platforms": [
+        "ios",
+        "ipados",
+        "macos",
+        "watchos"
+      ],
+      "pricing": {
+        "model": "pay-once",
+        "label": "$19.99 one-time",
+        "upfrontPrice": 19.99,
+        "lifetimePrice": 19.99,
+        "subscriptionPrice": null,
+        "notes": "One-time upfront purchase with no recurring subscription fees and no ads."
+      },
+      "developer": "Denys Ievenko",
+      "website": "https://xwavesoft.com/be-focused-pro-for-iphone-ipad-mac-os-x.html",
+      "maintainerApp": false,
+      "stores": {
+        "apple": {
+          "id": "953426154",
+          "bundleId": "com.xwavesoft.pomodoro",
+          "url": "https://apps.apple.com/us/app/be-focused-pro-focus-timer/id953426154",
+          "kind": "software",
+          "storePrice": 19.99,
+          "formattedPrice": "$19.99",
+          "rating": 4.64,
+          "ratingCount": 2979,
+          "version": "2.8",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ed/6b/a5/ed6ba540-2f46-cdfe-56a1-966890d2ead0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/256x256bb.jpg",
+          "screenshots": [
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1f/58/03/1f580366-2bdd-baf2-233f-57fce6fcf085/1.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f4/76/66/f47666c5-bfa2-8bc6-ac0e-e08dd3f8c266/2.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c3/2f/e7/c32fe76e-3f33-e155-e57f-f87383bb53f0/3.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/46/c4/5b/46c45b39-1c35-00cf-51ca-efae896d32c4/4.png/320x480bb.jpg"
+          ]
+        },
+        "googlePlay": null,
+        "directUrl": null
+      },
+      "addedAt": "2026-12-08",
+      "verifiedAt": "2026-12-08",
+      "popularityScore": 21.287,
+      "activeDeals": [],
+      "dealHistory": []
+    },
+    {
+      "slug": "due",
+      "name": "Due",
+      "tagline": "Persistent reminders and countdown timers that keep nudging until you mark them done.",
+      "summary": "Due fixes the biggest flaw of standard reminders: forgetting after a single notification vanishes. Auto-snooze pings you at customizable intervals until you complete or reschedule, backed by quick natural-language entry and reusable timers.",
+      "skipIf": "You want full project management hierarchies or dislike repeated reminder alerts.",
+      "category": "productivity",
+      "tags": [
+        "reminders",
+        "timers",
+        "adhd-friendly",
+        "icloud"
+      ],
+      "platforms": [
+        "ios",
+        "ipados",
+        "macos",
+        "watchos"
+      ],
+      "pricing": {
+        "model": "pay-once",
+        "label": "$7.99 one-time",
+        "upfrontPrice": 7.99,
+        "lifetimePrice": 7.99,
+        "subscriptionPrice": null,
+        "notes": "Pay once upfront for permanent ownership of the app and current features; optional non-renewing upgrade passes exist only if you want future major-version additions."
+      },
+      "developer": "Due Apps LLP",
+      "website": "https://www.dueapp.com/",
+      "maintainerApp": false,
+      "stores": {
+        "apple": {
+          "id": "390017969",
+          "bundleId": "com.phocusllp.due",
+          "url": "https://apps.apple.com/us/app/due-reminders-timers/id390017969",
+          "kind": "software",
+          "storePrice": 7.99,
+          "formattedPrice": "$7.99",
+          "rating": 4.66,
+          "ratingCount": 2858,
+          "version": "26.7",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/80/10/88/801088d3-d576-83f9-25f1-de7f080ea0d3/AppIcon-Default-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/256x256bb.jpg",
+          "screenshots": [
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/46/7e/41/467e412a-9a61-fa7a-2efd-621db37c56d5/01-Keeps-reminding.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cc/5f/e3/cc5fe359-cec2-08ac-7287-7a6507e51b2d/02-Snooze-from-Lock-Screen.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e1/16/0d/e1160d6a-504f-ebfc-1bd4-59073dc9a186/03-Tap-to-set-times.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f3/70/52/f370528d-c94c-d97e-cf11-7f1e8afb33c2/04-Or-just-type-it.png/320x480bb.jpg"
+          ]
+        },
+        "googlePlay": null,
+        "directUrl": null
+      },
+      "addedAt": "2026-12-08",
+      "verifiedAt": "2026-12-08",
+      "popularityScore": 21.268,
+      "activeDeals": [],
+      "dealHistory": []
+    },
+    {
+      "slug": "freeform",
+      "name": "Freeform",
+      "tagline": "Infinite Apple-native whiteboard canvas for moodboards, diagrams, and Apple Pencil brainstorming.",
+      "summary": "Freeform gives you an unlimited zoomable canvas with sticky notes, connectors, embedded PDFs, and real-time iCloud collaboration across iPhone, iPad, and Mac completely free forever.",
+      "skipIf": "You need cross-platform browser collaboration with Windows or Android teammates.",
+      "category": "creative",
+      "tags": [
+        "whiteboard",
+        "diagrams",
+        "apple-pencil",
+        "brainstorming"
+      ],
+      "platforms": [
+        "ios",
+        "ipados",
+        "macos"
+      ],
+      "pricing": {
+        "model": "free-forever",
+        "label": "Free forever",
+        "upfrontPrice": 0,
+        "lifetimePrice": 0,
+        "subscriptionPrice": null,
+        "notes": "100% free from Apple with iCloud sync and zero seat fees."
+      },
+      "developer": "Apple Inc.",
+      "website": "https://www.apple.com/ios/",
+      "maintainerApp": false,
+      "stores": {
+        "apple": {
+          "id": "6443742539",
+          "bundleId": "com.apple.freeform",
+          "url": "https://apps.apple.com/us/app/freeform/id6443742539",
+          "kind": "software",
+          "storePrice": 0,
+          "formattedPrice": "Free",
+          "rating": 4.55,
+          "ratingCount": 455036,
+          "version": "2.11",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/30/02/e4/3002e4db-623c-9dab-162e-5b59e7d7df1b/FreeformCalistoga-0-0-1x_U007epad-0-1-85-220.png/256x256bb.jpg",
+          "screenshots": [
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b9/0b/26/b90b26b3-e1f2-9878-b553-86d9ac0eb63a/00_CreatorStudio-iPhone6p9-iOS26-USEN-Wrapper4.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/76/09/49/76094993-1080-f989-4122-f0b373380dcc/01_01_rich-media.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b7/fe/11/b7fe1159-3c2c-0927-675b-17b32e3dd7c2/02_02_pattern-study.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/db/0d/94/db0d940c-fe4f-4f08-e893-0ccf6c16faf8/03_03_collaboration.png/320x480bb.jpg"
+          ]
+        },
+        "googlePlay": null,
+        "directUrl": null
+      },
+      "addedAt": "2026-12-08",
+      "verifiedAt": "2026-12-08",
+      "popularityScore": 20.971,
+      "activeDeals": [],
+      "dealHistory": []
+    },
+    {
+      "slug": "procreate-pocket",
+      "name": "Procreate Pocket",
+      "tagline": "Full-featured Procreate illustration engine scaled for sketching on iPhone, paid once.",
+      "summary": "Procreate Pocket brings custom brushes, full layering, time-lapse replay, and PSD export to iPhone for a single $5.99 upfront purchase with zero subscription fees.",
+      "skipIf": "You primarily draw on iPad with Apple Pencil (get the full iPad Procreate instead).",
+      "category": "creative",
+      "tags": [
+        "illustration",
+        "sketching",
+        "iphone",
+        "art"
+      ],
+      "platforms": [
+        "ios",
+        "ipados"
+      ],
+      "pricing": {
+        "model": "pay-once",
+        "label": "$5.99 one-time",
+        "upfrontPrice": 5.99,
+        "lifetimePrice": 5.99,
+        "subscriptionPrice": null,
+        "notes": "Single $5.99 upfront purchase on iPhone. Zero in-app subscriptions."
+      },
+      "developer": "Savage Interactive Pty Ltd",
+      "website": "https://procreate.com/pocket",
+      "maintainerApp": false,
+      "stores": {
+        "apple": {
+          "id": "916366645",
+          "bundleId": "au.com.savageinteractive.procreate-pocket",
+          "url": "https://apps.apple.com/us/app/procreate-pocket/id916366645",
+          "kind": "software",
+          "storePrice": 5.99,
+          "formattedPrice": "$5.99",
+          "rating": 3.81,
+          "ratingCount": 13005,
+          "version": "5.0.3",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c7/ec/1a/c7ec1a3f-fc0c-f1fd-5173-69b5da1cfd1d/AppIcon-pocket-0-0-1x_U007ephone-0-1-0-sRGB-0-85-220.png/256x256bb.jpg",
+          "screenshots": [
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2a/d7/df/2ad7df79-aa3a-5ad3-79fb-e9506c0a797e/1.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/64/cd/79/64cd790d-07b9-3b1d-1cca-e482e75793a7/2.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1e/b1/df/1eb1df5f-14c5-776f-5635-83a8693fc11b/3.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/36/d3/2c/36d32c72-9b16-c37e-5e21-2b7b695b97c4/5.png/320x480bb.jpg"
+          ]
+        },
+        "googlePlay": null,
+        "directUrl": null
+      },
+      "addedAt": "2026-12-08",
+      "verifiedAt": "2026-12-08",
+      "popularityScore": 20.692,
+      "activeDeals": [],
+      "dealHistory": []
+    },
+    {
+      "slug": "bitwarden",
+      "name": "Bitwarden",
+      "tagline": "Audited open-source password manager with unlimited free passwords and unlimited devices.",
+      "summary": "Bitwarden gives you cross-platform autofill, passkeys, and end-to-end encrypted vault sync across iPhone, Mac, Windows, and Linux free forever, with an optional low-cost plan only for built-in TOTP and file attachments.",
+      "skipIf": "You only use Apple devices and are completely happy with Apple Passwords.",
+      "category": "utilities",
+      "tags": [
+        "passwords",
+        "security",
+        "open-source",
+        "cross-platform"
+      ],
+      "platforms": [
+        "ios",
+        "ipados",
+        "macos",
+        "watchos",
+        "android",
+        "windows",
+        "web"
+      ],
+      "pricing": {
+        "model": "free-forever",
+        "label": "Free forever",
+        "upfrontPrice": 0,
+        "lifetimePrice": 0,
+        "subscriptionPrice": null,
+        "notes": "Unlimited passwords, passkeys, and synced devices are free forever and open-source."
+      },
+      "developer": "Bitwarden Inc",
+      "website": "https://bitwarden.com/",
+      "maintainerApp": false,
+      "stores": {
+        "apple": {
+          "id": "1137397744",
+          "bundleId": "com.8bit.bitwarden",
+          "url": "https://apps.apple.com/us/app/bitwarden-password-manager/id1137397744",
+          "kind": "software",
+          "storePrice": 0,
+          "formattedPrice": "Free",
+          "rating": 4.76,
+          "ratingCount": 37761,
+          "version": "2026.11.0",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5d/10/c7/5d10c767-7445-7be0-3fc0-7b358e4b2be0/AppIcon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.jpg",
+          "screenshots": [
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b3/81/4f/b3814f0f-daec-d0a0-dd7a-44a2345b1cdd/apple-store-mobile-1.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/15/9f/45/159f45b7-cd76-7dee-5d3a-934d0760b0f2/apple-store-mobile-2.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/93/62/ba/9362ba31-2f78-6a30-c995-e660e55444d7/apple-store-mobile-3.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5b/2b/6a/5b2b6a12-7588-ef6f-c1f0-93149bf7ceaf/apple-store-mobile-4.png/320x480bb.jpg"
+          ]
+        },
+        "googlePlay": null,
+        "directUrl": null
+      },
+      "addedAt": "2026-12-08",
+      "verifiedAt": "2026-12-08",
+      "popularityScore": 20.48,
+      "activeDeals": [],
+      "dealHistory": []
+    },
+    {
+      "slug": "calzy",
+      "name": "Calzy",
+      "tagline": "Apple Design Award everyday calculator with drag-and-drop Memory Area and tax/history bookmarks.",
+      "summary": "Calzy upgrades the standard calculator with a live Memory Area for storing intermediate numbers, labeled bookmarks, natural expression preview, and Face ID private history for a single $1.99 fee.",
+      "skipIf": "You need RPN stack entry or binary programmer bit-shifting (get PCalc instead).",
+      "category": "utilities",
+      "tags": [
+        "calculator",
+        "apple-design-award",
+        "everyday",
+        "bookmarks"
+      ],
+      "platforms": [
+        "ios",
+        "ipados",
+        "macos",
+        "watchos"
+      ],
+      "pricing": {
+        "model": "pay-once",
+        "label": "$1.99 one-time",
+        "upfrontPrice": 1.99,
+        "lifetimePrice": 1.99,
+        "subscriptionPrice": null,
+        "notes": "Single $1.99 upfront purchase with zero ads and zero subscription."
+      },
+      "developer": "Raja Vijayaraman",
+      "website": "https://calzy.app/",
+      "maintainerApp": false,
+      "stores": {
+        "apple": {
+          "id": "623690732",
+          "bundleId": "com.waplestuff.calzy",
+          "url": "https://apps.apple.com/us/app/calzy/id623690732",
+          "kind": "software",
+          "storePrice": 1.99,
+          "formattedPrice": "$1.99",
+          "rating": 4.71,
+          "ratingCount": 1950,
+          "version": "4.0",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/28/b9/17/28b9177d-4094-844a-24be-787599ed8da0/calzy_v3-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/256x256bb.jpg",
+          "screenshots": [
+            "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/48/e4/44/48e444ad-36fc-ae00-0fbf-a244b9ce6f5c/8de63a39-ed0d-4373-aa13-9de27e808587_01_APP_IPHONE_55.png/392x696bb.png",
+            "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/07/d3/11/07d31158-7989-dac5-2d55-782abacffd5e/b526234f-f077-4e40-b679-a88a6045c72a_02_APP_IPHONE_55.png/392x696bb.png",
+            "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5f/31/28/5f312809-453f-5121-c393-40e96f401555/5a75e6b4-f3db-4646-bcd1-d00de4c55269_03_APP_IPHONE_55.png/392x696bb.png",
+            "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/65/34/cd/6534cd2b-738a-0f30-daab-1793c9d303a1/2ca664b5-f2a7-4559-90dc-2f1dd8527c50_04_APP_IPHONE_55.png/392x696bb.png"
+          ]
+        },
+        "googlePlay": null,
+        "directUrl": null
+      },
+      "addedAt": "2026-12-08",
+      "verifiedAt": "2026-12-08",
+      "popularityScore": 20.469,
+      "activeDeals": [],
+      "dealHistory": []
+    },
+    {
+      "slug": "goodtask",
+      "name": "GoodTask",
+      "tagline": "Power-user task and calendar layer built directly on top of Apple Reminders.",
+      "summary": "GoodTask adds Kanban boards, smart lists, quick actions, and calendar timelines while storing every task inside native Apple Reminders and Calendar. Your data stays in iCloud and unlocks with a single one-time Pro purchase.",
+      "skipIf": "You prefer an ultra-minimal to-do screen with minimal settings to configure.",
+      "category": "productivity",
+      "tags": [
+        "apple-reminders",
+        "tasks",
+        "calendar",
+        "kanban"
+      ],
+      "platforms": [
+        "ios",
+        "ipados",
+        "macos",
+        "watchos"
+      ],
+      "pricing": {
+        "model": "pay-once",
+        "label": "Free trial · ~$9.99 unlock",
+        "upfrontPrice": 0,
+        "lifetimePrice": 9.99,
+        "subscriptionPrice": null,
+        "notes": "Free 14-day trial followed by a single one-time Pro unlock on iOS (separate one-time license on macOS). No subscription."
+      },
+      "developer": "haha Interactive",
+      "website": "https://goodtaskapp.com/",
+      "maintainerApp": false,
+      "stores": {
+        "apple": {
+          "id": "1068039220",
+          "bundleId": "com.hahainteractive.GoodTask3",
+          "url": "https://apps.apple.com/us/app/goodtask-to-do-list-planner/id1068039220",
+          "kind": "software",
+          "storePrice": 0,
+          "formattedPrice": "Free",
+          "rating": 4.6,
+          "ratingCount": 2045,
+          "version": "8.7.5",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/04/81/aa/0481aae0-7e22-8997-f6ce-72b0a2e29480/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/256x256bb.jpg",
+          "screenshots": [
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/af/ca/aa/afcaaa99-b4fc-4596-3d1c-c11d889ab9ad/01_APP_IPHONE_67.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/12/8a/56/128a5695-ef81-735b-3883-0a4783275604/02_APP_IPHONE_67.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/45/aa/9e/45aa9ede-881f-af76-f766-c2202e87b56a/03_APP_IPHONE_67.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4d/d6/09/4dd60933-3a60-b3e5-c9d7-85b86257d112/04_APP_IPHONE_67.png/320x480bb.jpg"
+          ]
+        },
+        "googlePlay": null,
+        "directUrl": null
+      },
+      "addedAt": "2026-12-08",
+      "verifiedAt": "2026-12-08",
+      "popularityScore": 20.115,
+      "activeDeals": [],
+      "dealHistory": []
+    },
+    {
+      "slug": "workoutdoors",
+      "name": "WorkOutDoors",
+      "tagline": "Offline vector maps, GPX routing, and pro-grade customizable workout screens for Apple Watch.",
+      "summary": "WorkOutDoors brings Garmin-level trail maps, interval builders, and over 500 live data metrics straight to Apple Watch with full offline map downloads and Apple Health export for a single upfront fee.",
+      "skipIf": "You only track indoor gym lifting or prefer minimal defaults with zero screen customization.",
+      "category": "health",
+      "tags": [
+        "running",
+        "hiking",
+        "offline-maps",
+        "apple-watch"
+      ],
+      "platforms": [
+        "ios",
+        "watchos"
+      ],
+      "pricing": {
+        "model": "pay-once",
+        "label": "$8.99 one-time",
+        "upfrontPrice": 8.99,
+        "lifetimePrice": 8.99,
+        "subscriptionPrice": null,
+        "notes": "Single $8.99 upfront purchase with free offline OpenStreetMap downloads and zero subscription."
+      },
+      "developer": "Ian Muriss",
+      "website": "https://www.workoutdoors.net/",
+      "maintainerApp": false,
+      "stores": {
+        "apple": {
+          "id": "1241909999",
+          "bundleId": "net.workoutdoors.workoutdoors",
+          "url": "https://apps.apple.com/us/app/workoutdoors/id1241909999",
+          "kind": "software",
+          "storePrice": 8.99,
+          "formattedPrice": "$8.99",
+          "rating": 4.69,
+          "ratingCount": 1720,
+          "version": "6.4",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4d/6e/51/4d6e5100-2cc9-d2c9-fbed-9cbc67ddd821/AppIcon-0-0-1x_U007emarketing-0-6-0-0-GLES2_U002c0-85-220.png/256x256bb.jpg",
+          "screenshots": [
+            "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/03/65/ee/0365eee8-7548-384e-ad6a-206c5ecb484d/cbfa77e9-42c7-4bad-8b41-63383ec24b72_iPhone55_Screens.png/392x696bb.png",
+            "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4b/32/ac/4b32ac2b-db91-7dc5-563f-b63e9df95c73/2716732f-3dcd-4eaf-b353-0dc0e3c24f8e_iPhone55_Workout1.png/392x696bb.png",
+            "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a4/be/7d/a4be7da5-fe59-be89-58ca-7444bad760ad/e1311470-6236-49f7-b6f7-ce05c2b8220d_iPhone55_Workouts.png/392x696bb.png",
+            "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4b/1f/f2/4b1ff26c-1385-9834-3fa8-b9691f03adbb/461a9033-dbcf-4f66-8a60-d1693bc6cfd0_iPhone55_Settings.png/392x696bb.png"
+          ]
+        },
+        "googlePlay": null,
+        "directUrl": null
+      },
+      "addedAt": "2026-12-08",
+      "verifiedAt": "2026-12-08",
+      "popularityScore": 20.046,
+      "activeDeals": [],
+      "dealHistory": []
+    },
+    {
+      "slug": "gentler-streak",
+      "name": "Gentler Streak",
+      "tagline": "Sustainable fitness tracker that balances workouts with rest days and offers Lifetime Pro.",
+      "summary": "Winner of Apple App of the Year and an Apple Design Award, Gentler Streak reads your Apple Health history to show an active Activity Path that protects rest days instead of punishing breaks.",
+      "skipIf": "You want hardcore marathon periodization or strength-training set/rep logging.",
+      "category": "health",
+      "tags": [
+        "fitness",
+        "recovery",
+        "apple-design-award",
+        "healthkit"
+      ],
+      "platforms": [
+        "ios",
+        "ipados",
+        "watchos"
+      ],
+      "pricing": {
+        "model": "lifetime-option",
+        "label": "Free · Lifetime option",
+        "upfrontPrice": 0,
+        "lifetimePrice": 129.99,
+        "subscriptionPrice": "Annual plan optional",
+        "notes": "Usable free tracker; Premium insights and full Activity Path history can be unlocked via a one-time Lifetime option."
+      },
+      "developer": "Gentler Stories d.o.o.",
+      "website": "https://gentler.app/",
+      "maintainerApp": false,
+      "stores": {
+        "apple": {
+          "id": "1576857102",
+          "bundleId": "app.gentler.activity",
+          "url": "https://apps.apple.com/us/app/gentler-streak-workout-tracker/id1576857102",
+          "kind": "software",
+          "storePrice": 0,
+          "formattedPrice": "Free",
+          "rating": 4.71,
+          "ratingCount": 8933,
+          "version": "6.1",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/dd/67/2f/dd672f20-a9ad-143d-3941-9ccd2b796053/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-85-220.png/256x256bb.jpg",
+          "screenshots": [
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f6/63/30/f66330b7-70f0-94d8-b1bf-a8594d5abab2/product_page_alt_1_iphone_1@3x.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6c/56/a8/6c56a889-f5f4-fa26-7cca-39921f1a65a4/product_page_alt_1_iphone_2@3x.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a4/c8/0f/a4c80f91-64c5-65b9-c17f-b538800ed74f/product_page_alt_1_iphone_3@3x.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/67/2e/5c/672e5c78-1ad5-c949-5ffd-4735c94b2f63/product_page_alt_1_iphone_4@3x.png/320x480bb.jpg"
+          ]
+        },
+        "googlePlay": null,
+        "directUrl": null
+      },
+      "addedAt": "2026-12-08",
+      "verifiedAt": "2026-12-08",
+      "popularityScore": 19.542,
+      "activeDeals": [],
+      "dealHistory": []
+    },
+    {
+      "slug": "marvis-pro",
+      "name": "Marvis Pro",
+      "tagline": "Deeply customizable Apple Music and local library client with smart rules and Last.fm scrobbling.",
+      "summary": "Marvis Pro transforms your Apple Music library with custom home sections, smart filtering rules, rich metadata badges, and seamless Last.fm integration for a single upfront purchase.",
+      "skipIf": "You use Spotify or YouTube Music instead of Apple Music or local iOS music libraries.",
+      "category": "creative",
+      "tags": [
+        "music",
+        "apple-music",
+        "lastfm",
+        "customizable"
+      ],
+      "platforms": [
+        "ios",
+        "ipados"
+      ],
+      "pricing": {
+        "model": "pay-once",
+        "label": "$11.99 one-time",
+        "upfrontPrice": 11.99,
+        "lifetimePrice": 11.99,
+        "subscriptionPrice": null,
+        "notes": "Single $11.99 upfront purchase (optional one-time Last.fm+ add-on). Zero recurring subscription."
+      },
+      "developer": "Aditya Rajveer",
+      "website": "https://apps.apple.com/us/app/id1447768809",
+      "maintainerApp": false,
+      "stores": {
+        "apple": {
+          "id": "1447768809",
+          "bundleId": "com.adityarajveer.Marvis",
+          "url": "https://apps.apple.com/us/app/marvis-pro/id1447768809",
+          "kind": "software",
+          "storePrice": 11.99,
+          "formattedPrice": "$11.99",
+          "rating": 4.75,
+          "ratingCount": 1290,
+          "version": "11.1",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4c/de/cb/4cdecb01-ecad-5c83-1b4c-0aa4a8b43ca8/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/256x256bb.jpg",
+          "screenshots": [
+            "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ac/0a/de/ac0ade6a-1f67-6c63-3147-1a57d64c3fef/mzl.iroabibt.jpg/392x696bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8f/6e/6c/8f6e6cd2-004f-817b-d04a-6f2892f72e73/mzl.pqsunkfo.jpg/392x696bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/25/6b/42/256b424e-401e-92b4-1d88-b3a9a79ea46a/mzl.qidtfkui.jpg/392x696bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f5/45/0c/f5450ce1-7db9-4dc2-104f-2a49278c8269/mzl.zgljpnlo.jpg/392x696bb.jpg"
+          ]
+        },
+        "googlePlay": null,
+        "directUrl": null
+      },
+      "addedAt": "2026-12-08",
+      "verifiedAt": "2026-12-08",
+      "popularityScore": 19.524,
+      "activeDeals": [],
+      "dealHistory": []
+    },
+    {
+      "slug": "focuspomo",
+      "name": "FocusPomo",
+      "tagline": "Clean Pomodoro timer with visual daily tomato log, Screen Time strict mode, and widgets.",
+      "summary": "FocusPomo keeps deep work sessions tactile and lightweight with Live Activities, custom tags, flip-to-focus mode, and distraction blocking. Includes a one-time Lifetime unlock option so you do not have to subscribe.",
+      "skipIf": "You need a full Mac menu bar app or team time-billing exports.",
+      "category": "focus",
+      "tags": [
+        "pomodoro",
+        "focus",
+        "live-activities",
+        "strict-mode"
+      ],
+      "platforms": [
+        "ios",
+        "ipados",
+        "macos",
+        "watchos"
+      ],
+      "pricing": {
+        "model": "lifetime-option",
+        "label": "Free · Lifetime option",
+        "upfrontPrice": 0,
+        "lifetimePrice": 29.99,
+        "subscriptionPrice": "Annual plan optional",
+        "notes": "Usable free core timer; optional one-time Lifetime Pro unlock removes limits without recurring charges."
+      },
+      "developer": "FocusPomo Apps Co., Ltd.",
+      "website": "https://focuspomo.app/",
+      "maintainerApp": false,
+      "stores": {
+        "apple": {
+          "id": "1528322796",
+          "bundleId": "com.MINE.PomodoroTimer",
+          "url": "https://apps.apple.com/us/app/focuspomo-pomodoro-timer/id1528322796",
+          "kind": "software",
+          "storePrice": 0,
+          "formattedPrice": "Free",
+          "rating": 4.75,
+          "ratingCount": 8155,
+          "version": "5.4.2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/60/3c/e5/603ce5de-d4ca-6369-25f4-010c642aa4e1/FocusPomoAppIcon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.jpg",
+          "screenshots": [
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/44/ee/c5/44eec5a8-766c-1c85-d749-189a72c3666d/ad11fc6a-8dad-4e7a-b4bc-26b2aedc134d_en001.jpg/392x696bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/86/d8/e1/86d8e12e-fa20-5dc1-4414-dc4cb8f9ddce/e4981262-a4c3-4f36-b0ae-9f7349e4e010_en002.jpg/392x696bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e7/95/9d/e7959d4a-ace0-6ebb-705b-d6f4863b2d3c/f46f2a24-657d-4bc1-b03c-0f4bfa43f305_watch_U63a7_U5236.jpg/392x696bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fe/03/8c/fe038cc3-dcd3-1998-e5a0-cac890c6246a/c4a9f3f6-c6e8-4bd4-b3b9-8a8d8660f2a7_watch11.jpg/392x696bb.jpg"
+          ]
+        },
+        "googlePlay": null,
+        "directUrl": null
+      },
+      "addedAt": "2026-12-08",
+      "verifiedAt": "2026-12-08",
+      "popularityScore": 19.511,
+      "activeDeals": [],
+      "dealHistory": []
+    },
+    {
+      "slug": "wipr-2",
+      "name": "Wipr 2",
+      "tagline": "Set-and-forget Safari ad, tracker, and cookie-banner blocker across iPhone, iPad, and Mac.",
+      "summary": "Wipr 2 quietly updates its blocklists in the background to strip ads, trackers, crypto miners, and EU cookie popups from Safari with minimal battery impact. One $4.99 purchase covers all Apple platforms.",
+      "skipIf": "You want granular per-element custom filter scripting (use AdGuard or 1Blocker instead) or browse in Chrome.",
+      "category": "utilities",
+      "tags": [
+        "safari",
+        "ad-blocker",
+        "privacy",
+        "universal"
+      ],
+      "platforms": [
+        "ios",
+        "ipados",
+        "macos"
+      ],
+      "pricing": {
+        "model": "pay-once",
+        "label": "$4.99 one-time",
+        "upfrontPrice": 4.99,
+        "lifetimePrice": 4.99,
+        "subscriptionPrice": null,
+        "notes": "Single $4.99 universal purchase covering iOS, iPadOS, and macOS Safari with automatic list updates."
+      },
+      "developer": "Kaylee Calderolla",
+      "website": "https://kaylees.site/wipr2.html",
+      "maintainerApp": false,
+      "stores": {
+        "apple": {
+          "id": "1662217862",
+          "bundleId": "site.kaylees.Wipr2",
+          "url": "https://apps.apple.com/us/app/wipr-2/id1662217862",
+          "kind": "software",
+          "storePrice": 4.99,
+          "formattedPrice": "$4.99",
+          "rating": 4.68,
+          "ratingCount": 1396,
+          "version": "2.48.2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e6/ce/8f/e6ce8f9a-d4b5-542b-5a90-16755dd47d3c/AppIcon-0-0-1x_U007epad-0-0-0-1-0-85-220.png/256x256bb.jpg",
+          "screenshots": [
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ee/2a/03/ee2a034f-e474-3a2a-95b7-f02c4f1f19f8/iphone-1.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/90/99/78/90997865-a3d2-c851-8060-a958096f9efc/iphone-2.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/60/ec/d7/60ecd7ef-37e4-7821-254e-091402774851/iphone-3.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/57/d8/c2/57d8c22b-4100-fe97-fd9d-fd37e6e83b91/iphone-4.png/320x480bb.jpg"
+          ]
+        },
+        "googlePlay": null,
+        "directUrl": null
+      },
+      "addedAt": "2026-12-08",
+      "verifiedAt": "2026-12-08",
+      "popularityScore": 19.447,
+      "activeDeals": [],
+      "dealHistory": []
+    },
+    {
+      "slug": "ia-writer",
+      "name": "iA Writer",
+      "tagline": "Distraction-free Markdown writing studio with Focus Mode and syntax highlighting.",
+      "summary": "iA Writer strips writing back to clean typography, Focus Mode sentence dimming, style checks, and plain-text files synced over iCloud. Pay once upfront and keep your manuscripts in standard files you can open anywhere.",
+      "skipIf": "You need heavy page layout tools, academic citation managers, or collaborative commenting.",
+      "category": "productivity",
+      "tags": [
+        "writing",
+        "markdown",
+        "plain-text",
+        "icloud"
+      ],
+      "platforms": [
+        "ios",
+        "ipados",
+        "macos"
+      ],
+      "pricing": {
+        "model": "pay-once",
+        "label": "$19.99 one-time",
+        "upfrontPrice": 19.99,
+        "lifetimePrice": 19.99,
+        "subscriptionPrice": null,
+        "notes": "Single upfront App Store purchase for iOS and iPadOS (separate one-time license for macOS). Zero recurring fees."
+      },
+      "developer": "Information Architects AG",
+      "website": "https://ia.net/writer",
+      "maintainerApp": false,
+      "stores": {
+        "apple": {
+          "id": "775737172",
+          "bundleId": "pro.writer",
+          "url": "https://apps.apple.com/us/app/ia-writer-markdown-editor/id775737172",
+          "kind": "software",
+          "storePrice": 19.99,
+          "formattedPrice": "$19.99",
+          "rating": 4.56,
+          "ratingCount": 1573,
+          "version": "8.2.4",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9d/ce/15/9dce152b-ea77-58e1-2df1-38966f390115/Writer-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/256x256bb.jpg",
+          "screenshots": [
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b7/32/47/b73247fe-c630-d58c-f731-30cde2fd865b/iPhone__U00286.9-inch_U0029_01.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/53/42/ea/5342eab9-135b-a1ee-7c89-d2506dc9cd4b/iPhone__U00286.9-inch_U0029_02.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/40/43/ff/4043ffe6-954e-f534-d218-dc5f411918aa/iPhone__U00286.9-inch_U0029_03.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/58/64/65/58646569-284f-bbe8-b55c-bc61c5435789/iPhone__U00286.9-inch_U0029_04.png/320x480bb.jpg"
+          ]
+        },
+        "googlePlay": null,
+        "directUrl": null
+      },
+      "addedAt": "2026-12-08",
+      "verifiedAt": "2026-12-08",
+      "popularityScore": 19.258,
+      "activeDeals": [],
+      "dealHistory": []
+    },
+    {
+      "slug": "yoink",
+      "name": "Yoink",
+      "tagline": "Temporary drag-and-drop shelf and clipboard history manager for moving files smoothly across apps.",
+      "summary": "Yoink holds dragged files, links, images, and copied snippets in an accessible shelf synced via iCloud Handoff so you never fumble split-screen drag gestures on iPhone, iPad, or Mac.",
+      "skipIf": "You rarely move files or multiple snippets between apps on your iPhone or iPad.",
+      "category": "utilities",
+      "tags": [
+        "clipboard",
+        "drag-and-drop",
+        "productivity",
+        "ipad"
+      ],
+      "platforms": [
+        "ios",
+        "ipados",
+        "macos"
+      ],
+      "pricing": {
+        "model": "pay-once",
+        "label": "$5.99 one-time",
+        "upfrontPrice": 5.99,
+        "lifetimePrice": 5.99,
+        "subscriptionPrice": null,
+        "notes": "Single $5.99 upfront purchase for iOS/iPadOS (separate one-time macOS license). Zero subscription."
+      },
+      "developer": "Matthias Gansrigler-Hrad",
+      "website": "https://eternalstorms.at/yoink/",
+      "maintainerApp": false,
+      "stores": {
+        "apple": {
+          "id": "1260915283",
+          "bundleId": "at.EternalStorms.YoinkiOS",
+          "url": "https://apps.apple.com/us/app/yoink-improved-drag-and-drop/id1260915283",
+          "kind": "software",
+          "storePrice": 5.99,
+          "formattedPrice": "$5.99",
+          "rating": 4.73,
+          "ratingCount": 1041,
+          "version": "2.5.6",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9e/b8/d5/9eb8d5a1-2f16-bc08-2563-0d3f2f24f247/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/256x256bb.jpg",
+          "screenshots": [
+            "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/2a/be/a7/2abea775-1b45-b2f3-e766-1db70450b1ea/mzl.ifgswdap.jpg/392x696bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/e4/3a/68/e43a68ff-3d6e-2dda-b287-840fc0c35e6e/mzl.wduvorep.jpg/392x696bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/ad/49/8b/ad498b25-197b-559b-5b1d-4fc865718e21/mzl.pfzjybzy.png/392x696bb.png",
+            "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/69/89/e3/6989e300-17f7-660f-4955-aa92105d9816/mzl.zpoqvrdy.jpg/392x696bb.jpg"
+          ]
+        },
+        "googlePlay": null,
+        "directUrl": null
+      },
+      "addedAt": "2026-12-08",
+      "verifiedAt": "2026-12-08",
+      "popularityScore": 18.866,
+      "activeDeals": [],
+      "dealHistory": []
+    },
+    {
+      "slug": "mela",
+      "name": "Mela",
+      "tagline": "Elegant recipe manager, built-in food blog RSS reader, and cook mode sold as a one-time unlock.",
+      "summary": "Built by Silvio Rizzi (creator of Reeder), Mela clips clean recipes from any webpage, lets you subscribe to cooking blogs via RSS, and syncs across Apple devices over iCloud for a modest one-time unlock.",
+      "skipIf": "You want automatic grocery delivery integration or Android access.",
+      "category": "food",
+      "tags": [
+        "recipes",
+        "cooking",
+        "rss",
+        "icloud"
+      ],
+      "platforms": [
+        "ios",
+        "ipados",
+        "macos"
+      ],
+      "pricing": {
+        "model": "pay-once",
+        "label": "Free starter · ~$5.99 unlock",
+        "upfrontPrice": 0,
+        "lifetimePrice": 5.99,
+        "subscriptionPrice": null,
+        "notes": "Free to try up to 10 recipes; single one-time unlock on iOS/iPadOS (separate one-time macOS unlock). Zero subscription."
+      },
+      "developer": "Silvio Rizzi",
+      "website": "https://mela.recipes/",
+      "maintainerApp": false,
+      "stores": {
+        "apple": {
+          "id": "1548466041",
+          "bundleId": "recipes.mela.uikit",
+          "url": "https://apps.apple.com/us/app/mela-recipe-manager/id1548466041",
+          "kind": "software",
+          "storePrice": 0,
+          "formattedPrice": "Free",
+          "rating": 4.63,
+          "ratingCount": 911,
+          "version": "2.6.2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/06/71/0b/06710b62-6fa7-e08d-9f2c-cd3585856707/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/256x256bb.jpg",
+          "screenshots": [
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/a0/77/97/a07797cd-5962-8e5b-f1aa-2a4104aeb413/6f5eac3a-5bb5-4b75-bec1-e75fc3070b1c_1242x2208bb-0.png/392x696bb.png",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/de/71/0d/de710dac-ad66-dcf3-4f6e-b4c0b40a6168/b29d081f-9f32-47f2-b69e-4d752ca8cbf7_1242x2208bb-1.png/392x696bb.png",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/1c/ed/fd/1cedfdad-62b6-9403-89a2-9b1bb968ae81/995f3184-919e-4d4d-a556-5c163a995359_1242x2208bb-2.png/392x696bb.png",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/99/1c/51/991c51c1-a074-dcdf-6b9d-8e1f8e623c6d/22086d55-e5e9-4d8c-9fc2-b1d83ef49ec1_1242x2208bb-3.png/392x696bb.png"
+          ]
+        },
+        "googlePlay": null,
+        "directUrl": null
+      },
+      "addedAt": "2026-12-08",
+      "verifiedAt": "2026-12-08",
+      "popularityScore": 18.116,
+      "activeDeals": [],
+      "dealHistory": []
+    },
+    {
+      "slug": "dark-noise",
+      "name": "Dark Noise",
+      "tagline": "Native ambient soundscape mixer with 50+ studio sounds, Shortcuts, and widgets.",
+      "summary": "Dark Noise blends crisp rain, cafe, brown noise, and custom layered mixes in a fast native Apple app with sleep timers and Siri Shortcuts. Offers a clear one-time Lifetime unlock alongside its optional Pro plan.",
+      "skipIf": "You want guided meditations, bedtime stories, or music streaming playlists.",
+      "category": "focus",
+      "tags": [
+        "ambient-sound",
+        "white-noise",
+        "sleep",
+        "shortcuts"
+      ],
+      "platforms": [
+        "ios",
+        "ipados",
+        "macos"
+      ],
+      "pricing": {
+        "model": "lifetime-option",
+        "label": "Free · Lifetime option",
+        "upfrontPrice": 0,
+        "lifetimePrice": 49.99,
+        "subscriptionPrice": "$9.99/yr optional",
+        "notes": "Free core sound library; Pro features (custom mixes, full catalog, icons) available via one-time Lifetime purchase or yearly plan."
+      },
+      "developer": "Dark Noise LLC",
+      "website": "https://darknoise.app/",
+      "maintainerApp": false,
+      "stores": {
+        "apple": {
+          "id": "1465439395",
+          "bundleId": "com.charliemchapman.dark-noise",
+          "url": "https://apps.apple.com/us/app/dark-noise-ambient-sounds/id1465439395",
+          "kind": "software",
+          "storePrice": 0,
+          "formattedPrice": "Free",
+          "rating": 4.79,
+          "ratingCount": 3735,
+          "version": "3.6.1",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a0/69/9f/a0699f97-150e-1f12-e13b-3972adb7bad3/dark-noise-primary-0-0-1x_U007epad-0-1-0-85-220.png/256x256bb.jpg",
+          "screenshots": [
+            "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f1/4c/b6/f14cb64e-f4e8-0fc4-353e-2b1348b3cdf6/pr_source.png/392x696bb.png",
+            "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a1/63/7e/a1637e0a-ec73-ae27-3b3a-33fc86dce6b4/pr_source.png/392x696bb.png",
+            "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/09/83/53/09835394-c3d1-4c1f-6895-e887c32b6f73/268c2fb4-ab55-4967-ac5a-70a7094566bf_screenshot_iphone_6s_03.png/392x696bb.png",
+            "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a8/c1/65/a8c16595-fe2c-307c-eae3-62cbc39b0f9c/b0c64921-83a0-480e-b3e5-8607af2db5a7_screenshot_iphone_6s_04.png/392x696bb.png"
+          ]
+        },
+        "googlePlay": null,
+        "directUrl": null
+      },
+      "addedAt": "2026-12-08",
+      "verifiedAt": "2026-12-08",
+      "popularityScore": 17.973,
+      "activeDeals": [],
+      "dealHistory": []
+    },
+    {
+      "slug": "pcalc",
+      "name": "PCalc",
+      "tagline": "Legendary scientific, RPN, programmer, and unit-conversion calculator built for power users.",
+      "summary": "PCalc has been continuously refined for over 30 years with customizable layouts, full paper tape, hex/binary modes, and Apple Watch support. Buy once upfront with zero subscriptions.",
+      "skipIf": "You only ever do basic grocery addition that the built-in Apple Calculator covers.",
+      "category": "utilities",
+      "tags": [
+        "calculator",
+        "rpn",
+        "engineering",
+        "apple-watch"
+      ],
+      "platforms": [
+        "ios",
+        "ipados",
+        "macos",
+        "watchos"
+      ],
+      "pricing": {
+        "model": "pay-once",
+        "label": "$9.99 one-time",
+        "upfrontPrice": 9.99,
+        "lifetimePrice": 9.99,
+        "subscriptionPrice": null,
+        "notes": "Single $9.99 upfront purchase on iOS/iPadOS/watchOS (separate one-time macOS version). No subscription."
+      },
+      "developer": "TLA Systems Ltd.",
+      "website": "https://pcalc.com/",
+      "maintainerApp": false,
+      "stores": {
+        "apple": {
+          "id": "284666222",
+          "bundleId": "com.pcalc.mobile",
+          "url": "https://apps.apple.com/us/app/pcalc/id284666222",
+          "kind": "software",
+          "storePrice": 9.99,
+          "formattedPrice": "$9.99",
+          "rating": 4.65,
+          "ratingCount": 779,
+          "version": "3.15.2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ba/d0/3a/bad03ad3-bd45-1952-e745-f327b0dfe30d/RoyalBlue-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/256x256bb.jpg",
+          "screenshots": [
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/61/9a/41/619a4149-c3d9-f3d2-b7df-574a214e829f/1.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/69/50/ca/6950cafa-9dd1-f4c7-4ee9-61a1e9d627f1/2.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1c/eb/15/1ceb15a8-e9b1-70ba-77a8-ebc0cdef1e0f/3.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0f/d5/68/0fd568ff-0cc3-8a81-52c6-ee10c37dad18/4.png/320x480bb.jpg"
+          ]
+        },
+        "googlePlay": null,
+        "directUrl": null
+      },
+      "addedAt": "2026-12-08",
+      "verifiedAt": "2026-12-08",
+      "popularityScore": 17.782,
+      "activeDeals": [],
+      "dealHistory": []
+    },
+    {
+      "slug": "crouton",
+      "name": "Crouton",
+      "tagline": "Apple Design Award recipe book with hands-free cooking mode, timers, and a lifetime option.",
+      "summary": "Crouton scans cookbook pages, imports URLs cleanly, plans weekly meals, and even lets you wink or nod to advance cooking steps when your hands are messy. Offers a one-time Lifetime Pro unlock.",
+      "skipIf": "You need web browser access on Windows or Android.",
+      "category": "food",
+      "tags": [
+        "recipes",
+        "apple-design-award",
+        "meal-planner",
+        "icloud"
+      ],
+      "platforms": [
+        "ios",
+        "ipados",
+        "macos",
+        "watchos"
+      ],
+      "pricing": {
+        "model": "lifetime-option",
+        "label": "Free · Lifetime option",
+        "upfrontPrice": 0,
+        "lifetimePrice": 39.99,
+        "subscriptionPrice": "Annual plan optional",
+        "notes": "Free up to 10 recipes; unlock unlimited recipes, meal planning, and family sharing forever via the one-time Lifetime option."
+      },
+      "developer": "CROUTON LLC",
+      "website": "https://crouton.app/",
+      "maintainerApp": false,
+      "stores": {
+        "apple": {
+          "id": "1461650987",
+          "bundleId": "com.meal.plan.ios",
+          "url": "https://apps.apple.com/us/app/crouton-recipe-manager/id1461650987",
+          "kind": "software",
+          "storePrice": 0,
+          "formattedPrice": "Free",
+          "rating": 4.82,
+          "ratingCount": 3022,
+          "version": "2026.5.1",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/42/9a/bd/429abd76-17e3-55e0-1c71-9498a7739b19/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/256x256bb.jpg",
+          "screenshots": [
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/62/dd/f3/62ddf34d-ec5b-da06-fd87-31a745cb7337/a5de2fc4-6635-460f-b7d7-97a748652005_1._Meal_Detail.png/392x696bb.png",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/56/c0/83/56c0834b-ef4b-c872-0f54-dc4b4adbbcc3/ce8e3d9b-8588-4064-a914-074e6ef825b0_2._Timers.png/392x696bb.png",
+            "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/08/9c/1e/089c1e6a-bd09-0745-88cd-a84272b3b16f/851588e6-fd7d-48f3-b51f-3d64917749a7_3._Meal_Plan.png/392x696bb.png",
+            "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/08/fd/5a/08fd5a15-8920-09fb-3b4b-ffcc8c6399a3/1618dd00-b1ce-4cc2-8997-2ee45122ce87_4._Steps.png/392x696bb.png"
+          ]
+        },
+        "googlePlay": null,
+        "directUrl": null
+      },
+      "addedAt": "2026-12-08",
+      "verifiedAt": "2026-12-08",
+      "popularityScore": 17.621,
+      "activeDeals": [],
+      "dealHistory": []
+    },
+    {
+      "slug": "ankimobile",
+      "name": "AnkiMobile Flashcards",
+      "tagline": "Official spaced-repetition flashcard powerhouse funding the free open-source Anki ecosystem.",
+      "summary": "AnkiMobile syncs seamlessly with free Anki desktop and AnkiWeb using the gold-standard FSRS spaced-repetition algorithm trusted by medical students and language learners worldwide. One $24.99 buy lasts for life.",
+      "skipIf": "You want pre-made gamified language lessons instead of building or importing flashcard decks.",
+      "category": "reading",
+      "tags": [
+        "flashcards",
+        "spaced-repetition",
+        "study",
+        "languages"
+      ],
+      "platforms": [
+        "ios",
+        "ipados"
+      ],
+      "pricing": {
+        "model": "pay-once",
+        "label": "$24.99 one-time",
+        "upfrontPrice": 24.99,
+        "lifetimePrice": 24.99,
+        "subscriptionPrice": null,
+        "notes": "Single $24.99 upfront purchase on iOS/iPadOS; desktop, web, and AnkiWeb sync are completely free forever."
+      },
+      "developer": "Anki Software LLC",
+      "website": "https://apps.ankiweb.net/",
+      "maintainerApp": false,
+      "stores": {
+        "apple": {
+          "id": "373493387",
+          "bundleId": "net.ichi2.anki",
+          "url": "https://apps.apple.com/us/app/ankimobile-flashcards/id373493387",
+          "kind": "software",
+          "storePrice": 24.99,
+          "formattedPrice": "$24.99",
+          "rating": 3.92,
+          "ratingCount": 2527,
+          "version": "26.10.2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f6/93/7f/f6937f73-323b-e693-9088-88745df2ab39/AppIcon-0-0-1x_U007emarketing-0-5-0-85-220.png/256x256bb.jpg",
+          "screenshots": [
+            "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/08/97/53/0897533b-27ce-e043-d7db-1393114860b0/pr_source.png/392x696bb.png",
+            "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/12/2d/33/122d33ff-222d-9aff-cb36-4ea0e9f0f233/pr_source.png/392x696bb.png",
+            "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b4/0f/e4/b40fe4bf-83da-3b02-b449-55aefa3e5ea8/pr_source.png/392x696bb.png",
+            "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/09/e7/65/09e7656e-ba78-f25e-1ab7-3de60323082e/pr_source.png/392x696bb.png"
+          ]
+        },
+        "googlePlay": null,
+        "directUrl": null
+      },
+      "addedAt": "2026-12-08",
+      "verifiedAt": "2026-12-08",
+      "popularityScore": 17.615,
+      "activeDeals": [],
+      "dealHistory": []
+    },
+    {
+      "slug": "goodlinks",
+      "name": "GoodLinks",
+      "tagline": "Universal iOS, iPadOS, and macOS read-it-later and bookmark manager paid once with iCloud sync.",
+      "summary": "GoodLinks saves clean offline articles, highlights, and tagged links across iPhone, iPad, and Mac using private iCloud sync instead of third-party servers. One $9.99 purchase covers every Apple device.",
+      "skipIf": "You want newsletter inbox ingestion or Android/web browser access.",
+      "category": "reading",
+      "tags": [
+        "read-later",
+        "bookmarks",
+        "offline-reading",
+        "universal"
+      ],
+      "platforms": [
+        "ios",
+        "ipados",
+        "macos"
+      ],
+      "pricing": {
+        "model": "pay-once",
+        "label": "$9.99 one-time",
+        "upfrontPrice": 9.99,
+        "lifetimePrice": 9.99,
+        "subscriptionPrice": null,
+        "notes": "Single $9.99 universal purchase covering iPhone, iPad, and Mac. No subscription required."
+      },
+      "developer": "Ngoc Luu",
+      "website": "https://goodlinks.app/",
+      "maintainerApp": false,
+      "stores": {
+        "apple": {
+          "id": "1474335294",
+          "bundleId": "com.ngocluu.goodlinks",
+          "url": "https://apps.apple.com/us/app/goodlinks-read-later/id1474335294",
+          "kind": "software",
+          "storePrice": 9.99,
+          "formattedPrice": "$9.99",
+          "rating": 4.72,
+          "ratingCount": 651,
+          "version": "4.1.3",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/26/ef/a8/26efa829-8302-eff8-25a5-c877794235aa/AppIcon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.jpg",
+          "screenshots": [
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c1/87/de/c187de84-b658-35f3-d582-04ba2003a9dd/iphone-appstore-01.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0d/1f/87/0d1f87a5-821a-7be6-1aab-d1ccd0c4a1f2/iphone-appstore-02.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4d/e8/59/4de859e8-7f08-5aff-74cd-eb22cf6af554/iphone-appstore-03.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/dd/f5/12/ddf51231-9e5d-dd0d-92c0-68d859a81347/iphone-appstore-04.png/320x480bb.jpg"
+          ]
+        },
+        "googlePlay": null,
+        "directUrl": null
+      },
+      "addedAt": "2026-12-08",
+      "verifiedAt": "2026-12-08",
+      "popularityScore": 17.571,
+      "activeDeals": [],
+      "dealHistory": []
+    },
+    {
+      "slug": "habitkit",
+      "name": "HabitKit",
+      "tagline": "Tile-grid habit tracker inspired by GitHub contribution graphs with a clean lifetime option.",
+      "summary": "HabitKit visualizes daily consistency in colorful contribution grids with home screen widgets, archive support, and privacy-first local storage. Free up to 5 habits or unlock unlimited forever with one payment.",
+      "skipIf": "You require automatic Apple Health sensor syncing or an Apple Watch companion app.",
+      "category": "health",
+      "tags": [
+        "habits",
+        "widgets",
+        "consistency",
+        "indie"
+      ],
+      "platforms": [
+        "ios",
+        "ipados",
+        "android"
+      ],
+      "pricing": {
+        "model": "lifetime-option",
+        "label": "Free · Lifetime option",
+        "upfrontPrice": 0,
+        "lifetimePrice": 29.99,
+        "subscriptionPrice": "Monthly/yearly optional",
+        "notes": "Free for up to 5 habits; HabitKit Pro unlocks unlimited habits, widgets, and export via a one-time Lifetime option."
+      },
+      "developer": "Sebastian Roehl",
+      "website": "https://www.habitkit.app/",
+      "maintainerApp": false,
+      "stores": {
+        "apple": {
+          "id": "6443918070",
+          "bundleId": "com.roehl.habitkit",
+          "url": "https://apps.apple.com/us/app/habit-tracker-habitkit/id6443918070",
+          "kind": "software",
+          "storePrice": 0,
+          "formattedPrice": "Free",
+          "rating": 4.84,
+          "ratingCount": 2676,
+          "version": "1.19.4",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c0/49/81/c0498144-28fc-6ff7-059d-d41013b675f0/NewAppIcon-0-0-1x_U007ephone-0-1-85-220.png/256x256bb.jpg",
+          "screenshots": [
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/26/78/97/26789724-e33e-807f-0b68-333df201f461/01-progress.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/db/25/e8/db25e8ec-c846-bdc1-5fb5-0986340c62f6/02-widgets.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a1/2f/2d/a12f2d3b-1f71-bcca-b5a9-efa19bf3b072/03-compact.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/df/14/12/df14124e-c7d7-11e9-8137-47ca60327d96/04-history.png/320x480bb.jpg"
+          ]
+        },
+        "googlePlay": null,
+        "directUrl": null
+      },
+      "addedAt": "2026-12-08",
+      "verifiedAt": "2026-12-08",
+      "popularityScore": 17.427,
+      "activeDeals": [],
+      "dealHistory": []
+    },
+    {
+      "slug": "soulver-4",
+      "name": "Soulver 4",
+      "tagline": "Natural-language notepad calculator for currencies, percentages, dates, and quick financial modeling.",
+      "summary": "Soulver lets you type plain English math like \"$4,200/month - 28% tax in EUR\" with live totals, currency rates, and reusable variables. Buy once with zero recurring subscription.",
+      "skipIf": "You need full multi-sheet Excel pivot tables or traditional button-grid scientific keys.",
+      "category": "finance",
+      "tags": [
+        "calculator",
+        "notepad",
+        "currency",
+        "modeling"
+      ],
+      "platforms": [
+        "ios",
+        "ipados",
+        "macos"
+      ],
+      "pricing": {
+        "model": "pay-once",
+        "label": "Free trial · One-time unlock",
+        "upfrontPrice": 0,
+        "lifetimePrice": 14.99,
+        "subscriptionPrice": null,
+        "notes": "Free trial followed by a single one-time Pro purchase (separate Mac license also sold as a one-time buy). Zero subscription."
+      },
+      "developer": "Zac Cohan",
+      "website": "https://soulver.app/",
+      "maintainerApp": false,
+      "stores": {
+        "apple": {
+          "id": "1508732804",
+          "bundleId": "app.soulver.appstore.mac",
+          "url": "https://apps.apple.com/us/app/soulver-4/id1508732804",
+          "kind": "software",
+          "storePrice": 0,
+          "formattedPrice": "Free",
+          "rating": 4.89,
+          "ratingCount": 441,
+          "version": "4.0.6",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1a/ee/bf/1aeebf9a-7b28-1986-acee-7a8e07aaeb97/Soulver-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/256x256bb.jpg",
+          "screenshots": [
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/32/91/cf/3291cf9a-2c46-1a3a-6988-44f260b65f6e/1._Head_Shot.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d1/43/95/d1439579-eb50-b8be-09ad-6d75c2e352ed/2._Currencies.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ee/cb/98/eecb9828-69ca-d6d9-38b9-74712bd7f8f4/3._Calendar_Math.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7f/33/4a/7f334acd-90d9-e050-b1f2-50467d1cdfb7/4._Units__U0026_Rates.png/320x480bb.jpg"
+          ]
+        },
+        "googlePlay": null,
+        "directUrl": null
+      },
+      "addedAt": "2026-12-08",
+      "verifiedAt": "2026-12-08",
+      "popularityScore": 17.132,
+      "activeDeals": [],
+      "dealHistory": []
+    },
+    {
+      "slug": "play-watch-later",
+      "name": "Play",
+      "tagline": "Save YouTube and web videos to a calm watch-later queue without algorithmic distractions.",
+      "summary": "Play acts like Instapaper for video: share videos from Safari or YouTube, tag and filter by duration, sync over iCloud, and watch cleanly without getting sucked into recommendations.",
+      "skipIf": "You only watch inside the official YouTube app and never curate a separate video queue.",
+      "category": "reading",
+      "tags": [
+        "youtube",
+        "watch-later",
+        "video-queue",
+        "indie"
+      ],
+      "platforms": [
+        "ios",
+        "ipados",
+        "macos"
+      ],
+      "pricing": {
+        "model": "pay-once",
+        "label": "Free core · ~$6.99 unlock",
+        "upfrontPrice": 0,
+        "lifetimePrice": 6.99,
+        "subscriptionPrice": null,
+        "notes": "Free core queue; one-time unlock adds unlimited videos, custom tags, and Apple TV/Mac sync with no recurring subscription."
+      },
+      "developer": "Loop Apps LTDA",
+      "website": "https://marcosatanaka.com/",
+      "maintainerApp": false,
+      "stores": {
+        "apple": {
+          "id": "1596506190",
+          "bundleId": "br.com.marcosatanaka.play",
+          "url": "https://apps.apple.com/us/app/play-save-videos-watch-later/id1596506190",
+          "kind": "software",
+          "storePrice": 0,
+          "formattedPrice": "Free",
+          "rating": 4.74,
+          "ratingCount": 515,
+          "version": "3.0.5",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0d/47/0b/0d470bce-445c-3b6b-3ead-0df60b74760d/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/256x256bb.jpg",
+          "screenshots": [
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/40/34/7a/40347ac1-16d3-55b9-e574-65d0ba5f8889/slice1.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e1/02/03/e102036c-088f-5f6f-b6f9-5714f456246e/slice2.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/18/fb/b3/18fbb360-55ee-43b1-b9a0-78ff02726c6f/slice3.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7d/a0/eb/7da0eba9-bbc2-aedf-ca3c-9f230e7211c9/slice4.png/320x480bb.jpg"
+          ]
+        },
+        "googlePlay": null,
+        "directUrl": null
+      },
+      "addedAt": "2026-12-08",
+      "verifiedAt": "2026-12-08",
+      "popularityScore": 17.019,
+      "activeDeals": [],
+      "dealHistory": []
+    },
+    {
+      "slug": "plantnet",
+      "name": "PlantNet",
+      "tagline": "100% free citizen-science plant identification backed by research institutes, with zero paywall.",
+      "summary": "Unlike aggressive $40/year plant scanner apps, PlantNet identifies tens of thousands of wild and ornamental species from leaf, flower, and bark photos completely free, contributing observations to biodiversity research.",
+      "skipIf": "You want automated indoor watering schedules or personalized houseplant care journals.",
+      "category": "plants",
+      "tags": [
+        "plants",
+        "identification",
+        "science",
+        "zero-paywall"
+      ],
+      "platforms": [
+        "ios",
+        "ipados",
+        "android",
+        "web"
+      ],
+      "pricing": {
+        "model": "free-forever",
+        "label": "Free forever",
+        "upfrontPrice": 0,
+        "lifetimePrice": 0,
+        "subscriptionPrice": null,
+        "notes": "100% free non-profit citizen-science platform. Zero subscription paywalls or scan limits."
+      },
+      "developer": "CTRE COOP INTERNAT RECHERCHE AGRO DEV",
+      "website": "https://plantnet.org/",
+      "maintainerApp": false,
+      "stores": {
+        "apple": {
+          "id": "600547573",
+          "bundleId": "org.plantnetproject.PlantNet",
+          "url": "https://apps.apple.com/us/app/plantnet/id600547573",
+          "kind": "software",
+          "storePrice": 0,
+          "formattedPrice": "Free",
+          "rating": 4.59,
+          "ratingCount": 7049,
+          "version": "3.27.4",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6c/23/cf/6c23cf8b-e947-0892-6071-3dc3c67cf823/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/256x256bb.jpg",
+          "screenshots": [
+            "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/27/ca/02/27ca021f-d4e1-29e6-74fb-2159ca528bcf/mzl.xsxlbwlg.png/392x696bb.png",
+            "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/e2/3f/87/e23f87a2-c54c-291c-6f50-9e865336e1e3/mzl.ngdwmvqg.png/392x696bb.png",
+            "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/0c/dc/28/0cdc2833-30be-b615-6b6b-07738da55b06/mzl.pobwvsxc.png/392x696bb.png",
+            "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/c7/c0/85/c7c085ed-5d96-abaf-0f86-9301527966fe/mzl.qhpkwqyi.png/392x696bb.png"
+          ]
+        },
+        "googlePlay": null,
+        "directUrl": null
+      },
+      "addedAt": "2026-12-08",
+      "verifiedAt": "2026-12-08",
+      "popularityScore": 16.606,
+      "activeDeals": [],
+      "dealHistory": []
+    },
+    {
+      "slug": "vinegar",
+      "name": "Vinegar",
+      "tagline": "Safari extension that replaces the bloated YouTube player with native HTML5, PiP, and background audio.",
+      "summary": "Vinegar strips YouTube in-video ads, restores true Picture-in-Picture and background audio playback in Safari, and lowers battery drain across iPhone, iPad, and Mac for a single $1.99 payment.",
+      "skipIf": "You exclusively watch YouTube inside the native YouTube app rather than Safari.",
+      "category": "utilities",
+      "tags": [
+        "safari",
+        "youtube",
+        "pip",
+        "universal"
+      ],
+      "platforms": [
+        "ios",
+        "ipados",
+        "macos"
+      ],
+      "pricing": {
+        "model": "pay-once",
+        "label": "$1.99 one-time",
+        "upfrontPrice": 1.99,
+        "lifetimePrice": 1.99,
+        "subscriptionPrice": null,
+        "notes": "Single $1.99 universal purchase across iPhone, iPad, and Mac. Zero subscription."
+      },
+      "developer": "And a Dinosaur",
+      "website": "https://andadinosaur.com/launch-vinegar",
+      "maintainerApp": false,
+      "stores": {
+        "apple": {
+          "id": "1591303229",
+          "bundleId": "com.andadinosaur.Vinegar",
+          "url": "https://apps.apple.com/us/app/vinegar-tube-cleaner/id1591303229",
+          "kind": "software",
+          "storePrice": 1.99,
+          "formattedPrice": "$1.99",
+          "rating": 4.25,
+          "ratingCount": 763,
+          "version": "3.5.7",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6b/f3/0c/6bf30ca4-6aa2-3cfa-eaf1-42797c2dfacd/AppIcon-0-0-1x_U007epad-0-1-P3-85-220.png/256x256bb.jpg",
+          "screenshots": [
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/46/de/40/46de40ca-61ec-e070-cc2a-9307fbfc8ce0/f261a659-acf5-4174-a3ea-a536708202bc_1.png/392x696bb.png",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/6a/4f/01/6a4f0133-8f50-b5a5-4234-54ca232edecf/857e2af5-a81f-4a53-b784-8e4da5ada933_2.png/392x696bb.png"
+          ]
+        },
+        "googlePlay": null,
+        "directUrl": null
+      },
+      "addedAt": "2026-12-08",
+      "verifiedAt": "2026-12-08",
+      "popularityScore": 16.203,
+      "activeDeals": [],
+      "dealHistory": []
+    },
+    {
+      "slug": "organic-maps",
+      "name": "Organic Maps",
+      "tagline": "Free, open-source offline hiking, cycling, and driving maps with zero ads or location tracking.",
+      "summary": "Organic Maps packages fast downloadable OpenStreetMap country maps with topographic contour lines, trailheads, and turn-by-turn offline navigation while consuming minimal battery and collecting zero telemetry.",
+      "skipIf": "You depend on live real-time traffic rerouting or Yelp-style restaurant reviews.",
+      "category": "lifestyle",
+      "tags": [
+        "maps",
+        "offline",
+        "hiking",
+        "open-source"
+      ],
+      "platforms": [
+        "ios",
+        "ipados",
+        "android"
+      ],
+      "pricing": {
+        "model": "free-forever",
+        "label": "Free & open-source",
+        "upfrontPrice": 0,
+        "lifetimePrice": 0,
+        "subscriptionPrice": null,
+        "notes": "100% free, open-source, community-funded offline maps with zero ads or subscriptions."
+      },
+      "developer": "Organic Maps OU",
+      "website": "https://organicmaps.app/",
+      "maintainerApp": false,
+      "stores": {
+        "apple": {
+          "id": "1567437057",
+          "bundleId": "app.organicmaps",
+          "url": "https://apps.apple.com/us/app/organic-maps-offline-maps-gps/id1567437057",
+          "kind": "software",
+          "storePrice": 0,
+          "formattedPrice": "Free",
+          "rating": 4.73,
+          "ratingCount": 4213,
+          "version": "2026.12.02",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cd/6f/3a/cd6f3a95-77b2-ec48-9cf2-c51eee90fac4/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/256x256bb.jpg",
+          "screenshots": [
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/26/5a/c5/265ac579-5018-e6d6-ea00-1f96a7de90cc/0_APP_IPHONE_67_0_3.jpg/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/be/9b/93/be9b93c7-db5d-0ee7-854d-af94e0c4001d/1_APP_IPHONE_67_1_4.jpg/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8e/5f/54/8e5f5412-7ec6-cc13-be14-14ce96c4791a/2_APP_IPHONE_67_2_3.jpg/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1e/f4/41/1ef441bc-4cc2-f2e5-9615-86afc47e367a/3_APP_IPHONE_67_3_3.jpg/320x480bb.jpg"
+          ]
+        },
+        "googlePlay": null,
+        "directUrl": null
+      },
+      "addedAt": "2026-12-08",
+      "verifiedAt": "2026-12-08",
+      "popularityScore": 16.12,
+      "activeDeals": [],
+      "dealHistory": []
+    },
+    {
+      "slug": "clear",
+      "name": "Clear",
+      "tagline": "Fast gesture-driven lists with tactile audio feedback and zero subscription wall.",
+      "summary": "Clear focuses purely on quick everyday lists using pull-to-add, swipe-to-complete, and pinch gestures. Core list functionality is free forever, funded by optional one-time visual themes and sound packs.",
+      "skipIf": "You need Mac sync, calendar integration, or complex recurring project tasks.",
+      "category": "productivity",
+      "tags": [
+        "lists",
+        "gestures",
+        "minimalist",
+        "quick-capture"
+      ],
+      "platforms": [
+        "ios",
+        "ipados",
+        "watchos"
+      ],
+      "pricing": {
+        "model": "free-forever",
+        "label": "Free forever",
+        "upfrontPrice": 0,
+        "lifetimePrice": 0,
+        "subscriptionPrice": null,
+        "notes": "Core list app is completely free with no subscription; optional one-time cosmetic shop items support development."
+      },
+      "developer": "Impending, Inc.",
+      "website": "https://www.useclear.com/",
+      "maintainerApp": false,
+      "stores": {
+        "apple": {
+          "id": "493136154",
+          "bundleId": "com.realmacsoftware.clear",
+          "url": "https://apps.apple.com/us/app/clear-to-dos-reminders/id493136154",
+          "kind": "software",
+          "storePrice": 0,
+          "formattedPrice": "Free",
+          "rating": 4.6,
+          "ratingCount": 5310,
+          "version": "2.8.10",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f7/49/ab/f749ab3c-07cd-3654-b8c4-c88cddf20191/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/256x256bb.jpg",
+          "screenshots": [
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1b/3a/a5/1b3aa521-1b4b-881c-a716-5e076d177913/362fa7d8-c5f4-4061-8789-56d5d22d4d83_01.png/392x696bb.png",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/dd/80/6f/dd806f55-37e6-0ae6-d153-7070b2701a88/195f0ff5-3eba-4da4-acc9-68312b294111_02.png/392x696bb.png",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b3/c2/ec/b3c2eca5-208d-fbbf-1cad-9ab7acd65c20/4b13b060-d0d5-41df-a7aa-a72482e4629b_03.png/392x696bb.png",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3e/c5/10/3ec510fa-d8ea-f14d-1bc1-7fe05bd812a1/3c011935-128e-48ab-a6bd-d8d33e8f0d86_04.png/392x696bb.png"
+          ]
+        },
+        "googlePlay": null,
+        "directUrl": null
+      },
+      "addedAt": "2026-12-08",
+      "verifiedAt": "2026-12-08",
+      "popularityScore": 16.111,
+      "activeDeals": [],
+      "dealHistory": []
+    },
+    {
+      "slug": "reeder-classic",
+      "name": "Reeder Classic",
+      "tagline": "Classic distraction-free RSS reader with iCloud sync, Bionic Reading, and a single $4.99 price.",
+      "summary": "Reeder Classic preserves the fast, gesture-first RSS reading experience that set the standard on iOS, complete with built-in iCloud feed sync and support for every major RSS backend for one upfront fee.",
+      "skipIf": "You want the newer timeline-style unified social/podcast stream in Reeder (subscription).",
+      "category": "reading",
+      "tags": [
+        "rss",
+        "reading",
+        "news",
+        "icloud"
+      ],
+      "platforms": [
+        "ios",
+        "ipados",
+        "macos"
+      ],
+      "pricing": {
+        "model": "pay-once",
+        "label": "$4.99 one-time",
+        "upfrontPrice": 4.99,
+        "lifetimePrice": 4.99,
+        "subscriptionPrice": null,
+        "notes": "Single $4.99 upfront purchase with free iCloud feed sync and zero recurring fee."
+      },
+      "developer": "Silvio Rizzi",
+      "website": "https://reederapp.com/",
+      "maintainerApp": false,
+      "stores": {
+        "apple": {
+          "id": "1529445840",
+          "bundleId": "com.reederapp.5.iOS",
+          "url": "https://apps.apple.com/us/app/reeder-classic/id1529445840",
+          "kind": "software",
+          "storePrice": 4.99,
+          "formattedPrice": "$4.99",
+          "rating": 4.12,
+          "ratingCount": 842,
+          "version": "5.6",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f1/d3/43/f1d3437b-1e5a-9965-849c-f057c94962af/AppIcon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.jpg",
+          "screenshots": [
+            "https://is1-ssl.mzstatic.com/image/thumb/Purple114/v4/65/4e/af/654eaff2-7357-da40-dfb4-1c805ff9cef1/ff0adb62-0156-40bb-b922-0d2983e08cdb_Feeds.png/392x696bb.png",
+            "https://is1-ssl.mzstatic.com/image/thumb/Purple114/v4/0b/ac/e7/0bace776-d922-7d5a-d11d-9e163132f4f8/7d2337af-db29-4283-8e52-3a6ea7bc847f_List.png/392x696bb.png",
+            "https://is1-ssl.mzstatic.com/image/thumb/Purple124/v4/ba/7a/25/ba7a259d-3bc7-d3b6-8b09-eca8e240e81f/b3f65793-c312-4bcb-abc0-5fe8f31e78ce_Article.png/392x696bb.png",
+            "https://is1-ssl.mzstatic.com/image/thumb/Purple124/v4/ef/f6/07/eff6078d-8037-9e02-fb1e-5256e2981a38/bb035be6-2ab6-42ab-b845-161e1595daff_BR.png/392x696bb.png"
+          ]
+        },
+        "googlePlay": null,
+        "directUrl": null
+      },
+      "addedAt": "2026-12-08",
+      "verifiedAt": "2026-12-08",
+      "popularityScore": 15.937,
+      "activeDeals": [],
+      "dealHistory": []
+    },
+    {
+      "slug": "aiko",
+      "name": "Aiko",
+      "tagline": "100% on-device Whisper speech-to-text transcription across 100 languages with zero cloud fees.",
+      "summary": "Created by indie developer Sindre Sorhus, Aiko runs OpenAI Whisper locally on Apple Silicon so voice memos, interviews, and meetings transcribe privately offline with SRT/JSON export and no per-minute billing.",
+      "skipIf": "You need real-time multi-speaker Zoom bot recording or run older iPhones with limited RAM.",
+      "category": "utilities",
+      "tags": [
+        "transcription",
+        "whisper",
+        "on-device",
+        "privacy"
+      ],
+      "platforms": [
+        "ios",
+        "ipados",
+        "macos"
+      ],
+      "pricing": {
+        "model": "pay-once",
+        "label": "$24.00 one-time",
+        "upfrontPrice": 24,
+        "lifetimePrice": 24,
+        "subscriptionPrice": null,
+        "notes": "Single $24.00 universal purchase across iPhone, iPad, and Mac. Unlimited offline transcriptions, zero API subscription."
+      },
+      "developer": "Sindre Sorhus",
+      "website": "https://sindresorhus.com/aiko",
+      "maintainerApp": false,
+      "stores": {
+        "apple": {
+          "id": "1672085276",
+          "bundleId": "com.sindresorhus.Aiko",
+          "url": "https://apps.apple.com/us/app/aiko/id1672085276",
+          "kind": "software",
+          "storePrice": 24,
+          "formattedPrice": "$24.00",
+          "rating": 4.69,
+          "ratingCount": 344,
+          "version": "1.11.1",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b6/7a/df/b67adf6a-68d2-36cd-f8af-6a64ed2f3b73/AppIcon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.jpg",
+          "screenshots": [
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/51/66/5c/51665ca0-9be6-5f64-4863-3c5b438c0e71/11d4e44f-588a-4782-9d4b-01e221af2656_Simulator_Screen_Shot_-_iPhone_8_Plus_-_2023-03-03_at_01.45.13.png/392x696bb.png",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/d4/fe/c4/d4fec4d1-43e2-68a3-d07c-3cf47d5e8170/8ff55810-9dd9-418e-bd83-23f161a35fc9_Simulator_Screen_Shot_-_iPhone_8_Plus_-_2023-03-03_at_01.46.53.png/392x696bb.png"
+          ]
+        },
+        "googlePlay": null,
+        "directUrl": null
+      },
+      "addedAt": "2026-12-08",
+      "verifiedAt": "2026-12-08",
+      "popularityScore": 15.78,
+      "activeDeals": [],
+      "dealHistory": []
+    },
+    {
+      "slug": "sequel",
+      "name": "Sequel",
+      "tagline": "Clean media tracker for movies, TV shows, books, games, and audiobooks with Lifetime option.",
+      "summary": "Sequel replaces scattered Goodreads and Letterboxd lists with a fast Apple-native media library, release countdowns, streaming availability, and private iCloud sync. Offers a one-time Lifetime Pro unlock.",
+      "skipIf": "You mainly want a social network feed of friends reviews rather than a personal tracker.",
+      "category": "lifestyle",
+      "tags": [
+        "movies",
+        "books",
+        "games",
+        "media-tracker"
+      ],
+      "platforms": [
+        "ios",
+        "ipados",
+        "macos"
+      ],
+      "pricing": {
+        "model": "lifetime-option",
+        "label": "Free · Lifetime option",
+        "upfrontPrice": 0,
+        "lifetimePrice": 59.99,
+        "subscriptionPrice": "Annual plan optional",
+        "notes": "Generous free tracker; Sequel+ (Magic Lookup, release alerts, custom collections) offers an explicit Lifetime unlock."
+      },
+      "developer": "Eventide Studio Ltd",
+      "website": "https://www.getsequel.app/",
+      "maintainerApp": false,
+      "stores": {
+        "apple": {
+          "id": "1630746993",
+          "bundleId": "com.romain-lefebvre.sequel",
+          "url": "https://apps.apple.com/us/app/sequel-media-tracker/id1630746993",
+          "kind": "software",
+          "storePrice": 0,
+          "formattedPrice": "Free",
+          "rating": 4.78,
+          "ratingCount": 1363,
+          "version": "2.9.8",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/66/03/6f/66036ff9-c919-0109-fe84-ce13a4fad2be/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/256x256bb.jpg",
+          "screenshots": [
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6a/b9/86/6ab98641-6de8-f5ba-a66f-e879aa990d98/Screen_1_Alt.jpg/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8b/ba/ae/8bbaae77-a728-86bc-7196-827bc5a2a3c5/Screen_2.jpg/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ef/90/04/ef900487-4f11-bcf7-e6fd-e451365900a7/Screen_3.jpg/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/96/cd/b1/96cdb1b2-85fa-e65d-fba9-3c4b65d1a047/Screen_5.jpg/320x480bb.jpg"
+          ]
+        },
+        "googlePlay": null,
+        "directUrl": null
+      },
+      "addedAt": "2026-12-08",
+      "verifiedAt": "2026-12-08",
+      "popularityScore": 15.748,
+      "activeDeals": [],
+      "dealHistory": []
+    },
+    {
+      "slug": "moneystats",
+      "name": "MoneyStats",
+      "tagline": "Privacy-first personal finance, multi-account cashflow, and forecasting app with Lifetime Pro.",
+      "summary": "MoneyStats tracks multiple accounts, recurring bills, budgets, and multi-year cashflow forecasts locally with iCloud sync and CSV import/export, offering a permanent one-time unlock alongside subscriptions.",
+      "skipIf": "You rely on automatic US bank feed syncing rather than manual or CSV imports.",
+      "category": "finance",
+      "tags": [
+        "finance",
+        "cashflow",
+        "budget",
+        "icloud"
+      ],
+      "platforms": [
+        "ios",
+        "ipados",
+        "macos"
+      ],
+      "pricing": {
+        "model": "lifetime-option",
+        "label": "Free · Lifetime option",
+        "upfrontPrice": 0,
+        "lifetimePrice": 49.99,
+        "subscriptionPrice": "Annual plan optional",
+        "notes": "Free starter version; full multi-account forecasting and sync available via a one-time Lifetime Pro unlock."
+      },
+      "developer": "Tennstedt Software GmbH",
+      "website": "https://www.moneystats.app/",
+      "maintainerApp": false,
+      "stores": {
+        "apple": {
+          "id": "1249678565",
+          "bundleId": "com.ttdeveloped.moneystatistics",
+          "url": "https://apps.apple.com/us/app/moneystats-budget-planner/id1249678565",
+          "kind": "software",
+          "storePrice": 0,
+          "formattedPrice": "Free",
+          "rating": 4.78,
+          "ratingCount": 1031,
+          "version": "9.29",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6f/70/21/6f7021cc-6d6f-8f35-a785-608de2c0c782/IconAssetFree_v1-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/256x256bb.jpg",
+          "screenshots": [
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/81/4f/f9/814ff9ac-8ad9-f9bc-d291-e91b1e135358/2368d6e5-d2f7-48c0-80b3-ae715a14dc3d_iPhone8_en_1.png/392x696bb.png",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/54/4b/16/544b16b8-f062-01ea-ed41-a82783696a7b/0f6901a1-d56d-4dcf-a73b-54cfa281eff1_iPhone8_en_2.png/392x696bb.png",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5f/18/ea/5f18eab6-35c1-062c-8b75-80b8ef5e959f/d3a7eb35-8787-4f66-af9e-185f2bc68528_iPhone8_en_3.png/392x696bb.png",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c7/1d/da/c71ddaa5-38f9-2209-c3f4-ba85db3f02b3/6992ff24-9c6b-43b5-ac0d-14e86bf4e901_iPhone8_en_4.png/392x696bb.png"
+          ]
+        },
+        "googlePlay": null,
+        "directUrl": null
+      },
+      "addedAt": "2026-12-08",
+      "verifiedAt": "2026-12-08",
+      "popularityScore": 15.145,
+      "activeDeals": [],
+      "dealHistory": []
+    },
+    {
+      "slug": "upnote",
+      "name": "UpNote",
+      "tagline": "Fast, clean cross-platform notebook with a single affordable lifetime unlock.",
+      "summary": "UpNote blends Apple Notes speed with nested notebooks, Markdown shortcuts, code blocks, and reliable sync across Apple and desktop platforms. Unlike most Evernote replacements, it still offers a permanent one-time lifetime upgrade.",
+      "skipIf": "You require open-source end-to-end encryption or local plain-text folder storage.",
+      "category": "productivity",
+      "tags": [
+        "notes",
+        "notebooks",
+        "cross-platform",
+        "sync"
+      ],
+      "platforms": [
+        "ios",
+        "ipados",
+        "macos",
+        "android",
+        "windows"
+      ],
+      "pricing": {
+        "model": "lifetime-option",
+        "label": "Free · $39.99 lifetime",
+        "upfrontPrice": 0,
+        "lifetimePrice": 39.99,
+        "subscriptionPrice": "$1.99/mo optional",
+        "notes": "Free up to 50 notes; unlock unlimited notes and sync forever with a one-time lifetime purchase (~$39.99) instead of subscribing."
+      },
+      "developer": "UpNote Pte. Ltd.",
+      "website": "https://getupnote.com/",
+      "maintainerApp": false,
+      "stores": {
+        "apple": {
+          "id": "1389634515",
+          "bundleId": "com.getupnote.ios",
+          "url": "https://apps.apple.com/us/app/upnote-notes-diary-journal/id1389634515",
+          "kind": "software",
+          "storePrice": 0,
+          "formattedPrice": "Free",
+          "rating": 4.69,
+          "ratingCount": 1076,
+          "version": "9.22.11",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f1/0c/70/f10c70e2-1b0e-6be8-acca-7187fcb8e4ae/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/256x256bb.jpg",
+          "screenshots": [
+            "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/74/37/2e/74372eae-d2b0-8550-25e2-4a93457565ff/d0ddf798-add0-4bfe-879c-357f97af258f_iphone-1-min.png/392x696bb.png",
+            "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/17/b9/be/17b9be84-3054-02a0-96b7-7f4f847a3638/89419369-3352-49c0-a176-33e52d6305c0_iphone-2-min.png/392x696bb.png",
+            "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9d/d3/14/9dd314ad-c864-1ff7-33c3-459f95795dec/35485d05-942f-48a9-b42a-ba13381f1dd9_iphone-3-min.png/392x696bb.png",
+            "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5f/f3/c4/5ff3c476-6ff2-ea86-e977-8c0e6e3f1b84/ddce7622-3ae7-472d-bb9f-5867eea772fb_iphone-4-min.png/392x696bb.png"
+          ]
+        },
+        "googlePlay": null,
+        "directUrl": null
+      },
+      "addedAt": "2026-12-08",
+      "verifiedAt": "2026-12-08",
+      "popularityScore": 14.95,
+      "activeDeals": [],
+      "dealHistory": []
+    },
+    {
+      "slug": "musicbox",
+      "name": "MusicBox",
+      "tagline": "Read-later inbox for albums and tracks so music recommendations stop getting lost in chats.",
+      "summary": "MusicBox saves albums and songs from Apple Music, Spotify, or Bandcamp into a tagged listen-later queue with smart filters and widgets, unlocked permanently with a modest one-time purchase.",
+      "skipIf": "You already manage everything inside a single streaming playlist without metadata tags.",
+      "category": "lifestyle",
+      "tags": [
+        "music",
+        "albums",
+        "listen-later",
+        "indie"
+      ],
+      "platforms": [
+        "ios",
+        "ipados",
+        "macos"
+      ],
+      "pricing": {
+        "model": "pay-once",
+        "label": "Free core · ~$2.99 unlock",
+        "upfrontPrice": 0,
+        "lifetimePrice": 2.99,
+        "subscriptionPrice": null,
+        "notes": "Free starter inbox; single one-time unlock removes item caps across Apple devices with zero subscription."
+      },
+      "developer": "Loop Apps LTDA",
+      "website": "https://marcosatanaka.com/",
+      "maintainerApp": false,
+      "stores": {
+        "apple": {
+          "id": "1614730313",
+          "bundleId": "br.com.marcosatanaka.musicbox",
+          "url": "https://apps.apple.com/us/app/musicbox-catalog-and-organize/id1614730313",
+          "kind": "software",
+          "storePrice": 0,
+          "formattedPrice": "Free",
+          "rating": 4.75,
+          "ratingCount": 227,
+          "version": "1.8.8",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/46/54/74/46547489-b9e2-4e68-8f4a-cd6d51d110a6/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/256x256bb.jpg",
+          "screenshots": [
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3a/20/29/3a20299d-cb53-cab7-453d-c2162957cf0a/slice1.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1f/59/cb/1f59cb0c-ba78-ccb2-c119-6064072420fb/slice2.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/da/90/fb/da90fb73-809a-0dfe-23dd-482f69fed0f9/slice3.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2e/4d/a3/2e4da3b6-b473-4c19-4e93-2e1b1b9ffd0b/slice4.png/320x480bb.jpg"
+          ]
+        },
+        "googlePlay": null,
+        "directUrl": null
+      },
+      "addedAt": "2026-12-08",
+      "verifiedAt": "2026-12-08",
+      "popularityScore": 14.89,
+      "activeDeals": [],
+      "dealHistory": []
+    },
+    {
+      "slug": "obsidian",
+      "name": "Obsidian",
+      "tagline": "Local-first Markdown notes and personal knowledge base stored as plain files you control.",
+      "summary": "Obsidian saves every note as a standard Markdown file directly on your device or iCloud Drive, so your archive remains readable decades from now. Core features, graph view, and community plugins are completely free for personal and commercial use.",
+      "skipIf": "You want zero-setup rich-text notes or built-in real-time team editing without configuring sync.",
+      "category": "productivity",
+      "tags": [
+        "notes",
+        "markdown",
+        "local-first",
+        "knowledge-base"
+      ],
+      "platforms": [
+        "ios",
+        "ipados",
+        "macos",
+        "android",
+        "windows"
+      ],
+      "pricing": {
+        "model": "free-forever",
+        "label": "Free forever",
+        "upfrontPrice": 0,
+        "lifetimePrice": 0,
+        "subscriptionPrice": null,
+        "notes": "100% free core app including iCloud Drive sync on Apple devices. Optional paid Obsidian Sync add-on if you want cross-OS end-to-end sync."
+      },
+      "developer": "Dynalist Inc.",
+      "website": "https://obsidian.md/",
+      "maintainerApp": false,
+      "stores": {
+        "apple": {
+          "id": "1557175442",
+          "bundleId": "md.obsidian",
+          "url": "https://apps.apple.com/us/app/obsidian-connected-notes/id1557175442",
+          "kind": "software",
+          "storePrice": 0,
+          "formattedPrice": "Free",
+          "rating": 4.48,
+          "ratingCount": 2869,
+          "version": "1.15.1",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9f/6e/41/9f6e419e-d85c-d3b6-550b-40c51bf9ff26/AppIcon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.jpg",
+          "screenshots": [
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource122/v4/d2/2f/09/d22f093d-b50c-3bb2-6277-f119c1e71986/d3dde89e-453a-4ae6-bbd1-cacd5424afb5_1.png/392x696bb.png",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource122/v4/00/aa/7a/00aa7a68-e75b-e84c-9359-8215e131c432/9ee95548-8b05-406b-a4f9-f9d2b42e8cb0_2.png/392x696bb.png",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource112/v4/aa/1e/50/aa1e503e-a96a-70af-d352-3d613c293cef/769f649e-06d2-4d9b-8184-053fc5c53da8_3.png/392x696bb.png",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource122/v4/4c/04/d9/4c04d969-bf6f-168b-25f8-94af958e14bc/86090b2d-b1b9-4e32-b612-01cf91d56e66_4.png/392x696bb.png"
+          ]
+        },
+        "googlePlay": null,
+        "directUrl": null
+      },
+      "addedAt": "2026-12-08",
+      "verifiedAt": "2026-12-08",
+      "popularityScore": 14.568,
+      "activeDeals": [],
+      "dealHistory": []
+    },
+    {
+      "slug": "great-coffee-app",
+      "name": "The Great Coffee App",
+      "tagline": "Illustrated specialty coffee drink encyclopedia and espresso ratio reference for $2.99.",
+      "summary": "The Great Coffee App breaks down 16 classic espresso and milk beverages with layered ratio diagrams, brew notes, and clean visual guides. A crisp single-purpose utility paid once upfront.",
+      "skipIf": "You want a personal bean-dial-in timer and pour-over extraction log.",
+      "category": "food",
+      "tags": [
+        "coffee",
+        "reference",
+        "barista",
+        "guide"
+      ],
+      "platforms": [
+        "ios",
+        "ipados"
+      ],
+      "pricing": {
+        "model": "pay-once",
+        "label": "$2.99 one-time",
+        "upfrontPrice": 2.99,
+        "lifetimePrice": 2.99,
+        "subscriptionPrice": null,
+        "notes": "Single $2.99 upfront purchase. No ads, no accounts, no recurring fees."
+      },
+      "developer": "Baglan Dosmagambetov",
+      "website": "https://apps.apple.com/us/app/id534220544",
+      "maintainerApp": false,
+      "stores": {
+        "apple": {
+          "id": "534220544",
+          "bundleId": "com.mobicreators.GreatCoffeeApp",
+          "url": "https://apps.apple.com/us/app/the-great-coffee-app/id534220544",
+          "kind": "software",
+          "storePrice": 2.99,
+          "formattedPrice": "$2.99",
+          "rating": 4.67,
+          "ratingCount": 190,
+          "version": "3.4.2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple124/v4/01/69/0b/01690bcc-2a50-dd57-c942-09a2a3a908d8/AppIcon-0-0-1x_U007emarketing-0-0-0-10-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/256x256bb.jpg",
+          "screenshots": [
+            "https://is1-ssl.mzstatic.com/image/thumb/Purple118/v4/82/5c/ac/825cac97-af5a-5329-a1cd-b91070c84fec/mzl.hbtqaasa.png/392x696bb.png",
+            "https://is1-ssl.mzstatic.com/image/thumb/Purple128/v4/0c/a8/5d/0ca85dfb-45b6-f75f-ca42-9361bf689bd5/mzl.fcabpifn.png/392x696bb.png",
+            "https://is1-ssl.mzstatic.com/image/thumb/Purple128/v4/2a/33/98/2a339820-5b8c-9583-d870-4c8f43c41588/mzl.ajothobx.png/392x696bb.png",
+            "https://is1-ssl.mzstatic.com/image/thumb/Purple118/v4/a4/0c/00/a40c0059-cddd-1946-789a-1b0e20ba63d8/mzl.tbaywnol.png/392x696bb.png"
+          ]
+        },
+        "googlePlay": null,
+        "directUrl": null
+      },
+      "addedAt": "2026-12-08",
+      "verifiedAt": "2026-12-08",
+      "popularityScore": 14.184,
+      "activeDeals": [],
+      "dealHistory": []
+    },
+    {
+      "slug": "umami",
+      "name": "Umami",
+      "tagline": "Clean family-shared recipe manager with instant web sync and a one-time lifetime unlock.",
+      "summary": "Umami imports recipes from websites, scans paper cards, syncs shared family cookbooks across iPhone, Android, and web, and supports an explicit one-time lifetime upgrade with family sharing.",
+      "skipIf": "You strictly require local-only offline storage with zero cloud account.",
+      "category": "food",
+      "tags": [
+        "recipes",
+        "family-sharing",
+        "cross-platform",
+        "cookbook"
+      ],
+      "platforms": [
+        "ios",
+        "ipados",
+        "android",
+        "web"
+      ],
+      "pricing": {
+        "model": "lifetime-option",
+        "label": "Free · Lifetime option",
+        "upfrontPrice": 0,
+        "lifetimePrice": 49.99,
+        "subscriptionPrice": "Annual plan optional",
+        "notes": "Free starter tier; one-time Lifetime purchase unlocks unlimited recipes and shared household cookbooks across platforms."
+      },
+      "developer": "Strange Quark LLC",
+      "website": "https://www.umami.recipes/",
+      "maintainerApp": false,
+      "stores": {
+        "apple": {
+          "id": "1597523594",
+          "bundleId": "app.umamirecipes.umami",
+          "url": "https://apps.apple.com/us/app/umami-recipe-manager/id1597523594",
+          "kind": "software",
+          "storePrice": 0,
+          "formattedPrice": "Free",
+          "rating": 4.8,
+          "ratingCount": 488,
+          "version": "3.37",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4c/39/be/4c39be4c-5407-80db-d1b9-33f28168dcec/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/256x256bb.jpg",
+          "screenshots": [
+            "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/4e/09/ac/4e09ac1b-a88c-5fab-cdba-f796e24cb8ab/9589b9c7-b57b-4503-a213-79e6d6e43b05_5.5_U0022_-_1.png/392x696bb.png",
+            "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/87/31/2a/87312ae7-6d20-f19e-0c9f-a0a6ef972183/980a33ae-fe19-4813-89d9-5e696f8b0b86_5.5_U0022_-_2.png/392x696bb.png",
+            "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/0d/ed/36/0ded3649-f49e-6fa5-3f52-e9f325776757/9082a688-dbec-473c-b3e8-42c957e3cbed_5.5_U0022_-_3.png/392x696bb.png",
+            "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/a5/c5/13/a5c513f9-b3a1-1525-3d43-4c595eb5e674/c615fa25-d9b4-4871-bfde-af90ef2b4a04_5.5_U0022_-_4.png/392x696bb.png"
+          ]
+        },
+        "googlePlay": null,
+        "directUrl": null
+      },
+      "addedAt": "2026-12-08",
+      "verifiedAt": "2026-12-08",
+      "popularityScore": 13.594,
+      "activeDeals": [],
+      "dealHistory": []
+    },
+    {
+      "slug": "anybox",
+      "name": "Anybox",
+      "tagline": "Native Apple bookmark, snippet, and image collector with browser extensions and Lifetime Pro.",
+      "summary": "Anybox organizes links, highlighted quotes, files, and screenshots across iPhone, iPad, and Mac using private iCloud sync, full-text search, and smart lists. Includes a one-time Lifetime unlock option.",
+      "skipIf": "You need web app access on Windows or Linux.",
+      "category": "reading",
+      "tags": [
+        "bookmarks",
+        "snippets",
+        "icloud",
+        "macos"
+      ],
+      "platforms": [
+        "ios",
+        "ipados",
+        "macos"
+      ],
+      "pricing": {
+        "model": "lifetime-option",
+        "label": "Free · Lifetime option",
+        "upfrontPrice": 0,
+        "lifetimePrice": 49.99,
+        "subscriptionPrice": "Annual plan optional",
+        "notes": "Free up to 50 items; one-time Lifetime Pro covers unlimited bookmarks and sync across iOS, iPadOS, and macOS."
+      },
+      "developer": "Anybox LTD",
+      "website": "https://anybox.app/",
+      "maintainerApp": false,
+      "stores": {
+        "apple": {
+          "id": "1593408455",
+          "bundleId": "cc.anybox.Anybox",
+          "url": "https://apps.apple.com/us/app/anybox-bookmark-read-later/id1593408455",
+          "kind": "software",
+          "storePrice": 0,
+          "formattedPrice": "Free",
+          "rating": 4.68,
+          "ratingCount": 532,
+          "version": "2.16",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/53/dc/4e/53dc4e2b-8d2c-e7b2-6a98-76b0c2e510af/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/256x256bb.jpg",
+          "screenshots": [
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d0/f8/e6/d0f8e64b-f729-a311-5f9b-c4f5101c0307/c054b61a-388c-41ff-86c6-b649bc9a6866_Simulator_Screenshot_-_iPhone_8_Plus_-_2023-12-14_at_10.05.52.png/392x696bb.png",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a7/88/c7/a788c740-23c9-3dff-7530-8c6a1305ff49/cb06f194-debf-432e-8cb1-da5d466c9921_Simulator_Screenshot_-_iPhone_8_Plus_-_2023-12-14_at_10.06.22.png/392x696bb.png",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/69/10/56/691056d9-43e3-3733-d140-bbf3f371391e/0442362f-0a2a-445d-b018-0222ff0f8ea4_Simulator_Screenshot_-_iPhone_8_Plus_-_2023-12-14_at_10.06.36.png/392x696bb.png",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c3/56/29/c3562997-0a6d-1f40-b602-34bffc12fa63/1f8666a0-8e2d-4593-8c16-8f30d94b0822_Simulator_Screenshot_-_iPhone_8_Plus_-_2023-12-14_at_10.07.09.png/392x696bb.png"
+          ]
+        },
+        "googlePlay": null,
+        "directUrl": null
+      },
+      "addedAt": "2026-12-08",
+      "verifiedAt": "2026-12-08",
+      "popularityScore": 13.435,
+      "activeDeals": [],
+      "dealHistory": []
+    },
+    {
+      "slug": "netnewswire",
+      "name": "NetNewsWire",
+      "tagline": "Fast, free, open-source RSS reader across iPhone, iPad, and Mac with iCloud sync.",
+      "summary": "NetNewsWire is a beloved open-source RSS client that syncs feeds via iCloud, Feedbin, or Inoreader without tracking, ads, or subscription paywalls. Fast native reading built by veteran indie developers.",
+      "skipIf": "You want algorithmic discovery feeds or AI article summarization baked in.",
+      "category": "reading",
+      "tags": [
+        "rss",
+        "open-source",
+        "reading",
+        "icloud"
+      ],
+      "platforms": [
+        "ios",
+        "ipados",
+        "macos"
+      ],
+      "pricing": {
+        "model": "free-forever",
+        "label": "Free & open-source",
+        "upfrontPrice": 0,
+        "lifetimePrice": 0,
+        "subscriptionPrice": null,
+        "notes": "100% free and open-source (MIT license) across iOS, iPadOS, and macOS with built-in free iCloud sync."
+      },
+      "developer": "Brent Simmons",
+      "website": "https://netnewswire.com/",
+      "maintainerApp": false,
+      "stores": {
+        "apple": {
+          "id": "1480640210",
+          "bundleId": "com.ranchero.NetNewsWire.iOS",
+          "url": "https://apps.apple.com/us/app/netnewswire-rss-reader/id1480640210",
+          "kind": "software",
+          "storePrice": 0,
+          "formattedPrice": "Free",
+          "rating": 4.75,
+          "ratingCount": 904,
+          "version": "7.3.1",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/01/1c/50/011c5092-0384-3a0b-9e0c-5ea829dcd7bc/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/256x256bb.jpg",
+          "screenshots": [
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d5/6a/da/d56ada2f-3563-24ee-83b2-827cc42af926/Max-Feeds-Dark.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/75/dc/45/75dc4514-52c0-d6b3-bfac-2cf29ed9ac6c/Max-Feeds-Light.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/99/98/86/999886df-53fa-301f-33ba-89f6ac3c9142/Max-Timeline-Dark.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/24/88/e6/2488e6a8-aca7-ec51-0e1a-b93c427c26e3/Max-Timeline-Light.png/320x480bb.jpg"
+          ]
+        },
+        "googlePlay": null,
+        "directUrl": null
+      },
+      "addedAt": "2026-12-08",
+      "verifiedAt": "2026-12-08",
+      "popularityScore": 13.221,
+      "activeDeals": [],
+      "dealHistory": []
+    },
+    {
+      "slug": "budget-flow",
+      "name": "Budget Flow",
+      "tagline": "Modern Apple-native expense tracker with receipt scanning, shared books, and a lifetime license.",
+      "summary": "Budget Flow pairs crisp SwiftUI design across iPhone, iPad, Mac, and Watch with Shared iCloud budget books, receipt OCR, and Shortcuts automation. Unlock everything permanently with a single Lifetime option.",
+      "skipIf": "You want automatic brokerage net-worth aggregation or US credit-card sync.",
+      "category": "finance",
+      "tags": [
+        "expenses",
+        "swiftui",
+        "shared-budget",
+        "macos"
+      ],
+      "platforms": [
+        "ios",
+        "ipados",
+        "macos",
+        "watchos"
+      ],
+      "pricing": {
+        "model": "lifetime-option",
+        "label": "Free · Lifetime option",
+        "upfrontPrice": 0,
+        "lifetimePrice": 49.99,
+        "subscriptionPrice": "Annual plan optional",
+        "notes": "Free core tracking; Lifetime Pro one-time purchase unlocks unlimited categories, shared iCloud books, and CSV/PDF export."
+      },
+      "developer": "Fabian Hasse",
+      "website": "https://budget-flow.app/",
+      "maintainerApp": false,
+      "stores": {
+        "apple": {
+          "id": "1640091876",
+          "bundleId": "com.fabian.hasse.haushaltsbuch",
+          "url": "https://apps.apple.com/us/app/budget-flow-expense-tracker/id1640091876",
+          "kind": "software",
+          "storePrice": 0,
+          "formattedPrice": "Free",
+          "rating": 4.77,
+          "ratingCount": 356,
+          "version": "4.1.2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/80/70/89/807089d1-1274-353c-5c7a-89aaa1c378d6/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/256x256bb.jpg",
+          "screenshots": [
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9f/76/8f/9f768f96-497f-430e-c4f5-bfdcd7adb1bc/iPhone-0-Transaction-View.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/59/24/60/59246043-b889-9d2e-c224-5ed6de47e4c9/iPhone-1-Dashboard-View.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9b/2e/89/9b2e89f8-1eeb-9136-00f2-4a87350bae15/iPhone-2-Devices.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/92/a9/82/92a98287-5a8e-4310-3c23-ba5cc5329ef9/iPhone-3-Add-Transactions-View.png/320x480bb.jpg"
+          ]
+        },
+        "googlePlay": null,
+        "directUrl": null
+      },
+      "addedAt": "2026-12-08",
+      "verifiedAt": "2026-12-08",
+      "popularityScore": 12.839,
+      "activeDeals": [],
+      "dealHistory": []
+    },
+    {
+      "slug": "localsend",
+      "name": "LocalSend",
+      "tagline": "Free, open-source AirDrop alternative that transfers files locally across Apple, Windows, and Android.",
+      "summary": "LocalSend moves full-resolution photos, videos, and text directly over your local Wi-Fi without cloud uploads, file size caps, or accounts. Essential if you mix iPhone/Mac with Windows, Linux, or Android.",
+      "skipIf": "Every device you ever send files to is already on your own Apple AirDrop ecosystem.",
+      "category": "utilities",
+      "tags": [
+        "file-transfer",
+        "open-source",
+        "cross-platform",
+        "privacy"
+      ],
+      "platforms": [
+        "ios",
+        "ipados",
+        "macos",
+        "android",
+        "windows"
+      ],
+      "pricing": {
+        "model": "free-forever",
+        "label": "Free & open-source",
+        "upfrontPrice": 0,
+        "lifetimePrice": 0,
+        "subscriptionPrice": null,
+        "notes": "100% free and open-source across every platform. Zero ads, zero accounts, zero paywalls."
+      },
+      "developer": "Tien Do Nam",
+      "website": "https://localsend.org/",
+      "maintainerApp": false,
+      "stores": {
+        "apple": {
+          "id": "1661733229",
+          "bundleId": "org.localsend.localsendApp",
+          "url": "https://apps.apple.com/us/app/localsend/id1661733229",
+          "kind": "software",
+          "storePrice": 0,
+          "formattedPrice": "Free",
+          "rating": 4.53,
+          "ratingCount": 801,
+          "version": "1.19.0",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/43/3f/73/433f73fd-741a-0f9d-4f7c-0815fecc01f8/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/256x256bb.jpg",
+          "screenshots": [
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/78/ac/1e/78ac1e88-44ab-2fcf-d1c1-7e395eea448f/7ebb55e4-b9fe-43ad-91a4-747e7bd15f76_receive.png/392x696bb.png",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f2/99/a8/f299a807-a976-cc4d-7b3d-8a10844224c8/3945dfb2-68ad-4bb4-bb4c-33fb3752c290_selecting.png/392x696bb.png",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c7/90/c0/c790c0bb-2610-046d-693f-3bf05b7dea31/9565b4bf-d547-46af-b68a-efe66356586b_selecting-dark.png/392x696bb.png",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d5/d4/73/d5d47317-4a44-bf7c-9bf3-1d844d5d4b27/4f6b114e-a12e-416b-8477-8bd37791653d_sending.png/392x696bb.png"
+          ]
+        },
+        "googlePlay": null,
+        "directUrl": null
+      },
+      "addedAt": "2026-12-08",
+      "verifiedAt": "2026-12-08",
+      "popularityScore": 12.387,
+      "activeDeals": [],
+      "dealHistory": []
+    },
+    {
+      "slug": "actions-shortcuts",
+      "name": "Actions",
+      "tagline": "Free, open-source pack of 100+ missing utility actions for Apple Shortcuts across iOS and Mac.",
+      "summary": "Actions supercharges Apple Shortcuts with regex transforms, global variables, audio state checks, device info, and text utilities that Apple forgot, completely free and open-source.",
+      "skipIf": "You never build or customize workflows inside Apple Shortcuts.",
+      "category": "utilities",
+      "tags": [
+        "shortcuts",
+        "automation",
+        "open-source",
+        "power-user"
+      ],
+      "platforms": [
+        "ios",
+        "ipados",
+        "macos"
+      ],
+      "pricing": {
+        "model": "free-forever",
+        "label": "Free & open-source",
+        "upfrontPrice": 0,
+        "lifetimePrice": 0,
+        "subscriptionPrice": null,
+        "notes": "100% free and open-source across iOS, iPadOS, and macOS by Sindre Sorhus."
+      },
+      "developer": "Sindre Sorhus",
+      "website": "https://sindresorhus.com/actions",
+      "maintainerApp": false,
+      "stores": {
+        "apple": {
+          "id": "1586435171",
+          "bundleId": "com.sindresorhus.Actions",
+          "url": "https://apps.apple.com/us/app/actions/id1586435171",
+          "kind": "software",
+          "storePrice": 0,
+          "formattedPrice": "Free",
+          "rating": 4.79,
+          "ratingCount": 545,
+          "version": "4.2.0",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/50/6a/19/506a19ee-e1e8-df2c-9df9-aee0265e07dd/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/256x256bb.jpg",
+          "screenshots": [
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/8f/6e/05/8f6e05c8-cc5c-d021-b5c4-01aa56fdeeff/fdbb0868-17fa-4172-9bd1-d3240d81cd8b_Simulator_Screen_Shot_-_iPhone_8_Plus__U00285.5_U0022_display_U0029_-_2021-10-31_at_13.30.10.png/392x696bb.png",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/09/8e/b0/098eb063-9621-085a-5fb8-c5d8e72ac01c/c79c626c-849c-4f93-8bd8-33e64e309050_Simulator_Screen_Shot_-_iPhone_8_Plus__U00285.5_U0022_display_U0029_-_2021-10-31_at_13.39.32.png/392x696bb.png"
+          ]
+        },
+        "googlePlay": null,
+        "directUrl": null
+      },
+      "addedAt": "2026-12-08",
+      "verifiedAt": "2026-12-08",
+      "popularityScore": 12.356,
+      "activeDeals": [],
+      "dealHistory": []
+    },
+    {
+      "slug": "dime",
+      "name": "Dime",
+      "tagline": "Minimalist, 100% free expense and budget tracker with zero ads, zero accounts, and iCloud sync.",
+      "summary": "Dime delivers clean manual expense logging, category budgets, recurring entries, and crisp spending breakdowns without paywalls, tracking, or subscriptions. Development is supported solely by an optional tip jar.",
+      "skipIf": "You need automatic bank-account Plaid syncing or shared multi-currency household ledgers.",
+      "category": "finance",
+      "tags": [
+        "budget",
+        "expenses",
+        "privacy",
+        "zero-ads"
+      ],
+      "platforms": [
+        "ios",
+        "ipados"
+      ],
+      "pricing": {
+        "model": "free-forever",
+        "label": "Free forever",
+        "upfrontPrice": 0,
+        "lifetimePrice": 0,
+        "subscriptionPrice": null,
+        "notes": "100% free with every feature unlocked, zero ads, and optional tip jar only."
+      },
+      "developer": "Rafael Soh",
+      "website": "https://apps.apple.com/us/app/id1635280255",
+      "maintainerApp": false,
+      "stores": {
+        "apple": {
+          "id": "1635280255",
+          "bundleId": "com.rafaelsoh.dime",
+          "url": "https://apps.apple.com/us/app/dime-budget-expense-tracker/id1635280255",
+          "kind": "software",
+          "storePrice": 0,
+          "formattedPrice": "Free",
+          "rating": 4.8,
+          "ratingCount": 395,
+          "version": "3.1.3",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/86/f8/85/86f88564-45df-c468-2c68-8a8d2a951dcd/AppIcon-0-0-1x_U007ephone-0-11-0-85-220.png/256x256bb.jpg",
+          "screenshots": [
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e5/e0/80/e5e080dd-b880-d682-c263-0aa00b0bada7/01-hero-left-1206x2622.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a5/66/51/a56651cc-f380-2d38-7564-e6ed8078a6a2/02-hero-right-1206x2622.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/33/e0/c1/33e0c126-2824-855f-d9ec-c265f7ca102c/03-input-1206x2622.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a3/1e/6e/a31e6edf-6241-0beb-7bd0-1c6c3362fec9/04-charts-1206x2622.png/320x480bb.jpg"
+          ]
+        },
+        "googlePlay": null,
+        "directUrl": null
+      },
+      "addedAt": "2026-12-08",
+      "verifiedAt": "2026-12-08",
+      "popularityScore": 11.765,
+      "activeDeals": [],
+      "dealHistory": []
+    },
+    {
+      "slug": "ente-auth",
+      "name": "Ente Auth",
+      "tagline": "Free, open-source 2FA authenticator with end-to-end encrypted cloud backup across every device.",
+      "summary": "Ente Auth replaces locked-in authenticators with open-source TOTP codes, encrypted cross-platform sync, offline mode, and easy JSON export. Completely free with zero subscription wall.",
+      "skipIf": "You already store all your 2FA codes inside Apple Passwords or Bitwarden.",
+      "category": "utilities",
+      "tags": [
+        "2fa",
+        "security",
+        "open-source",
+        "privacy"
+      ],
+      "platforms": [
+        "ios",
+        "ipados",
+        "macos",
+        "android",
+        "windows",
+        "web"
+      ],
+      "pricing": {
+        "model": "free-forever",
+        "label": "Free & open-source",
+        "upfrontPrice": 0,
+        "lifetimePrice": 0,
+        "subscriptionPrice": null,
+        "notes": "100% free and open-source including encrypted sync across iOS, macOS, Android, Windows, and web."
+      },
+      "developer": "Ente Technologies, Inc.",
+      "website": "https://ente.io/auth/",
+      "maintainerApp": false,
+      "stores": {
+        "apple": {
+          "id": "6444121398",
+          "bundleId": "io.ente.auth",
+          "url": "https://apps.apple.com/us/app/ente-auth-2fa-authenticator/id6444121398",
+          "kind": "software",
+          "storePrice": 0,
+          "formattedPrice": "Free",
+          "rating": 4.66,
+          "ratingCount": 297,
+          "version": "v4.4.27",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cb/cd/c8/cbcdc8a9-1843-fc10-e908-893bdc1fea22/IconDefault-0-0-1x_U007epad-0-1-85-220.png/256x256bb.jpg",
+          "screenshots": [
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c3/b7/03/c3b7030b-a041-b49b-69d0-484b11688a25/348bdd01-5077-406c-898b-13eb7a84704d_Simulator_Screen_Shot_-_iPhone_8_Plus_-_2022-11-26_at_15.59.40.png/392x696bb.png",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ae/d3/93/aed39302-812b-5dbf-da22-6d2143cc9665/ae387b52-b827-4076-92ce-a857ab7a916a_Simulator_Screen_Shot_-_iPhone_8_Plus_-_2022-11-26_at_16.00.20.png/392x696bb.png",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bd/3e/24/bd3e24ea-0fb7-140d-4d87-0697e58db59f/a270b3ac-5a76-49f7-9a81-40b48f943a70_Simulator_Screen_Shot_-_iPhone_8_Plus_-_2022-11-26_at_16.01.01.png/392x696bb.png",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/13/3f/7f/133f7f97-2167-2907-9dc5-b7a1ad602f95/f1733033-7a94-47c7-b39a-176792d2b821_Simulator_Screen_Shot_-_iPhone_8_Plus_-_2022-11-26_at_16.01.07.png/392x696bb.png"
+          ]
+        },
+        "googlePlay": null,
+        "directUrl": null
+      },
+      "addedAt": "2026-12-08",
+      "verifiedAt": "2026-12-08",
+      "popularityScore": 10.895,
+      "activeDeals": [],
+      "dealHistory": []
+    },
+    {
+      "slug": "succulent",
+      "name": "Succulent",
+      "tagline": "Visual cactus and succulent care journal tracking dormancy, watering gaps, and seasonal color shifts.",
+      "summary": "Succulent records watering dates, soil mixes, dormancy reminders, and progress photos so you avoid overwatering sensitive cacti and succulents. Available with a one-time Lifetime unlock.",
+      "skipIf": "You do not grow succulents or cacti and only want automated smart-sensor integration.",
+      "category": "plants",
+      "tags": [
+        "succulents",
+        "cactus",
+        "houseplants",
+        "journal"
+      ],
+      "platforms": [
+        "ios",
+        "ipados",
+        "watchos"
+      ],
+      "pricing": {
+        "model": "lifetime-option",
+        "label": "Free · $79.99 lifetime",
+        "upfrontPrice": 0,
+        "lifetimePrice": 79.99,
+        "subscriptionPrice": "$29.99/yr optional",
+        "notes": "Free starter collection; optional $79.99 one-time Lifetime Pro (or $29.99/yr) unlocks unlimited plants, timelines, and custom care logs."
+      },
+      "developer": "帅 陈",
+      "website": "https://elevenapril.com/succulent",
+      "maintainerApp": true,
+      "stores": {
+        "apple": {
+          "id": "6762547489",
+          "bundleId": "com.elevenapril.succulent",
+          "url": "https://apps.apple.com/us/app/succulent-cactus-care-journal/id6762547489",
+          "kind": "software",
+          "storePrice": 0,
+          "formattedPrice": "Free",
+          "rating": 5,
+          "ratingCount": 10,
+          "version": "6.19",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b3/56/5f/b3565f55-f5ea-5719-be96-20a6ba0f9a02/AppIcon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.jpg",
+          "screenshots": [
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d6/9d/00/d69d0041-f368-55f1-9de9-7d4ece90001d/01_iphone619.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/34/bf/a0/34bfa060-67e0-5aa0-6ab1-e91e94b4a278/02_iphone619.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5e/c5/8c/5ec58c42-003d-4778-6bdf-1ec75ad7c792/03_iphone619.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/71/f7/ab/71f7ab4d-b1cf-1f3d-ef36-eb3b17106f49/04_iphone619.png/320x480bb.jpg"
+          ]
+        },
+        "googlePlay": null,
+        "directUrl": null
+      },
+      "addedAt": "2026-12-08",
+      "verifiedAt": "2026-12-08",
+      "popularityScore": 6.83,
+      "activeDeals": [],
+      "dealHistory": []
+    },
+    {
+      "slug": "bonsai",
+      "name": "Bonsai",
+      "tagline": "Dedicated bonsai care diary and multi-year photo timeline for tracking pruning, wiring, and repotting.",
+      "summary": "Bonsai organizes each tree with species care notes, watering/pruning history, and side-by-side growth collages built for multi-year progression. Free up to 3 trees or unlock everything once with Lifetime Pro.",
+      "skipIf": "You only need a quick camera scanner to identify unknown outdoor weeds.",
+      "category": "plants",
+      "tags": [
+        "bonsai",
+        "plant-journal",
+        "photo-timeline",
+        "gardening"
+      ],
+      "platforms": [
+        "ios",
+        "ipados",
+        "watchos"
+      ],
+      "pricing": {
+        "model": "lifetime-option",
+        "label": "Free · $79.99 lifetime",
+        "upfrontPrice": 0,
+        "lifetimePrice": 79.99,
+        "subscriptionPrice": "$29.99/yr optional",
+        "notes": "Free for up to 3 trees (5 records each); optional $79.99 one-time Lifetime Pro (or $29.99/yr) unlocks unlimited trees, records, batch photo import, and collages."
+      },
+      "developer": "帅 陈",
+      "website": "https://elevenapril.com/bonsai",
+      "maintainerApp": true,
+      "stores": {
+        "apple": {
+          "id": "6772092929",
+          "bundleId": "com.elevenapril.Bonsai",
+          "url": "https://apps.apple.com/us/app/bonsai-care-growth-journal/id6772092929",
+          "kind": "software",
+          "storePrice": 0,
+          "formattedPrice": "Free",
+          "rating": 5,
+          "ratingCount": 8,
+          "version": "6.6",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d9/cf/e6/d9cfe635-26f7-f114-4c21-61eed6735679/AppIcon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.jpg",
+          "screenshots": [
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b7/4c/98/b74c9861-2e9e-0255-6845-b8595bf32f16/04.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a2/96/ed/a296edec-e4cf-067f-6f94-6f6fc213ccb9/02.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d6/ed/d8/d6edd8d5-a984-a56b-673a-1a4d39dfab2a/09.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0e/64/0d/0e640dc0-cf64-3561-cc23-e9279f2b6e98/01.png/320x480bb.jpg"
+          ]
+        },
+        "googlePlay": null,
+        "directUrl": null
+      },
+      "addedAt": "2026-12-08",
+      "verifiedAt": "2026-12-08",
+      "popularityScore": 6.59,
+      "activeDeals": [],
+      "dealHistory": []
+    },
+    {
+      "slug": "fern",
+      "name": "Fern (StaghornPal)",
+      "tagline": "Specialized care log and growth journal built for staghorn ferns, epiphytes, and collector plants.",
+      "summary": "Fern tracks watering cycles, mounting dates, fertile/shield frond growth photos, and humidity logs for indoor fern collectors. Includes an optional one-time Lifetime unlock with iCloud backup.",
+      "skipIf": "You want a generic backyard lawn and vegetable garden planner.",
+      "category": "plants",
+      "tags": [
+        "staghorn-fern",
+        "houseplants",
+        "care-log",
+        "photo-journal"
+      ],
+      "platforms": [
+        "ios",
+        "ipados",
+        "watchos"
+      ],
+      "pricing": {
+        "model": "lifetime-option",
+        "label": "Free · $79.99 lifetime",
+        "upfrontPrice": 0,
+        "lifetimePrice": 79.99,
+        "subscriptionPrice": "$29.99/yr optional",
+        "notes": "Free starter plants; optional $79.99 one-time Lifetime Pro (or $29.99/yr) unlocks unlimited plants, photo timelines, and full care reminders."
+      },
+      "developer": "帅 陈",
+      "website": "https://elevenapril.com/staghornpal",
+      "maintainerApp": true,
+      "stores": {
+        "apple": {
+          "id": "6757193004",
+          "bundleId": "com.elevenapril.staghornpal",
+          "url": "https://apps.apple.com/us/app/fern-plant-journal-care/id6757193004",
+          "kind": "software",
+          "storePrice": 0,
+          "formattedPrice": "Free",
+          "rating": 5,
+          "ratingCount": 6,
+          "version": "1.61",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3b/bd/de/3bbdde19-d076-e37e-573e-a2e78c29415a/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/256x256bb.jpg",
+          "screenshots": [
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b0/86/26/b0862667-d865-49f4-ec94-624eb19ace45/01.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9f/03/bc/9f03bc8c-7ca7-7615-f3c9-37b097fcc39e/02.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9f/71/25/9f712575-2fc7-48ee-094c-b892e2326c77/03.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f7/82/86/f78286f4-0386-adbf-8af6-9172d8399b6c/04.png/320x480bb.jpg"
+          ]
+        },
+        "googlePlay": null,
+        "directUrl": null
+      },
+      "addedAt": "2026-12-08",
+      "verifiedAt": "2026-12-08",
+      "popularityScore": 6.322,
+      "activeDeals": [],
+      "dealHistory": []
+    },
+    {
+      "slug": "3thingspal",
+      "name": "3 Things Pal",
+      "tagline": "ADHD-friendly daily to-do app capped at three priorities with carry-over and evening check-in.",
+      "summary": "3 Things Pal prevents backlog overwhelm by limiting each day to three tasks, automatically carrying unfinished items forward and closing with an evening review. Free daily core with an optional one-time Lifetime unlock.",
+      "skipIf": "You want a multi-project backlog manager for organizing dozens of work tickets at once.",
+      "category": "productivity",
+      "tags": [
+        "adhd",
+        "daily-three",
+        "minimalist",
+        "widgets"
+      ],
+      "platforms": [
+        "ios",
+        "ipados",
+        "watchos"
+      ],
+      "pricing": {
+        "model": "lifetime-option",
+        "label": "Free · $59.99 lifetime",
+        "upfrontPrice": 0,
+        "lifetimePrice": 59.99,
+        "subscriptionPrice": "$24.99/yr optional",
+        "notes": "Free core includes your daily three, carry-over, and widgets. Optional $59.99 one-time Lifetime Pro (or $24.99/yr) unlocks Later list, trends, search, and widget completion."
+      },
+      "developer": "帅 陈",
+      "website": "https://elevenapril.com/3thingspal",
+      "maintainerApp": true,
+      "stores": {
+        "apple": {
+          "id": "6754563220",
+          "bundleId": "com.elevenapril.ThreeThings",
+          "url": "https://apps.apple.com/us/app/3things-pal-adhd-to-do-list/id6754563220",
+          "kind": "software",
+          "storePrice": 0,
+          "formattedPrice": "Free",
+          "rating": 4.6,
+          "ratingCount": 10,
+          "version": "6.9",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/10/0c/e2/100ce21b-63b0-666d-37f1-fa99b0a23d14/3Things-0-0-1x_U007epad-0-1-sRGB-85-220.png/256x256bb.jpg",
+          "screenshots": [
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/16/30/1b/16301ba5-4ac6-9795-0881-092b5ffc25b5/01.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8d/4b/58/8d4b58af-7e9a-d6ad-eba6-a327f7e8b5b0/02.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2e/27/98/2e279894-fbb8-5ac2-3ecc-21c2ed570c26/03.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/11/d3/d3/11d3d337-d8ec-f382-d58c-56b790080d64/04.png/320x480bb.jpg"
+          ]
+        },
+        "googlePlay": null,
+        "directUrl": null
+      },
+      "addedAt": "2026-12-08",
+      "verifiedAt": "2026-12-08",
+      "popularityScore": 6.284,
+      "activeDeals": [],
+      "dealHistory": []
+    },
+    {
+      "slug": "migrainepal",
+      "name": "MigrainePal",
+      "tagline": "Low-glare migraine diary with trigger patterns, barometric tracking, and doctor-ready PDF exports.",
+      "summary": "MigrainePal is built for fast logging during an attack with dark eye-friendly screens, medication relief tracking, weather pressure correlation, and printable neurologist reports. Includes an explicit Lifetime unlock.",
+      "skipIf": "You want a general-purpose multi-condition health record portal tied to a clinic EHR.",
+      "category": "health",
+      "tags": [
+        "migraine",
+        "symptom-tracker",
+        "health-log",
+        "pdf-export"
+      ],
+      "platforms": [
+        "ios",
+        "ipados",
+        "watchos"
+      ],
+      "pricing": {
+        "model": "lifetime-option",
+        "label": "Free · $79.99 lifetime",
+        "upfrontPrice": 0,
+        "lifetimePrice": 79.99,
+        "subscriptionPrice": "$29.99/yr optional",
+        "notes": "Free episode logging; optional $79.99 one-time Lifetime Pro (or $29.99/yr) unlocks full trigger analytics, weather pressure history, and doctor PDF exports."
+      },
+      "developer": "帅 陈",
+      "website": "https://elevenapril.com/migrainepal",
+      "maintainerApp": true,
+      "stores": {
+        "apple": {
+          "id": "6773201655",
+          "bundleId": "com.elevenapril.Migraine",
+          "url": "https://apps.apple.com/us/app/migraine-pal-pain-diary/id6773201655",
+          "kind": "software",
+          "storePrice": 0,
+          "formattedPrice": "Free",
+          "rating": 4.75,
+          "ratingCount": 8,
+          "version": "3.10",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/41/64/19/416419ad-8c00-284e-f6ec-350ff5258440/AppIcon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.jpg",
+          "screenshots": [
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7c/2a/f0/7c2af08e-e821-3818-cf97-a65e5721b582/01.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c8/b1/92/c8b192f3-6b1b-bb87-50bc-44d4b7731aa7/02.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d4/0a/1c/d40a1ce2-a779-3d8b-fa29-8e82bf4cdad4/03.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ed/3f/6f/ed3f6fe5-0621-0765-3245-c2d2a082c7a6/04.png/320x480bb.jpg"
+          ]
+        },
+        "googlePlay": null,
+        "directUrl": null
+      },
+      "addedAt": "2026-12-08",
+      "verifiedAt": "2026-12-08",
+      "popularityScore": 6.261,
+      "activeDeals": [],
+      "dealHistory": []
+    },
+    {
+      "slug": "focustrain",
+      "name": "Focus Train",
+      "tagline": "Pomodoro focus timer that turns every deep-work session into a live train ride across real rail maps.",
+      "summary": "Focus Train transforms 25 to 120 minute study and work blocks into animated rail journeys with Live Activities, 20 ambient soundscapes, and native Mac + Watch sync. Available with a one-time Lifetime unlock.",
+      "skipIf": "You want a strict work time-tracking invoice sheet rather than a visual focus companion.",
+      "category": "focus",
+      "tags": [
+        "pomodoro",
+        "focus",
+        "live-activities",
+        "macos"
+      ],
+      "platforms": [
+        "ios",
+        "ipados",
+        "macos",
+        "watchos"
+      ],
+      "pricing": {
+        "model": "lifetime-option",
+        "label": "Free · $69.99 lifetime",
+        "upfrontPrice": 0,
+        "lifetimePrice": 69.99,
+        "subscriptionPrice": "$29.99/yr optional",
+        "notes": "Free starter rides; optional $69.99 one-time Lifetime Pro (or $29.99/yr) unlocks unlimited routes, 120-min expeditions, all soundscapes, and iCloud sync."
+      },
+      "developer": "帅 陈",
+      "website": "https://focustrain.app/",
+      "maintainerApp": true,
+      "stores": {
+        "apple": {
+          "id": "6774918673",
+          "bundleId": "com.elevenapril.focustrain",
+          "url": "https://apps.apple.com/us/app/focus-train-pomodoro-timer/id6774918673",
+          "kind": "software",
+          "storePrice": 0,
+          "formattedPrice": "Free",
+          "rating": 5,
+          "ratingCount": 5,
+          "version": "8.1",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9d/f0/71/9df07111-b5fc-0203-a2a6-ebdd26f105aa/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/256x256bb.jpg",
+          "screenshots": [
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7b/9a/61/7b9a61e4-d58c-a482-4d2c-926a7aea5c72/01.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/46/29/eb/4629ebbc-9bd0-448e-6fda-cf463131b096/02.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/11/37/16/1137166a-df24-3547-6882-1d31f948567c/03.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/15/47/42/15474294-7752-c7d4-ae48-213e7bac9ea5/04.png/320x480bb.jpg"
+          ]
+        },
+        "googlePlay": null,
+        "directUrl": null
+      },
+      "addedAt": "2026-12-08",
+      "verifiedAt": "2026-12-08",
+      "popularityScore": 6.174,
+      "activeDeals": [],
+      "dealHistory": []
+    },
+    {
+      "slug": "mapposter",
+      "name": "Map Poster",
+      "tagline": "Turn city travels, hikes, and GPX footprints into minimalist high-res wall posters and wallpapers.",
+      "summary": "Map Poster turns your trips, favorite neighborhoods, and GPX tracks into clean typographic cartography prints with custom palettes and high-DPI export. Free preview with a one-time Lifetime Pro unlock.",
+      "skipIf": "You want turn-by-turn GPS navigation rather than map artwork and travel keepsakes.",
+      "category": "lifestyle",
+      "tags": [
+        "maps",
+        "travel",
+        "posters",
+        "design"
+      ],
+      "platforms": [
+        "ios",
+        "ipados"
+      ],
+      "pricing": {
+        "model": "lifetime-option",
+        "label": "Free · $59.99 lifetime",
+        "upfrontPrice": 0,
+        "lifetimePrice": 59.99,
+        "subscriptionPrice": "$24.99/yr optional",
+        "notes": "Free preview; optional $59.99 one-time Lifetime Pro (or $24.99/yr) unlocks unlimited high-res poster exports, custom themes, and GPX route styling."
+      },
+      "developer": "帅 陈",
+      "website": "https://elevenapril.com/mapposter",
+      "maintainerApp": true,
+      "stores": {
+        "apple": {
+          "id": "6758050075",
+          "bundleId": "com.elevenapril.MapPal",
+          "url": "https://apps.apple.com/us/app/map-poster-travel-footprints/id6758050075",
+          "kind": "software",
+          "storePrice": 0,
+          "formattedPrice": "Free",
+          "rating": 4.83,
+          "ratingCount": 6,
+          "version": "2.1",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1d/d4/5b/1dd45b64-9669-9aa1-b190-d1741e76c964/MapPal-0-0-1x_U007epad-0-1-85-220.png/256x256bb.jpg",
+          "screenshots": [
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f9/4e/5f/f94e5f29-8140-1237-dde2-a7f4a5572589/01.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/dd/24/70/dd2470e9-1493-1c16-ffa3-43f1027701b7/02.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/90/39/a4/9039a449-ff98-ec50-87be-60dc27d52f38/03.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b8/ef/9e/b8ef9e91-9cc5-2458-d860-2d910e42b71f/04.png/320x480bb.jpg"
+          ]
+        },
+        "googlePlay": null,
+        "directUrl": null
+      },
+      "addedAt": "2026-12-08",
+      "verifiedAt": "2026-12-08",
+      "popularityScore": 6.107,
+      "activeDeals": [],
+      "dealHistory": []
+    },
+    {
+      "slug": "daisydisk",
+      "name": "DaisyDisk",
+      "tagline": "Interactive sunburst disk analyzer for macOS that finds hidden gigabytes in seconds.",
+      "summary": "DaisyDisk scans internal SSDs, external drives, and cloud volumes at blistering speed, rendering storage hogs as an interactive sunburst chart so you can safely preview and purge clutter for a single $9.99 purchase.",
+      "skipIf": "You are looking for an iPhone storage cleaner (DaisyDisk is macOS only).",
+      "category": "utilities",
+      "tags": [
+        "macos",
+        "storage",
+        "disk-cleaner",
+        "utility"
+      ],
+      "platforms": [
+        "macos"
+      ],
+      "pricing": {
+        "model": "pay-once",
+        "label": "$9.99 one-time",
+        "upfrontPrice": 9.99,
+        "lifetimePrice": 9.99,
+        "subscriptionPrice": null,
+        "notes": "Single $9.99 macOS license with free updates and zero subscription."
+      },
+      "developer": "Software Ambience Corp.",
+      "website": "https://daisydiskapp.com/",
+      "maintainerApp": false,
+      "stores": {
+        "apple": {
+          "id": "411643860",
+          "bundleId": "com.daisydiskapp.DaisyDisk",
+          "url": "https://apps.apple.com/us/app/daisydisk/id411643860",
+          "kind": "mac-software",
+          "storePrice": 9.99,
+          "formattedPrice": "$9.99",
+          "rating": null,
+          "ratingCount": 0,
+          "version": "4.34.3",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/05/ca/e6/05cae623-544c-7541-47b6-748f3eb07347/DaisyDisk-0-0-85-220-0-6-0-2x.png/256x256bb.png",
+          "screenshots": [
+            "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/9e/de/b8/9edeb884-12d1-2cee-f521-1339b43700c2/cef30890-2c98-4e99-b7cd-a9184533d0a0_SunburstMap.png/800x500bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/54/3e/96/543e963b-fdd6-8fb5-2e0a-49e4738b2869/2d5a3833-3759-470e-816c-682de745d02d_DiskOverview.png/800x500bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/1e/94/22/1e9422f1-b8e3-ddf7-8cd5-36c60476c292/d402edaf-01c4-48eb-a318-55ede698460a_FilePreview.png/800x500bb.jpg"
+          ]
+        },
+        "googlePlay": null,
+        "directUrl": null
+      },
+      "addedAt": "2026-12-08",
+      "verifiedAt": "2026-12-08",
+      "popularityScore": 5.94,
+      "activeDeals": [],
+      "dealHistory": []
+    },
+    {
+      "slug": "pixelmator-pro",
+      "name": "Pixelmator Pro",
+      "tagline": "Native macOS image editor, RAW processor, and vector tool that replaces Photoshop without monthly fees.",
+      "summary": "Pixelmator Pro harnesses Apple Silicon Metal acceleration for non-destructive RAW editing, ML background removal, vector design, and PSD compatibility in a single one-time Mac App Store purchase.",
+      "skipIf": "You need CMYK print prepress workflows or Windows desktop support.",
+      "category": "creative",
+      "tags": [
+        "photo-editor",
+        "macos",
+        "design",
+        "photoshop-alternative"
+      ],
+      "platforms": [
+        "macos"
+      ],
+      "pricing": {
+        "model": "pay-once",
+        "label": "$49.99 one-time",
+        "upfrontPrice": 49.99,
+        "lifetimePrice": 49.99,
+        "subscriptionPrice": null,
+        "notes": "Single $49.99 one-time macOS App Store license. Zero Creative Cloud subscription."
+      },
+      "developer": "Apple Inc.",
+      "website": "https://www.pixelmator.com/pro/",
+      "maintainerApp": false,
+      "stores": {
+        "apple": {
+          "id": "1289583905",
+          "bundleId": "com.pixelmatorteam.pixelmator.x",
+          "url": "https://apps.apple.com/us/app/pixelmator-pro/id1289583905",
+          "kind": "mac-software",
+          "storePrice": 49.99,
+          "formattedPrice": "$49.99",
+          "rating": null,
+          "ratingCount": 0,
+          "version": "3.8",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a1/e9/19/a1e91908-afba-6b30-d789-b03300253ab2/AppIcon-0-0-85-220-0-0-5-0-2x-0-0-0.png/256x256bb.png",
+          "screenshots": [
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ec/9a/85/ec9a8585-7af0-d465-5c0c-2412f7fd34fd/Mac_Screenshot1.png/800x500bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3f/3c/24/3f3c248a-73fe-fe1b-cba6-ebc163464b62/5989e68a-d037-40fe-a254-c7a580b6a83d_Appstore_texts__copy_2_4.png/800x500bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c5/44/e2/c544e2db-aa34-810b-e4d3-3c211ee818a4/Mac_Screenshot3.png/800x500bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/98/57/e9/9857e92c-bfe8-8461-3428-3427caa88258/Mac_Screenshot4.png/800x500bb.jpg"
+          ]
+        },
+        "googlePlay": null,
+        "directUrl": null
+      },
+      "addedAt": "2026-12-08",
+      "verifiedAt": "2026-12-08",
+      "popularityScore": 5.94,
+      "activeDeals": [],
+      "dealHistory": []
+    },
+    {
+      "slug": "duepal",
+      "name": "Due Pal",
+      "tagline": "Always-visible Lock Screen and Watch countdowns to daily milestones for tackling time blindness.",
+      "summary": "Due Pal automatically counts down to fixed parts of your day like leaving the house, lunch, or wrapping up work on Lock Screen widgets and Apple Watch, so remaining time stays concrete without starting manual timers.",
+      "skipIf": "You want a full project task list or multi-person shared calendar app.",
+      "category": "focus",
+      "tags": [
+        "time-blindness",
+        "countdowns",
+        "adhd",
+        "widgets"
+      ],
+      "platforms": [
+        "ios",
+        "ipados",
+        "macos",
+        "watchos"
+      ],
+      "pricing": {
+        "model": "lifetime-option",
+        "label": "Free · $79.99 lifetime",
+        "upfrontPrice": 0,
+        "lifetimePrice": 79.99,
+        "subscriptionPrice": "$29.99/yr optional",
+        "notes": "Free core includes 2 dues and 2 countdowns; optional $79.99 one-time Lifetime Pro (or $29.99/yr) unlocks all widget sizes, silent-mode alarms, and holiday skipping."
+      },
+      "developer": "帅 陈",
+      "website": "https://duepal.app/",
+      "maintainerApp": true,
+      "stores": {
+        "apple": {
+          "id": "6756181712",
+          "bundleId": "com.elevenapril.DuePal",
+          "url": "https://apps.apple.com/us/app/due-pal-adhd-visual-timer/id6756181712",
+          "kind": "software",
+          "storePrice": 0,
+          "formattedPrice": "Free",
+          "rating": 5,
+          "ratingCount": 2,
+          "version": "4.10.1",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/04/37/3c/04373cad-b46f-0bb5-4f2c-285bd9abbdbe/DuePal-0-0-1x_U007epad-0-1-85-220.png/256x256bb.jpg",
+          "screenshots": [
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c7/1f/be/c71fbed3-919e-42d6-09c0-bd672e25c21b/01.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/91/c7/de/91c7de37-9cf1-94aa-9801-cc6649017df9/02.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/93/87/ef/9387ef15-a36e-cde1-dd37-c69f80d6a54f/03.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/95/1f/fb/951ffb1d-8bfa-f34a-c31e-96c252f4166e/04.png/320x480bb.jpg"
+          ]
+        },
+        "googlePlay": null,
+        "directUrl": null
+      },
+      "addedAt": "2026-12-08",
+      "verifiedAt": "2026-12-08",
+      "popularityScore": 5.666,
+      "activeDeals": [],
+      "dealHistory": []
+    }
+  ]
+}

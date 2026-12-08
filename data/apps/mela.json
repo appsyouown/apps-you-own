@@ -1,0 +1,54 @@
+{
+  "slug": "mela",
+  "name": "Mela",
+  "tagline": "Elegant recipe manager, built-in food blog RSS reader, and cook mode sold as a one-time unlock.",
+  "summary": "Built by Silvio Rizzi (creator of Reeder), Mela clips clean recipes from any webpage, lets you subscribe to cooking blogs via RSS, and syncs across Apple devices over iCloud for a modest one-time unlock.",
+  "skipIf": "You want automatic grocery delivery integration or Android access.",
+  "category": "food",
+  "tags": [
+    "recipes",
+    "cooking",
+    "rss",
+    "icloud"
+  ],
+  "platforms": [
+    "ios",
+    "ipados",
+    "macos"
+  ],
+  "pricing": {
+    "model": "pay-once",
+    "label": "Free starter · ~$5.99 unlock",
+    "upfrontPrice": 0,
+    "lifetimePrice": 5.99,
+    "subscriptionPrice": null,
+    "notes": "Free to try up to 10 recipes; single one-time unlock on iOS/iPadOS (separate one-time macOS unlock). Zero subscription."
+  },
+  "developer": "Silvio Rizzi",
+  "website": "https://mela.recipes/",
+  "maintainerApp": false,
+  "stores": {
+    "apple": {
+      "id": "1548466041",
+      "bundleId": "recipes.mela.uikit",
+      "url": "https://apps.apple.com/us/app/mela-recipe-manager/id1548466041",
+      "kind": "software",
+      "storePrice": 0,
+      "formattedPrice": "Free",
+      "rating": 4.63,
+      "ratingCount": 911,
+      "version": "2.6.2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/06/71/0b/06710b62-6fa7-e08d-9f2c-cd3585856707/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/256x256bb.jpg",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/a0/77/97/a07797cd-5962-8e5b-f1aa-2a4104aeb413/6f5eac3a-5bb5-4b75-bec1-e75fc3070b1c_1242x2208bb-0.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/de/71/0d/de710dac-ad66-dcf3-4f6e-b4c0b40a6168/b29d081f-9f32-47f2-b69e-4d752ca8cbf7_1242x2208bb-1.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/1c/ed/fd/1cedfdad-62b6-9403-89a2-9b1bb968ae81/995f3184-919e-4d4d-a556-5c163a995359_1242x2208bb-2.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/99/1c/51/991c51c1-a074-dcdf-6b9d-8e1f8e623c6d/22086d55-e5e9-4d8c-9fc2-b1d83ef49ec1_1242x2208bb-3.png/392x696bb.png"
+      ]
+    },
+    "googlePlay": null,
+    "directUrl": null
+  },
+  "addedAt": "2026-12-08",
+  "verifiedAt": "2026-12-08"
+}

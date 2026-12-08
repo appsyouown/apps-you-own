@@ -1,0 +1,59 @@
+name: Submit an App
+description: Suggest an Apple app with Pay Once, Lifetime Option, or Free Forever pricing.
+labels: ["submission:app"]
+body:
+  - type: input
+    id: app_name
+    attributes:
+      label: App Name
+      placeholder: "e.g., GoodLinks"
+    validations:
+      required: true
+  - type: input
+    id: store_url
+    attributes:
+      label: Apple App Store URL
+      placeholder: "https://apps.apple.com/us/app/..."
+    validations:
+      required: true
+  - type: dropdown
+    id: pricing_model
+    attributes:
+      label: Pricing Model
+      options:
+        - "pay-once (Upfront or single one-time unlock, zero subscription)"
+        - "lifetime-option (Has an explicit one-time lifetime unlock)"
+        - "free-forever (100% free core, open-source or zero paywall)"
+    validations:
+      required: true
+  - type: input
+    id: price_details
+    attributes:
+      label: Exact Price Details (USD)
+      placeholder: "e.g., $9.99 one-time, or Free + $39.99 lifetime unlock"
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - productivity
+        - focus
+        - health
+        - finance
+        - food
+        - plants
+        - creative
+        - reading
+        - utilities
+        - lifestyle
+    validations:
+      required: true
+  - type: textarea
+    id: pitch
+    attributes:
+      label: One-line summary & honest trade-off (Skip if...)
+      placeholder: "What problem does it solve well? Who should skip it?"
+    validations:
+      required: true

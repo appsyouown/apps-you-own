@@ -1,0 +1,51 @@
+{
+  "slug": "daisydisk",
+  "name": "DaisyDisk",
+  "tagline": "Interactive sunburst disk analyzer for macOS that finds hidden gigabytes in seconds.",
+  "summary": "DaisyDisk scans internal SSDs, external drives, and cloud volumes at blistering speed, rendering storage hogs as an interactive sunburst chart so you can safely preview and purge clutter for a single $9.99 purchase.",
+  "skipIf": "You are looking for an iPhone storage cleaner (DaisyDisk is macOS only).",
+  "category": "utilities",
+  "tags": [
+    "macos",
+    "storage",
+    "disk-cleaner",
+    "utility"
+  ],
+  "platforms": [
+    "macos"
+  ],
+  "pricing": {
+    "model": "pay-once",
+    "label": "$9.99 one-time",
+    "upfrontPrice": 9.99,
+    "lifetimePrice": 9.99,
+    "subscriptionPrice": null,
+    "notes": "Single $9.99 macOS license with free updates and zero subscription."
+  },
+  "developer": "Software Ambience Corp.",
+  "website": "https://daisydiskapp.com/",
+  "maintainerApp": false,
+  "stores": {
+    "apple": {
+      "id": "411643860",
+      "bundleId": "com.daisydiskapp.DaisyDisk",
+      "url": "https://apps.apple.com/us/app/daisydisk/id411643860",
+      "kind": "mac-software",
+      "storePrice": 9.99,
+      "formattedPrice": "$9.99",
+      "rating": null,
+      "ratingCount": 0,
+      "version": "4.34.3",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/05/ca/e6/05cae623-544c-7541-47b6-748f3eb07347/DaisyDisk-0-0-85-220-0-6-0-2x.png/256x256bb.png",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/9e/de/b8/9edeb884-12d1-2cee-f521-1339b43700c2/cef30890-2c98-4e99-b7cd-a9184533d0a0_SunburstMap.png/800x500bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/54/3e/96/543e963b-fdd6-8fb5-2e0a-49e4738b2869/2d5a3833-3759-470e-816c-682de745d02d_DiskOverview.png/800x500bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/1e/94/22/1e9422f1-b8e3-ddf7-8cd5-36c60476c292/d402edaf-01c4-48eb-a318-55ede698460a_FilePreview.png/800x500bb.jpg"
+      ]
+    },
+    "googlePlay": null,
+    "directUrl": null
+  },
+  "addedAt": "2026-12-08",
+  "verifiedAt": "2026-12-08"
+}

@@ -1,0 +1,54 @@
+{
+  "slug": "sequel",
+  "name": "Sequel",
+  "tagline": "Clean media tracker for movies, TV shows, books, games, and audiobooks with Lifetime option.",
+  "summary": "Sequel replaces scattered Goodreads and Letterboxd lists with a fast Apple-native media library, release countdowns, streaming availability, and private iCloud sync. Offers a one-time Lifetime Pro unlock.",
+  "skipIf": "You mainly want a social network feed of friends reviews rather than a personal tracker.",
+  "category": "lifestyle",
+  "tags": [
+    "movies",
+    "books",
+    "games",
+    "media-tracker"
+  ],
+  "platforms": [
+    "ios",
+    "ipados",
+    "macos"
+  ],
+  "pricing": {
+    "model": "lifetime-option",
+    "label": "Free · Lifetime option",
+    "upfrontPrice": 0,
+    "lifetimePrice": 59.99,
+    "subscriptionPrice": "Annual plan optional",
+    "notes": "Generous free tracker; Sequel+ (Magic Lookup, release alerts, custom collections) offers an explicit Lifetime unlock."
+  },
+  "developer": "Eventide Studio Ltd",
+  "website": "https://www.getsequel.app/",
+  "maintainerApp": false,
+  "stores": {
+    "apple": {
+      "id": "1630746993",
+      "bundleId": "com.romain-lefebvre.sequel",
+      "url": "https://apps.apple.com/us/app/sequel-media-tracker/id1630746993",
+      "kind": "software",
+      "storePrice": 0,
+      "formattedPrice": "Free",
+      "rating": 4.78,
+      "ratingCount": 1363,
+      "version": "2.9.8",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/66/03/6f/66036ff9-c919-0109-fe84-ce13a4fad2be/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/256x256bb.jpg",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6a/b9/86/6ab98641-6de8-f5ba-a66f-e879aa990d98/Screen_1_Alt.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8b/ba/ae/8bbaae77-a728-86bc-7196-827bc5a2a3c5/Screen_2.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ef/90/04/ef900487-4f11-bcf7-e6fd-e451365900a7/Screen_3.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/96/cd/b1/96cdb1b2-85fa-e65d-fba9-3c4b65d1a047/Screen_5.jpg/320x480bb.jpg"
+      ]
+    },
+    "googlePlay": null,
+    "directUrl": null
+  },
+  "addedAt": "2026-12-08",
+  "verifiedAt": "2026-12-08"
+}

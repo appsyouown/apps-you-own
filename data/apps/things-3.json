@@ -1,0 +1,55 @@
+{
+  "slug": "things-3",
+  "name": "Things 3",
+  "tagline": "Polished Apple-native task manager sold as a one-time purchase per platform.",
+  "summary": "Things 3 pairs fast keyboard shortcuts, Areas, Projects, and calendar integration with an uncluttered design that stays out of your way. You buy each platform once and sync free through Things Cloud without paying a monthly subscription.",
+  "skipIf": "You need shared team workspaces, web access on Windows or Linux, or file attachments inside tasks.",
+  "category": "productivity",
+  "tags": [
+    "tasks",
+    "gtd",
+    "icloud-alternative",
+    "apple-design-award"
+  ],
+  "platforms": [
+    "ios",
+    "ipados",
+    "macos",
+    "watchos"
+  ],
+  "pricing": {
+    "model": "pay-once",
+    "label": "$9.99 one-time",
+    "upfrontPrice": 9.99,
+    "lifetimePrice": 9.99,
+    "subscriptionPrice": null,
+    "notes": "Sold once per platform ($9.99 iPhone & Watch, separate one-time licenses for iPad and Mac). Free Things Cloud sync, zero subscription."
+  },
+  "developer": "Cultured Code GmbH & Co. KG",
+  "website": "https://culturedcode.com/things/",
+  "maintainerApp": false,
+  "stores": {
+    "apple": {
+      "id": "904237743",
+      "bundleId": "com.culturedcode.ThingsiPhone",
+      "url": "https://apps.apple.com/us/app/things-3/id904237743",
+      "kind": "software",
+      "storePrice": 9.99,
+      "formattedPrice": "$9.99",
+      "rating": 4.82,
+      "ratingCount": 28157,
+      "version": "3.25.3",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/78/3c/8d/783c8d18-e284-9a0c-3cc5-9907be288273/AppIcon-0-0-1x_U007ephone-0-0-0-1-0-0-85-220.png/256x256bb.jpg",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/dd/90/f1/dd90f12b-031e-3d72-cb97-b8e49620662c/iPhone_14_Pro_Max_-_1.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2e/6d/72/2e6d725b-c69b-23bf-a1d4-56ff00a0983c/iPhone_14_Pro_Max_-_2.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/83/b6/6c/83b66cba-31d3-b2b1-3725-b0b8d962d26d/iPhone_14_Pro_Max_-_3.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/14/15/7c/14157c4e-f416-c285-7bb4-4c57ec0aff50/iPhone_14_Pro_Max_-_4.png/320x480bb.jpg"
+      ]
+    },
+    "googlePlay": null,
+    "directUrl": null
+  },
+  "addedAt": "2026-12-08",
+  "verifiedAt": "2026-12-08"
+}

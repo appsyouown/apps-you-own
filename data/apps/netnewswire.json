@@ -1,0 +1,54 @@
+{
+  "slug": "netnewswire",
+  "name": "NetNewsWire",
+  "tagline": "Fast, free, open-source RSS reader across iPhone, iPad, and Mac with iCloud sync.",
+  "summary": "NetNewsWire is a beloved open-source RSS client that syncs feeds via iCloud, Feedbin, or Inoreader without tracking, ads, or subscription paywalls. Fast native reading built by veteran indie developers.",
+  "skipIf": "You want algorithmic discovery feeds or AI article summarization baked in.",
+  "category": "reading",
+  "tags": [
+    "rss",
+    "open-source",
+    "reading",
+    "icloud"
+  ],
+  "platforms": [
+    "ios",
+    "ipados",
+    "macos"
+  ],
+  "pricing": {
+    "model": "free-forever",
+    "label": "Free & open-source",
+    "upfrontPrice": 0,
+    "lifetimePrice": 0,
+    "subscriptionPrice": null,
+    "notes": "100% free and open-source (MIT license) across iOS, iPadOS, and macOS with built-in free iCloud sync."
+  },
+  "developer": "Brent Simmons",
+  "website": "https://netnewswire.com/",
+  "maintainerApp": false,
+  "stores": {
+    "apple": {
+      "id": "1480640210",
+      "bundleId": "com.ranchero.NetNewsWire.iOS",
+      "url": "https://apps.apple.com/us/app/netnewswire-rss-reader/id1480640210",
+      "kind": "software",
+      "storePrice": 0,
+      "formattedPrice": "Free",
+      "rating": 4.75,
+      "ratingCount": 904,
+      "version": "7.3.1",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/01/1c/50/011c5092-0384-3a0b-9e0c-5ea829dcd7bc/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/256x256bb.jpg",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d5/6a/da/d56ada2f-3563-24ee-83b2-827cc42af926/Max-Feeds-Dark.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/75/dc/45/75dc4514-52c0-d6b3-bfac-2cf29ed9ac6c/Max-Feeds-Light.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/99/98/86/999886df-53fa-301f-33ba-89f6ac3c9142/Max-Timeline-Dark.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/24/88/e6/2488e6a8-aca7-ec51-0e1a-b93c427c26e3/Max-Timeline-Light.png/320x480bb.jpg"
+      ]
+    },
+    "googlePlay": null,
+    "directUrl": null
+  },
+  "addedAt": "2026-12-08",
+  "verifiedAt": "2026-12-08"
+}

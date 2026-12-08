@@ -1,0 +1,52 @@
+{
+  "slug": "procreate",
+  "name": "Procreate",
+  "tagline": "Industry-standard iPad illustration and painting studio sold for a single $12.99 payment.",
+  "summary": "Procreate delivers 120fps Apple Pencil responsiveness, hundreds of customizable brushes, animation assist, and high-res CMYK/PSD export without a single subscription tier. The gold standard for owning creative tools.",
+  "skipIf": "You need vector illustration (Bezier workflows) or a native macOS desktop app.",
+  "category": "creative",
+  "tags": [
+    "illustration",
+    "drawing",
+    "ipad",
+    "apple-pencil"
+  ],
+  "platforms": [
+    "ipados"
+  ],
+  "pricing": {
+    "model": "pay-once",
+    "label": "$12.99 one-time",
+    "upfrontPrice": 12.99,
+    "lifetimePrice": 12.99,
+    "subscriptionPrice": null,
+    "notes": "Single $12.99 upfront iPad purchase with years of free major updates and zero subscriptions."
+  },
+  "developer": "Savage Interactive Pty Ltd",
+  "website": "https://procreate.com/",
+  "maintainerApp": false,
+  "stores": {
+    "apple": {
+      "id": "425073498",
+      "bundleId": "au.com.savageinteractive.procreate",
+      "url": "https://apps.apple.com/us/app/procreate/id425073498",
+      "kind": "software",
+      "storePrice": 12.99,
+      "formattedPrice": "$12.99",
+      "rating": 4.42,
+      "ratingCount": 51183,
+      "version": "5.4.15",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/60/60/a1/6060a16d-f36e-9bc9-cdd2-a77fd6abc420/AppIcon-0-0-1x_U007emarketing-0-5-0-85-220.png/256x256bb.jpg",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0a/ff/53/0aff5369-6507-af49-9372-78312812bfd0/2.png/552x414bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a0/59/7d/a0597dfa-434b-e969-13bd-d7363146cebb/3.png/552x414bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ae/c3/95/aec395b1-d24f-73e6-7065-e0452d2fdf60/4.png/552x414bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b6/1d/69/b61d6918-774e-83bc-3f2f-71eee9717842/5.png/552x414bb.png"
+      ]
+    },
+    "googlePlay": null,
+    "directUrl": null
+  },
+  "addedAt": "2026-12-08",
+  "verifiedAt": "2026-12-08"
+}

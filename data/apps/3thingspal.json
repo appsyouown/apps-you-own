@@ -1,0 +1,54 @@
+{
+  "slug": "3thingspal",
+  "name": "3 Things Pal",
+  "tagline": "ADHD-friendly daily to-do app capped at three priorities with carry-over and evening check-in.",
+  "summary": "3 Things Pal prevents backlog overwhelm by limiting each day to three tasks, automatically carrying unfinished items forward and closing with an evening review. Free daily core with an optional one-time Lifetime unlock.",
+  "skipIf": "You want a multi-project backlog manager for organizing dozens of work tickets at once.",
+  "category": "productivity",
+  "tags": [
+    "adhd",
+    "daily-three",
+    "minimalist",
+    "widgets"
+  ],
+  "platforms": [
+    "ios",
+    "ipados",
+    "watchos"
+  ],
+  "pricing": {
+    "model": "lifetime-option",
+    "label": "Free · $59.99 lifetime",
+    "upfrontPrice": 0,
+    "lifetimePrice": 59.99,
+    "subscriptionPrice": "$24.99/yr optional",
+    "notes": "Free core includes your daily three, carry-over, and widgets. Optional $59.99 one-time Lifetime Pro (or $24.99/yr) unlocks Later list, trends, search, and widget completion."
+  },
+  "developer": "帅 陈",
+  "website": "https://elevenapril.com/3thingspal",
+  "maintainerApp": true,
+  "stores": {
+    "apple": {
+      "id": "6754563220",
+      "bundleId": "com.elevenapril.ThreeThings",
+      "url": "https://apps.apple.com/us/app/3things-pal-adhd-to-do-list/id6754563220",
+      "kind": "software",
+      "storePrice": 0,
+      "formattedPrice": "Free",
+      "rating": 4.6,
+      "ratingCount": 10,
+      "version": "6.9",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/10/0c/e2/100ce21b-63b0-666d-37f1-fa99b0a23d14/3Things-0-0-1x_U007epad-0-1-sRGB-85-220.png/256x256bb.jpg",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/16/30/1b/16301ba5-4ac6-9795-0881-092b5ffc25b5/01.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8d/4b/58/8d4b58af-7e9a-d6ad-eba6-a327f7e8b5b0/02.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2e/27/98/2e279894-fbb8-5ac2-3ecc-21c2ed570c26/03.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/11/d3/d3/11d3d337-d8ec-f382-d58c-56b790080d64/04.png/320x480bb.jpg"
+      ]
+    },
+    "googlePlay": null,
+    "directUrl": null
+  },
+  "addedAt": "2026-12-08",
+  "verifiedAt": "2026-12-08"
+}

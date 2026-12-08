@@ -1,0 +1,54 @@
+{
+  "slug": "clear",
+  "name": "Clear",
+  "tagline": "Fast gesture-driven lists with tactile audio feedback and zero subscription wall.",
+  "summary": "Clear focuses purely on quick everyday lists using pull-to-add, swipe-to-complete, and pinch gestures. Core list functionality is free forever, funded by optional one-time visual themes and sound packs.",
+  "skipIf": "You need Mac sync, calendar integration, or complex recurring project tasks.",
+  "category": "productivity",
+  "tags": [
+    "lists",
+    "gestures",
+    "minimalist",
+    "quick-capture"
+  ],
+  "platforms": [
+    "ios",
+    "ipados",
+    "watchos"
+  ],
+  "pricing": {
+    "model": "free-forever",
+    "label": "Free forever",
+    "upfrontPrice": 0,
+    "lifetimePrice": 0,
+    "subscriptionPrice": null,
+    "notes": "Core list app is completely free with no subscription; optional one-time cosmetic shop items support development."
+  },
+  "developer": "Impending, Inc.",
+  "website": "https://www.useclear.com/",
+  "maintainerApp": false,
+  "stores": {
+    "apple": {
+      "id": "493136154",
+      "bundleId": "com.realmacsoftware.clear",
+      "url": "https://apps.apple.com/us/app/clear-to-dos-reminders/id493136154",
+      "kind": "software",
+      "storePrice": 0,
+      "formattedPrice": "Free",
+      "rating": 4.6,
+      "ratingCount": 5310,
+      "version": "2.8.10",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f7/49/ab/f749ab3c-07cd-3654-b8c4-c88cddf20191/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/256x256bb.jpg",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1b/3a/a5/1b3aa521-1b4b-881c-a716-5e076d177913/362fa7d8-c5f4-4061-8789-56d5d22d4d83_01.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/dd/80/6f/dd806f55-37e6-0ae6-d153-7070b2701a88/195f0ff5-3eba-4da4-acc9-68312b294111_02.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b3/c2/ec/b3c2eca5-208d-fbbf-1cad-9ab7acd65c20/4b13b060-d0d5-41df-a7aa-a72482e4629b_03.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3e/c5/10/3ec510fa-d8ea-f14d-1bc1-7fe05bd812a1/3c011935-128e-48ab-a6bd-d8d33e8f0d86_04.png/392x696bb.png"
+      ]
+    },
+    "googlePlay": null,
+    "directUrl": null
+  },
+  "addedAt": "2026-12-08",
+  "verifiedAt": "2026-12-08"
+}

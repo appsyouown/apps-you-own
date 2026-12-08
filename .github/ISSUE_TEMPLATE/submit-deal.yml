@@ -1,0 +1,48 @@
+name: Submit a Live Deal or Offer Code
+description: Share a verified temporary price drop, free promo, or lifetime Offer Code.
+labels: ["submission:deal"]
+body:
+  - type: input
+    id: app_name
+    attributes:
+      label: App Name & App Store Link
+      placeholder: "App name + https://apps.apple.com/us/app/id..."
+    validations:
+      required: true
+  - type: dropdown
+    id: deal_type
+    attributes:
+      label: Deal Type
+      options:
+        - price-drop
+        - free-promo
+        - offer-code
+        - lifetime-sale
+    validations:
+      required: true
+  - type: input
+    id: prices
+    attributes:
+      label: Original Price -> Deal Price
+      placeholder: "e.g., $49.99 -> $24.99 (50% off)"
+    validations:
+      required: true
+  - type: input
+    id: code_and_url
+    attributes:
+      label: Offer Code & Redemption URL (if applicable)
+      placeholder: "e.g., LIFETIME50 + https://apps.apple.com/redeem?ctx=offercodes&id=...&code=..."
+  - type: input
+    id: expires
+    attributes:
+      label: Expiration Date (YYYY-MM-DD)
+      placeholder: "2026-12-15"
+    validations:
+      required: true
+  - type: input
+    id: proof
+    attributes:
+      label: Verification Link (official site, X post, or Reddit post)
+      placeholder: "https://..."
+    validations:
+      required: true

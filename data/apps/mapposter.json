@@ -1,0 +1,53 @@
+{
+  "slug": "mapposter",
+  "name": "Map Poster",
+  "tagline": "Turn city travels, hikes, and GPX footprints into minimalist high-res wall posters and wallpapers.",
+  "summary": "Map Poster turns your trips, favorite neighborhoods, and GPX tracks into clean typographic cartography prints with custom palettes and high-DPI export. Free preview with a one-time Lifetime Pro unlock.",
+  "skipIf": "You want turn-by-turn GPS navigation rather than map artwork and travel keepsakes.",
+  "category": "lifestyle",
+  "tags": [
+    "maps",
+    "travel",
+    "posters",
+    "design"
+  ],
+  "platforms": [
+    "ios",
+    "ipados"
+  ],
+  "pricing": {
+    "model": "lifetime-option",
+    "label": "Free · $59.99 lifetime",
+    "upfrontPrice": 0,
+    "lifetimePrice": 59.99,
+    "subscriptionPrice": "$24.99/yr optional",
+    "notes": "Free preview; optional $59.99 one-time Lifetime Pro (or $24.99/yr) unlocks unlimited high-res poster exports, custom themes, and GPX route styling."
+  },
+  "developer": "帅 陈",
+  "website": "https://elevenapril.com/mapposter",
+  "maintainerApp": true,
+  "stores": {
+    "apple": {
+      "id": "6758050075",
+      "bundleId": "com.elevenapril.MapPal",
+      "url": "https://apps.apple.com/us/app/map-poster-travel-footprints/id6758050075",
+      "kind": "software",
+      "storePrice": 0,
+      "formattedPrice": "Free",
+      "rating": 4.83,
+      "ratingCount": 6,
+      "version": "2.1",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1d/d4/5b/1dd45b64-9669-9aa1-b190-d1741e76c964/MapPal-0-0-1x_U007epad-0-1-85-220.png/256x256bb.jpg",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f9/4e/5f/f94e5f29-8140-1237-dde2-a7f4a5572589/01.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/dd/24/70/dd2470e9-1493-1c16-ffa3-43f1027701b7/02.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/90/39/a4/9039a449-ff98-ec50-87be-60dc27d52f38/03.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b8/ef/9e/b8ef9e91-9cc5-2458-d860-2d910e42b71f/04.png/320x480bb.jpg"
+      ]
+    },
+    "googlePlay": null,
+    "directUrl": null
+  },
+  "addedAt": "2026-12-08",
+  "verifiedAt": "2026-12-08"
+}

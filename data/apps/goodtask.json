@@ -1,0 +1,55 @@
+{
+  "slug": "goodtask",
+  "name": "GoodTask",
+  "tagline": "Power-user task and calendar layer built directly on top of Apple Reminders.",
+  "summary": "GoodTask adds Kanban boards, smart lists, quick actions, and calendar timelines while storing every task inside native Apple Reminders and Calendar. Your data stays in iCloud and unlocks with a single one-time Pro purchase.",
+  "skipIf": "You prefer an ultra-minimal to-do screen with minimal settings to configure.",
+  "category": "productivity",
+  "tags": [
+    "apple-reminders",
+    "tasks",
+    "calendar",
+    "kanban"
+  ],
+  "platforms": [
+    "ios",
+    "ipados",
+    "macos",
+    "watchos"
+  ],
+  "pricing": {
+    "model": "pay-once",
+    "label": "Free trial · ~$9.99 unlock",
+    "upfrontPrice": 0,
+    "lifetimePrice": 9.99,
+    "subscriptionPrice": null,
+    "notes": "Free 14-day trial followed by a single one-time Pro unlock on iOS (separate one-time license on macOS). No subscription."
+  },
+  "developer": "haha Interactive",
+  "website": "https://goodtaskapp.com/",
+  "maintainerApp": false,
+  "stores": {
+    "apple": {
+      "id": "1068039220",
+      "bundleId": "com.hahainteractive.GoodTask3",
+      "url": "https://apps.apple.com/us/app/goodtask-to-do-list-planner/id1068039220",
+      "kind": "software",
+      "storePrice": 0,
+      "formattedPrice": "Free",
+      "rating": 4.6,
+      "ratingCount": 2045,
+      "version": "8.7.5",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/04/81/aa/0481aae0-7e22-8997-f6ce-72b0a2e29480/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/256x256bb.jpg",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/af/ca/aa/afcaaa99-b4fc-4596-3d1c-c11d889ab9ad/01_APP_IPHONE_67.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/12/8a/56/128a5695-ef81-735b-3883-0a4783275604/02_APP_IPHONE_67.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/45/aa/9e/45aa9ede-881f-af76-f766-c2202e87b56a/03_APP_IPHONE_67.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4d/d6/09/4dd60933-3a60-b3e5-c9d7-85b86257d112/04_APP_IPHONE_67.png/320x480bb.jpg"
+      ]
+    },
+    "googlePlay": null,
+    "directUrl": null
+  },
+  "addedAt": "2026-12-08",
+  "verifiedAt": "2026-12-08"
+}

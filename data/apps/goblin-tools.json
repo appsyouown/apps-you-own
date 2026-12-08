@@ -1,0 +1,52 @@
+{
+  "slug": "goblin-tools",
+  "name": "Goblin Tools",
+  "tagline": "Neurodivergent toolkit that breaks overwhelming tasks into tiny concrete steps for $0.99.",
+  "summary": "Goblin Tools packs Magic ToDo task breakdown, Formalizer tone rewriting, Estimator time guesses, and Chef meal ideas into one straightforward utility. The mobile app costs $0.99 once to fund server costs with no subscription.",
+  "skipIf": "You want offline-only processing or a traditional calendar-linked task manager.",
+  "category": "focus",
+  "tags": [
+    "adhd",
+    "task-breakdown",
+    "neurodivergent",
+    "accessibility"
+  ],
+  "platforms": [
+    "ios",
+    "ipados",
+    "android",
+    "web"
+  ],
+  "pricing": {
+    "model": "pay-once",
+    "label": "$0.99 one-time",
+    "upfrontPrice": 0.99,
+    "lifetimePrice": 0.99,
+    "subscriptionPrice": null,
+    "notes": "Single $0.99 upfront purchase on iOS (web version is free). Zero ads and zero subscription."
+  },
+  "developer": "Skyhook",
+  "website": "https://goblin.tools/",
+  "maintainerApp": false,
+  "stores": {
+    "apple": {
+      "id": "6449003064",
+      "bundleId": "com.goblintools",
+      "url": "https://apps.apple.com/us/app/goblin-tools/id6449003064",
+      "kind": "software",
+      "storePrice": 0.99,
+      "formattedPrice": "$0.99",
+      "rating": 4.76,
+      "ratingCount": 3084,
+      "version": "2.1.1",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/78/bf/c9/78bfc938-dc36-764d-16a7-46bc36731f2b/AppIcon-1x_U007epad-0-1-85-220-0.png/256x256bb.jpg",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a3/d7/11/a3d71155-27e2-919f-c489-a15d2cf41f24/30e52f3b-a155-4043-b758-23a38e1d4488_IMG_0012.PNG/392x696bb.png"
+      ]
+    },
+    "googlePlay": null,
+    "directUrl": null
+  },
+  "addedAt": "2026-12-08",
+  "verifiedAt": "2026-12-08"
+}

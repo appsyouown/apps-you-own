@@ -1,0 +1,59 @@
+name: Daily Store Sync & Deal Radar
+
+on:
+  schedule:
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  radar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Sync Apple App Store prices, ratings, and detect price drops
+        run: node scripts/sync-store.mjs
+
+      - name: Validate and rebuild catalog.json + README.md
+        run: npm run check
+
+      - name: Commit verified store sync and auto-archived deals
+        run: |
+          if [ -n "$(git status --porcelain data/ dist/catalog.json README.md)" ]; then
+            git config user.name "appsyouown-bot"
+            git config user.email "bot@appsyouown.com"
+            git add data/ dist/catalog.json README.md
+            git commit -m "chore(radar): daily Apple store sync and catalog rebuild"
+            git push
+          else
+            echo "No catalog changes today."
+          fi
+
+      - name: Run daily external deal radar (9to5Toys + MacStories + HN + optional Reddit)
+        env:
+          REDDIT_CLIENT_ID: ${{ secrets.REDDIT_CLIENT_ID }}
+          REDDIT_CLIENT_SECRET: ${{ secrets.REDDIT_CLIENT_SECRET }}
+        run: node scripts/check-deals.mjs
+
+      - name: Post daily deal radar digest issue (for 1-minute human review)
+        if: always()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if [ -f dist/deal-candidates.md ]; then
+            TODAY=$(date -u +%Y-%m-%d)
+            EXISTING=$(gh issue list --label "deal-radar" --state open --json number --jq '.[0].number')
+            if [ -n "$EXISTING" ]; then
+              gh issue edit "$EXISTING" --title "Daily Deal Radar ($TODAY)" --body-file dist/deal-candidates.md
+            else
+              gh label create "deal-radar" --color "d93f0b" --description "Automated daily deal candidates" 2>/dev/null || true
+              gh issue create --title "Daily Deal Radar ($TODAY)" --label "deal-radar" --body-file dist/deal-candidates.md
+            fi
+          fi

@@ -1,0 +1,55 @@
+{
+  "slug": "multitimer",
+  "name": "MultiTimer",
+  "tagline": "Customizable multi-timer boards for cooking, workouts, Pomodoro blocks, and routines.",
+  "summary": "MultiTimer lets you run multiple countdowns, stopwatches, interval routines, and stepped timers simultaneously in color-coded visual boards with Live Activities and Apple Watch support.",
+  "skipIf": "You only need a single basic countdown timer that Apple Clock already handles.",
+  "category": "focus",
+  "tags": [
+    "timers",
+    "routines",
+    "live-activities",
+    "apple-watch"
+  ],
+  "platforms": [
+    "ios",
+    "ipados",
+    "macos",
+    "watchos"
+  ],
+  "pricing": {
+    "model": "pay-once",
+    "label": "Free core · ~$7.99 unlock",
+    "upfrontPrice": 0,
+    "lifetimePrice": 7.99,
+    "subscriptionPrice": null,
+    "notes": "Free starter boards with a one-time Pro unlock for unlimited boards, timers, and sync. No subscription required."
+  },
+  "developer": "PERSAPPS (PERSEPS), TOO",
+  "website": "https://persapps.com/",
+  "maintainerApp": false,
+  "stores": {
+    "apple": {
+      "id": "973421278",
+      "bundleId": "ru.persapps.FastTimer",
+      "url": "https://apps.apple.com/us/app/multitimer-multiple-timers/id973421278",
+      "kind": "software",
+      "storePrice": 0,
+      "formattedPrice": "Free",
+      "rating": 4.74,
+      "ratingCount": 15776,
+      "version": "7.10.1",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6b/4c/e2/6b4ce28f-dbc4-f5f1-70a8-71e34d902a26/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/256x256bb.jpg",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0e/57/02/0e57029e-7740-ac7d-f27c-2d738b70e50a/14fc3b00-c142-4b46-b458-50725402cf6d_En_5.5_1.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5e/09/d4/5e09d4b2-a045-8973-65e1-d4bf39de74cf/9edc6b6f-b870-431e-83eb-75c358d3204b_En_5.5_2.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4c/77/d9/4c77d958-11ca-197c-568b-bc0e82abb1fc/46aa2514-07ab-4fef-b846-5086fdcdeac3_En_5.5_3.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ba/d4/6d/bad46d9f-aa95-5530-2be4-1ae459befa42/2b7a5055-fe1f-4183-84dd-46fe6de1660a_En_5.5_4.png/392x696bb.png"
+      ]
+    },
+    "googlePlay": null,
+    "directUrl": null
+  },
+  "addedAt": "2026-12-08",
+  "verifiedAt": "2026-12-08"
+}

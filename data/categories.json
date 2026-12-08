@@ -1,0 +1,62 @@
+[
+  {
+    "slug": "productivity",
+    "name": "Productivity",
+    "shortName": "Productivity",
+    "description": "Task managers, note-taking apps, and daily planners you can buy once or use free forever without a monthly seat tax."
+  },
+  {
+    "slug": "focus",
+    "name": "Focus & Timers",
+    "shortName": "Focus",
+    "description": "Pomodoro timers, ADHD visual countdowns, ambient soundscapes, and time blockers with clear one-time pricing."
+  },
+  {
+    "slug": "health",
+    "name": "Health & Fitness",
+    "shortName": "Health",
+    "description": "Sleep trackers, workout logs, habit trackers, and symptom journals that respect your wallet and your data."
+  },
+  {
+    "slug": "finance",
+    "name": "Finance & Budgets",
+    "shortName": "Finance",
+    "description": "Expense trackers, personal budgets, and smart calculators that never charge a recurring fee just to log spending."
+  },
+  {
+    "slug": "food",
+    "name": "Food & Cooking",
+    "shortName": "Food",
+    "description": "Recipe managers, meal planners, and specialty coffee guides you buy once and keep in your kitchen for years."
+  },
+  {
+    "slug": "plants",
+    "name": "Plants & Nature",
+    "shortName": "Plants",
+    "description": "Plant care journals, bonsai logs, and citizen-science nature identifiers without forced subscription paywalls."
+  },
+  {
+    "slug": "creative",
+    "name": "Creative & Audio",
+    "shortName": "Creative",
+    "description": "Illustration studios, photo editors, sheet music readers, and music players built on one-time ownership."
+  },
+  {
+    "slug": "reading",
+    "name": "Reading & Learning",
+    "shortName": "Reading",
+    "description": "RSS readers, read-later bookmark managers, flashcard tools, and library apps with transparent pricing."
+  },
+  {
+    "slug": "utilities",
+    "name": "Utilities & Privacy",
+    "shortName": "Utilities",
+    "description": "Password managers, Safari blockers, calculators, local file sharing, and macOS power utilities you actually own."
+  },
+  {
+    "slug": "lifestyle",
+    "name": "Lifestyle & Media",
+    "shortName": "Lifestyle",
+    "description": "Offline maps, sun trackers, media logs, journals, and travel tools free from subscription lock-in."
+  }
+]

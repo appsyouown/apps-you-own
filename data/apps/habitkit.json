@@ -1,0 +1,54 @@
+{
+  "slug": "habitkit",
+  "name": "HabitKit",
+  "tagline": "Tile-grid habit tracker inspired by GitHub contribution graphs with a clean lifetime option.",
+  "summary": "HabitKit visualizes daily consistency in colorful contribution grids with home screen widgets, archive support, and privacy-first local storage. Free up to 5 habits or unlock unlimited forever with one payment.",
+  "skipIf": "You require automatic Apple Health sensor syncing or an Apple Watch companion app.",
+  "category": "health",
+  "tags": [
+    "habits",
+    "widgets",
+    "consistency",
+    "indie"
+  ],
+  "platforms": [
+    "ios",
+    "ipados",
+    "android"
+  ],
+  "pricing": {
+    "model": "lifetime-option",
+    "label": "Free · Lifetime option",
+    "upfrontPrice": 0,
+    "lifetimePrice": 29.99,
+    "subscriptionPrice": "Monthly/yearly optional",
+    "notes": "Free for up to 5 habits; HabitKit Pro unlocks unlimited habits, widgets, and export via a one-time Lifetime option."
+  },
+  "developer": "Sebastian Roehl",
+  "website": "https://www.habitkit.app/",
+  "maintainerApp": false,
+  "stores": {
+    "apple": {
+      "id": "6443918070",
+      "bundleId": "com.roehl.habitkit",
+      "url": "https://apps.apple.com/us/app/habit-tracker-habitkit/id6443918070",
+      "kind": "software",
+      "storePrice": 0,
+      "formattedPrice": "Free",
+      "rating": 4.84,
+      "ratingCount": 2676,
+      "version": "1.19.4",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c0/49/81/c0498144-28fc-6ff7-059d-d41013b675f0/NewAppIcon-0-0-1x_U007ephone-0-1-85-220.png/256x256bb.jpg",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/26/78/97/26789724-e33e-807f-0b68-333df201f461/01-progress.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/db/25/e8/db25e8ec-c846-bdc1-5fb5-0986340c62f6/02-widgets.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a1/2f/2d/a12f2d3b-1f71-bcca-b5a9-efa19bf3b072/03-compact.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/df/14/12/df14124e-c7d7-11e9-8137-47ca60327d96/04-history.png/320x480bb.jpg"
+      ]
+    },
+    "googlePlay": null,
+    "directUrl": null
+  },
+  "addedAt": "2026-12-08",
+  "verifiedAt": "2026-12-08"
+}

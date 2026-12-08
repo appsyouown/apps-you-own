@@ -1,0 +1,54 @@
+{
+  "slug": "moneystats",
+  "name": "MoneyStats",
+  "tagline": "Privacy-first personal finance, multi-account cashflow, and forecasting app with Lifetime Pro.",
+  "summary": "MoneyStats tracks multiple accounts, recurring bills, budgets, and multi-year cashflow forecasts locally with iCloud sync and CSV import/export, offering a permanent one-time unlock alongside subscriptions.",
+  "skipIf": "You rely on automatic US bank feed syncing rather than manual or CSV imports.",
+  "category": "finance",
+  "tags": [
+    "finance",
+    "cashflow",
+    "budget",
+    "icloud"
+  ],
+  "platforms": [
+    "ios",
+    "ipados",
+    "macos"
+  ],
+  "pricing": {
+    "model": "lifetime-option",
+    "label": "Free · Lifetime option",
+    "upfrontPrice": 0,
+    "lifetimePrice": 49.99,
+    "subscriptionPrice": "Annual plan optional",
+    "notes": "Free starter version; full multi-account forecasting and sync available via a one-time Lifetime Pro unlock."
+  },
+  "developer": "Tennstedt Software GmbH",
+  "website": "https://www.moneystats.app/",
+  "maintainerApp": false,
+  "stores": {
+    "apple": {
+      "id": "1249678565",
+      "bundleId": "com.ttdeveloped.moneystatistics",
+      "url": "https://apps.apple.com/us/app/moneystats-budget-planner/id1249678565",
+      "kind": "software",
+      "storePrice": 0,
+      "formattedPrice": "Free",
+      "rating": 4.78,
+      "ratingCount": 1031,
+      "version": "9.29",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6f/70/21/6f7021cc-6d6f-8f35-a785-608de2c0c782/IconAssetFree_v1-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/256x256bb.jpg",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/81/4f/f9/814ff9ac-8ad9-f9bc-d291-e91b1e135358/2368d6e5-d2f7-48c0-80b3-ae715a14dc3d_iPhone8_en_1.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/54/4b/16/544b16b8-f062-01ea-ed41-a82783696a7b/0f6901a1-d56d-4dcf-a73b-54cfa281eff1_iPhone8_en_2.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5f/18/ea/5f18eab6-35c1-062c-8b75-80b8ef5e959f/d3a7eb35-8787-4f66-af9e-185f2bc68528_iPhone8_en_3.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c7/1d/da/c71ddaa5-38f9-2209-c3f4-ba85db3f02b3/6992ff24-9c6b-43b5-ac0d-14e86bf4e901_iPhone8_en_4.png/392x696bb.png"
+      ]
+    },
+    "googlePlay": null,
+    "directUrl": null
+  },
+  "addedAt": "2026-12-08",
+  "verifiedAt": "2026-12-08"
+}

@@ -1,0 +1,56 @@
+{
+  "slug": "localsend",
+  "name": "LocalSend",
+  "tagline": "Free, open-source AirDrop alternative that transfers files locally across Apple, Windows, and Android.",
+  "summary": "LocalSend moves full-resolution photos, videos, and text directly over your local Wi-Fi without cloud uploads, file size caps, or accounts. Essential if you mix iPhone/Mac with Windows, Linux, or Android.",
+  "skipIf": "Every device you ever send files to is already on your own Apple AirDrop ecosystem.",
+  "category": "utilities",
+  "tags": [
+    "file-transfer",
+    "open-source",
+    "cross-platform",
+    "privacy"
+  ],
+  "platforms": [
+    "ios",
+    "ipados",
+    "macos",
+    "android",
+    "windows"
+  ],
+  "pricing": {
+    "model": "free-forever",
+    "label": "Free & open-source",
+    "upfrontPrice": 0,
+    "lifetimePrice": 0,
+    "subscriptionPrice": null,
+    "notes": "100% free and open-source across every platform. Zero ads, zero accounts, zero paywalls."
+  },
+  "developer": "Tien Do Nam",
+  "website": "https://localsend.org/",
+  "maintainerApp": false,
+  "stores": {
+    "apple": {
+      "id": "1661733229",
+      "bundleId": "org.localsend.localsendApp",
+      "url": "https://apps.apple.com/us/app/localsend/id1661733229",
+      "kind": "software",
+      "storePrice": 0,
+      "formattedPrice": "Free",
+      "rating": 4.53,
+      "ratingCount": 801,
+      "version": "1.19.0",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/43/3f/73/433f73fd-741a-0f9d-4f7c-0815fecc01f8/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/256x256bb.jpg",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/78/ac/1e/78ac1e88-44ab-2fcf-d1c1-7e395eea448f/7ebb55e4-b9fe-43ad-91a4-747e7bd15f76_receive.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f2/99/a8/f299a807-a976-cc4d-7b3d-8a10844224c8/3945dfb2-68ad-4bb4-bb4c-33fb3752c290_selecting.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c7/90/c0/c790c0bb-2610-046d-693f-3bf05b7dea31/9565b4bf-d547-46af-b68a-efe66356586b_selecting-dark.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d5/d4/73/d5d47317-4a44-bf7c-9bf3-1d844d5d4b27/4f6b114e-a12e-416b-8477-8bd37791653d_sending.png/392x696bb.png"
+      ]
+    },
+    "googlePlay": null,
+    "directUrl": null
+  },
+  "addedAt": "2026-12-08",
+  "verifiedAt": "2026-12-08"
+}

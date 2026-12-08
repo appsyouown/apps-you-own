@@ -1,0 +1,54 @@
+{
+  "slug": "anybox",
+  "name": "Anybox",
+  "tagline": "Native Apple bookmark, snippet, and image collector with browser extensions and Lifetime Pro.",
+  "summary": "Anybox organizes links, highlighted quotes, files, and screenshots across iPhone, iPad, and Mac using private iCloud sync, full-text search, and smart lists. Includes a one-time Lifetime unlock option.",
+  "skipIf": "You need web app access on Windows or Linux.",
+  "category": "reading",
+  "tags": [
+    "bookmarks",
+    "snippets",
+    "icloud",
+    "macos"
+  ],
+  "platforms": [
+    "ios",
+    "ipados",
+    "macos"
+  ],
+  "pricing": {
+    "model": "lifetime-option",
+    "label": "Free · Lifetime option",
+    "upfrontPrice": 0,
+    "lifetimePrice": 49.99,
+    "subscriptionPrice": "Annual plan optional",
+    "notes": "Free up to 50 items; one-time Lifetime Pro covers unlimited bookmarks and sync across iOS, iPadOS, and macOS."
+  },
+  "developer": "Anybox LTD",
+  "website": "https://anybox.app/",
+  "maintainerApp": false,
+  "stores": {
+    "apple": {
+      "id": "1593408455",
+      "bundleId": "cc.anybox.Anybox",
+      "url": "https://apps.apple.com/us/app/anybox-bookmark-read-later/id1593408455",
+      "kind": "software",
+      "storePrice": 0,
+      "formattedPrice": "Free",
+      "rating": 4.68,
+      "ratingCount": 532,
+      "version": "2.16",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/53/dc/4e/53dc4e2b-8d2c-e7b2-6a98-76b0c2e510af/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/256x256bb.jpg",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d0/f8/e6/d0f8e64b-f729-a311-5f9b-c4f5101c0307/c054b61a-388c-41ff-86c6-b649bc9a6866_Simulator_Screenshot_-_iPhone_8_Plus_-_2023-12-14_at_10.05.52.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a7/88/c7/a788c740-23c9-3dff-7530-8c6a1305ff49/cb06f194-debf-432e-8cb1-da5d466c9921_Simulator_Screenshot_-_iPhone_8_Plus_-_2023-12-14_at_10.06.22.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/69/10/56/691056d9-43e3-3733-d140-bbf3f371391e/0442362f-0a2a-445d-b018-0222ff0f8ea4_Simulator_Screenshot_-_iPhone_8_Plus_-_2023-12-14_at_10.06.36.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c3/56/29/c3562997-0a6d-1f40-b602-34bffc12fa63/1f8666a0-8e2d-4593-8c16-8f30d94b0822_Simulator_Screenshot_-_iPhone_8_Plus_-_2023-12-14_at_10.07.09.png/392x696bb.png"
+      ]
+    },
+    "googlePlay": null,
+    "directUrl": null
+  },
+  "addedAt": "2026-12-08",
+  "verifiedAt": "2026-12-08"
+}

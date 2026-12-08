@@ -1,0 +1,57 @@
+{
+  "slug": "ente-auth",
+  "name": "Ente Auth",
+  "tagline": "Free, open-source 2FA authenticator with end-to-end encrypted cloud backup across every device.",
+  "summary": "Ente Auth replaces locked-in authenticators with open-source TOTP codes, encrypted cross-platform sync, offline mode, and easy JSON export. Completely free with zero subscription wall.",
+  "skipIf": "You already store all your 2FA codes inside Apple Passwords or Bitwarden.",
+  "category": "utilities",
+  "tags": [
+    "2fa",
+    "security",
+    "open-source",
+    "privacy"
+  ],
+  "platforms": [
+    "ios",
+    "ipados",
+    "macos",
+    "android",
+    "windows",
+    "web"
+  ],
+  "pricing": {
+    "model": "free-forever",
+    "label": "Free & open-source",
+    "upfrontPrice": 0,
+    "lifetimePrice": 0,
+    "subscriptionPrice": null,
+    "notes": "100% free and open-source including encrypted sync across iOS, macOS, Android, Windows, and web."
+  },
+  "developer": "Ente Technologies, Inc.",
+  "website": "https://ente.io/auth/",
+  "maintainerApp": false,
+  "stores": {
+    "apple": {
+      "id": "6444121398",
+      "bundleId": "io.ente.auth",
+      "url": "https://apps.apple.com/us/app/ente-auth-2fa-authenticator/id6444121398",
+      "kind": "software",
+      "storePrice": 0,
+      "formattedPrice": "Free",
+      "rating": 4.66,
+      "ratingCount": 297,
+      "version": "v4.4.27",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cb/cd/c8/cbcdc8a9-1843-fc10-e908-893bdc1fea22/IconDefault-0-0-1x_U007epad-0-1-85-220.png/256x256bb.jpg",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c3/b7/03/c3b7030b-a041-b49b-69d0-484b11688a25/348bdd01-5077-406c-898b-13eb7a84704d_Simulator_Screen_Shot_-_iPhone_8_Plus_-_2022-11-26_at_15.59.40.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ae/d3/93/aed39302-812b-5dbf-da22-6d2143cc9665/ae387b52-b827-4076-92ce-a857ab7a916a_Simulator_Screen_Shot_-_iPhone_8_Plus_-_2022-11-26_at_16.00.20.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bd/3e/24/bd3e24ea-0fb7-140d-4d87-0697e58db59f/a270b3ac-5a76-49f7-9a81-40b48f943a70_Simulator_Screen_Shot_-_iPhone_8_Plus_-_2022-11-26_at_16.01.01.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/13/3f/7f/133f7f97-2167-2907-9dc5-b7a1ad602f95/f1733033-7a94-47c7-b39a-176792d2b821_Simulator_Screen_Shot_-_iPhone_8_Plus_-_2022-11-26_at_16.01.07.png/392x696bb.png"
+      ]
+    },
+    "googlePlay": null,
+    "directUrl": null
+  },
+  "addedAt": "2026-12-08",
+  "verifiedAt": "2026-12-08"
+}

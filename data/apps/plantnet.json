@@ -1,0 +1,55 @@
+{
+  "slug": "plantnet",
+  "name": "PlantNet",
+  "tagline": "100% free citizen-science plant identification backed by research institutes, with zero paywall.",
+  "summary": "Unlike aggressive $40/year plant scanner apps, PlantNet identifies tens of thousands of wild and ornamental species from leaf, flower, and bark photos completely free, contributing observations to biodiversity research.",
+  "skipIf": "You want automated indoor watering schedules or personalized houseplant care journals.",
+  "category": "plants",
+  "tags": [
+    "plants",
+    "identification",
+    "science",
+    "zero-paywall"
+  ],
+  "platforms": [
+    "ios",
+    "ipados",
+    "android",
+    "web"
+  ],
+  "pricing": {
+    "model": "free-forever",
+    "label": "Free forever",
+    "upfrontPrice": 0,
+    "lifetimePrice": 0,
+    "subscriptionPrice": null,
+    "notes": "100% free non-profit citizen-science platform. Zero subscription paywalls or scan limits."
+  },
+  "developer": "CTRE COOP INTERNAT RECHERCHE AGRO DEV",
+  "website": "https://plantnet.org/",
+  "maintainerApp": false,
+  "stores": {
+    "apple": {
+      "id": "600547573",
+      "bundleId": "org.plantnetproject.PlantNet",
+      "url": "https://apps.apple.com/us/app/plantnet/id600547573",
+      "kind": "software",
+      "storePrice": 0,
+      "formattedPrice": "Free",
+      "rating": 4.59,
+      "ratingCount": 7049,
+      "version": "3.27.4",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6c/23/cf/6c23cf8b-e947-0892-6071-3dc3c67cf823/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/256x256bb.jpg",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/27/ca/02/27ca021f-d4e1-29e6-74fb-2159ca528bcf/mzl.xsxlbwlg.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/e2/3f/87/e23f87a2-c54c-291c-6f50-9e865336e1e3/mzl.ngdwmvqg.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/0c/dc/28/0cdc2833-30be-b615-6b6b-07738da55b06/mzl.pobwvsxc.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/c7/c0/85/c7c085ed-5d96-abaf-0f86-9301527966fe/mzl.qhpkwqyi.png/392x696bb.png"
+      ]
+    },
+    "googlePlay": null,
+    "directUrl": null
+  },
+  "addedAt": "2026-12-08",
+  "verifiedAt": "2026-12-08"
+}

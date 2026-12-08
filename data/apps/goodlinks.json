@@ -1,0 +1,54 @@
+{
+  "slug": "goodlinks",
+  "name": "GoodLinks",
+  "tagline": "Universal iOS, iPadOS, and macOS read-it-later and bookmark manager paid once with iCloud sync.",
+  "summary": "GoodLinks saves clean offline articles, highlights, and tagged links across iPhone, iPad, and Mac using private iCloud sync instead of third-party servers. One $9.99 purchase covers every Apple device.",
+  "skipIf": "You want newsletter inbox ingestion or Android/web browser access.",
+  "category": "reading",
+  "tags": [
+    "read-later",
+    "bookmarks",
+    "offline-reading",
+    "universal"
+  ],
+  "platforms": [
+    "ios",
+    "ipados",
+    "macos"
+  ],
+  "pricing": {
+    "model": "pay-once",
+    "label": "$9.99 one-time",
+    "upfrontPrice": 9.99,
+    "lifetimePrice": 9.99,
+    "subscriptionPrice": null,
+    "notes": "Single $9.99 universal purchase covering iPhone, iPad, and Mac. No subscription required."
+  },
+  "developer": "Ngoc Luu",
+  "website": "https://goodlinks.app/",
+  "maintainerApp": false,
+  "stores": {
+    "apple": {
+      "id": "1474335294",
+      "bundleId": "com.ngocluu.goodlinks",
+      "url": "https://apps.apple.com/us/app/goodlinks-read-later/id1474335294",
+      "kind": "software",
+      "storePrice": 9.99,
+      "formattedPrice": "$9.99",
+      "rating": 4.72,
+      "ratingCount": 651,
+      "version": "4.1.3",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/26/ef/a8/26efa829-8302-eff8-25a5-c877794235aa/AppIcon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.jpg",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c1/87/de/c187de84-b658-35f3-d582-04ba2003a9dd/iphone-appstore-01.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0d/1f/87/0d1f87a5-821a-7be6-1aab-d1ccd0c4a1f2/iphone-appstore-02.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4d/e8/59/4de859e8-7f08-5aff-74cd-eb22cf6af554/iphone-appstore-03.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/dd/f5/12/ddf51231-9e5d-dd0d-92c0-68d859a81347/iphone-appstore-04.png/320x480bb.jpg"
+      ]
+    },
+    "googlePlay": null,
+    "directUrl": null
+  },
+  "addedAt": "2026-12-08",
+  "verifiedAt": "2026-12-08"
+}

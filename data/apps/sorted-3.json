@@ -1,0 +1,55 @@
+{
+  "slug": "sorted-3",
+  "name": "Sorted³",
+  "tagline": "Unified timeline that auto-schedules tasks, calendar events, and notes into your day.",
+  "summary": "Sorted³ combines time blocking with one-tap auto-scheduling so late meetings automatically ripple through the rest of your afternoon. The Pro unlock is a one-time purchase with zero recurring fee.",
+  "skipIf": "You only want a simple checklist without assigning durations or time blocks.",
+  "category": "productivity",
+  "tags": [
+    "time-blocking",
+    "calendar",
+    "tasks",
+    "planning"
+  ],
+  "platforms": [
+    "ios",
+    "ipados",
+    "macos",
+    "watchos"
+  ],
+  "pricing": {
+    "model": "pay-once",
+    "label": "Free core · ~$14.99 unlock",
+    "upfrontPrice": 0,
+    "lifetimePrice": 14.99,
+    "subscriptionPrice": null,
+    "notes": "Free core app with a single one-time Pro unlock on iOS/iPadOS (separate one-time macOS unlock). No subscription tier."
+  },
+  "developer": "StaySorted Limited",
+  "website": "https://www.sortedapp.com/",
+  "maintainerApp": false,
+  "stores": {
+    "apple": {
+      "id": "1306893526",
+      "bundleId": "com.staysorted.Sorted",
+      "url": "https://apps.apple.com/us/app/sorted-calendar-notes-tasks/id1306893526",
+      "kind": "software",
+      "storePrice": 0,
+      "formattedPrice": "Free",
+      "rating": 4.67,
+      "ratingCount": 4065,
+      "version": "3.15",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/76/00/f2/7600f2ef-1b86-1408-88d0-0fd8929bac73/AppIcon-0-0-1x_U007emarketing-0-0-0-8-0-0-85-220.png/256x256bb.jpg",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource124/v4/42/37/18/423718eb-712b-a5b5-16f8-13d6e685d476/67610611-f3dc-45d7-a366-07db76c43bc5_iPhone8Plus-01.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource124/v4/ec/1d/e5/ec1de5b4-6eda-59d0-8519-62301fa7ab92/6ec52690-1d73-4a9e-8b83-03f8ad3935ba_iPhone8Plus-02.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource114/v4/a4/79/0a/a4790a4c-ce55-f827-8182-d2878a75c179/a52270c6-8b4f-4207-a255-d355d19b34a9_iPhone8Plus-03.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource124/v4/6b/cc/af/6bccafd6-f376-f7ea-3b18-6dec59fa162c/922a0317-8d43-4496-95a5-d08829373621_iPhone8Plus-04.png/392x696bb.png"
+      ]
+    },
+    "googlePlay": null,
+    "directUrl": null
+  },
+  "addedAt": "2026-12-08",
+  "verifiedAt": "2026-12-08"
+}

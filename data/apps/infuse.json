@@ -1,0 +1,54 @@
+{
+  "slug": "infuse",
+  "name": "Infuse",
+  "tagline": "Reference-grade media player for Plex, Jellyfin, NAS, and local MKV/HDR videos with Lifetime Pro.",
+  "summary": "Infuse plays virtually any video format smoothly across iPhone, iPad, Mac, and Apple TV with automatic artwork, Trakt sync, and Spatial Audio. Offers a Family-Shareable Lifetime Pro unlock.",
+  "skipIf": "You only watch streaming services like Netflix or Apple TV+ and own no local media files.",
+  "category": "lifestyle",
+  "tags": [
+    "video-player",
+    "plex",
+    "nas",
+    "apple-tv"
+  ],
+  "platforms": [
+    "ios",
+    "ipados",
+    "macos"
+  ],
+  "pricing": {
+    "model": "lifetime-option",
+    "label": "Free · $99.99 lifetime",
+    "upfrontPrice": 0,
+    "lifetimePrice": 99.99,
+    "subscriptionPrice": "$12.99/yr optional",
+    "notes": "Free standard player; Infuse Pro (4K HDR, Dolby, cloud/NAS streaming) offers a Family-Shareable one-time Lifetime purchase."
+  },
+  "developer": "Firecore, LLC",
+  "website": "https://firecore.com/infuse",
+  "maintainerApp": false,
+  "stores": {
+    "apple": {
+      "id": "1136220934",
+      "bundleId": "com.firecore.infuse",
+      "url": "https://apps.apple.com/us/app/infuse/id1136220934",
+      "kind": "software",
+      "storePrice": 0,
+      "formattedPrice": "Free",
+      "rating": 4.67,
+      "ratingCount": 28808,
+      "version": "8.5.12",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f9/b0/28/f9b0288d-2537-4556-9f8a-bdd6ed2b4060/AppIcon-0-0-1x_U007epad-0-11-0-0-0-0-85-220.png/256x256bb.jpg",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f2/14/57/f21457e4-1c35-9b02-c048-25e612ad89ca/01-library-en.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1d/ad/a8/1dada8bc-63da-f724-c84b-563db37c4762/02-movie-detail-en.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/46/d5/92/46d5925f-671b-cc8b-d320-efff9220b6df/03-find-fast-en.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5f/ee/ec/5feeec83-55fd-ef9d-08e2-97666c4ec905/04-by-genre-en.png/320x480bb.jpg"
+      ]
+    },
+    "googlePlay": null,
+    "directUrl": null
+  },
+  "addedAt": "2026-12-08",
+  "verifiedAt": "2026-12-08"
+}

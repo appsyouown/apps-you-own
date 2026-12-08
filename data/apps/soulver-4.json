@@ -1,0 +1,54 @@
+{
+  "slug": "soulver-4",
+  "name": "Soulver 4",
+  "tagline": "Natural-language notepad calculator for currencies, percentages, dates, and quick financial modeling.",
+  "summary": "Soulver lets you type plain English math like \"$4,200/month - 28% tax in EUR\" with live totals, currency rates, and reusable variables. Buy once with zero recurring subscription.",
+  "skipIf": "You need full multi-sheet Excel pivot tables or traditional button-grid scientific keys.",
+  "category": "finance",
+  "tags": [
+    "calculator",
+    "notepad",
+    "currency",
+    "modeling"
+  ],
+  "platforms": [
+    "ios",
+    "ipados",
+    "macos"
+  ],
+  "pricing": {
+    "model": "pay-once",
+    "label": "Free trial · One-time unlock",
+    "upfrontPrice": 0,
+    "lifetimePrice": 14.99,
+    "subscriptionPrice": null,
+    "notes": "Free trial followed by a single one-time Pro purchase (separate Mac license also sold as a one-time buy). Zero subscription."
+  },
+  "developer": "Zac Cohan",
+  "website": "https://soulver.app/",
+  "maintainerApp": false,
+  "stores": {
+    "apple": {
+      "id": "1508732804",
+      "bundleId": "app.soulver.appstore.mac",
+      "url": "https://apps.apple.com/us/app/soulver-4/id1508732804",
+      "kind": "software",
+      "storePrice": 0,
+      "formattedPrice": "Free",
+      "rating": 4.89,
+      "ratingCount": 441,
+      "version": "4.0.6",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1a/ee/bf/1aeebf9a-7b28-1986-acee-7a8e07aaeb97/Soulver-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/256x256bb.jpg",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/32/91/cf/3291cf9a-2c46-1a3a-6988-44f260b65f6e/1._Head_Shot.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d1/43/95/d1439579-eb50-b8be-09ad-6d75c2e352ed/2._Currencies.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ee/cb/98/eecb9828-69ca-d6d9-38b9-74712bd7f8f4/3._Calendar_Math.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7f/33/4a/7f334acd-90d9-e050-b1f2-50467d1cdfb7/4._Units__U0026_Rates.png/320x480bb.jpg"
+      ]
+    },
+    "googlePlay": null,
+    "directUrl": null
+  },
+  "addedAt": "2026-12-08",
+  "verifiedAt": "2026-12-08"
+}

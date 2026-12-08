@@ -1,0 +1,55 @@
+{
+  "slug": "focuspomo",
+  "name": "FocusPomo",
+  "tagline": "Clean Pomodoro timer with visual daily tomato log, Screen Time strict mode, and widgets.",
+  "summary": "FocusPomo keeps deep work sessions tactile and lightweight with Live Activities, custom tags, flip-to-focus mode, and distraction blocking. Includes a one-time Lifetime unlock option so you do not have to subscribe.",
+  "skipIf": "You need a full Mac menu bar app or team time-billing exports.",
+  "category": "focus",
+  "tags": [
+    "pomodoro",
+    "focus",
+    "live-activities",
+    "strict-mode"
+  ],
+  "platforms": [
+    "ios",
+    "ipados",
+    "macos",
+    "watchos"
+  ],
+  "pricing": {
+    "model": "lifetime-option",
+    "label": "Free · Lifetime option",
+    "upfrontPrice": 0,
+    "lifetimePrice": 29.99,
+    "subscriptionPrice": "Annual plan optional",
+    "notes": "Usable free core timer; optional one-time Lifetime Pro unlock removes limits without recurring charges."
+  },
+  "developer": "FocusPomo Apps Co., Ltd.",
+  "website": "https://focuspomo.app/",
+  "maintainerApp": false,
+  "stores": {
+    "apple": {
+      "id": "1528322796",
+      "bundleId": "com.MINE.PomodoroTimer",
+      "url": "https://apps.apple.com/us/app/focuspomo-pomodoro-timer/id1528322796",
+      "kind": "software",
+      "storePrice": 0,
+      "formattedPrice": "Free",
+      "rating": 4.75,
+      "ratingCount": 8155,
+      "version": "5.4.2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/60/3c/e5/603ce5de-d4ca-6369-25f4-010c642aa4e1/FocusPomoAppIcon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.jpg",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/44/ee/c5/44eec5a8-766c-1c85-d749-189a72c3666d/ad11fc6a-8dad-4e7a-b4bc-26b2aedc134d_en001.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/86/d8/e1/86d8e12e-fa20-5dc1-4414-dc4cb8f9ddce/e4981262-a4c3-4f36-b0ae-9f7349e4e010_en002.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e7/95/9d/e7959d4a-ace0-6ebb-705b-d6f4863b2d3c/f46f2a24-657d-4bc1-b03c-0f4bfa43f305_watch_U63a7_U5236.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fe/03/8c/fe038cc3-dcd3-1998-e5a0-cac890c6246a/c4a9f3f6-c6e8-4bd4-b3b9-8a8d8660f2a7_watch11.jpg/392x696bb.jpg"
+      ]
+    },
+    "googlePlay": null,
+    "directUrl": null
+  },
+  "addedAt": "2026-12-08",
+  "verifiedAt": "2026-12-08"
+}

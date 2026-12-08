@@ -1,0 +1,53 @@
+{
+  "slug": "ankimobile",
+  "name": "AnkiMobile Flashcards",
+  "tagline": "Official spaced-repetition flashcard powerhouse funding the free open-source Anki ecosystem.",
+  "summary": "AnkiMobile syncs seamlessly with free Anki desktop and AnkiWeb using the gold-standard FSRS spaced-repetition algorithm trusted by medical students and language learners worldwide. One $24.99 buy lasts for life.",
+  "skipIf": "You want pre-made gamified language lessons instead of building or importing flashcard decks.",
+  "category": "reading",
+  "tags": [
+    "flashcards",
+    "spaced-repetition",
+    "study",
+    "languages"
+  ],
+  "platforms": [
+    "ios",
+    "ipados"
+  ],
+  "pricing": {
+    "model": "pay-once",
+    "label": "$24.99 one-time",
+    "upfrontPrice": 24.99,
+    "lifetimePrice": 24.99,
+    "subscriptionPrice": null,
+    "notes": "Single $24.99 upfront purchase on iOS/iPadOS; desktop, web, and AnkiWeb sync are completely free forever."
+  },
+  "developer": "Anki Software LLC",
+  "website": "https://apps.ankiweb.net/",
+  "maintainerApp": false,
+  "stores": {
+    "apple": {
+      "id": "373493387",
+      "bundleId": "net.ichi2.anki",
+      "url": "https://apps.apple.com/us/app/ankimobile-flashcards/id373493387",
+      "kind": "software",
+      "storePrice": 24.99,
+      "formattedPrice": "$24.99",
+      "rating": 3.92,
+      "ratingCount": 2527,
+      "version": "26.10.2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f6/93/7f/f6937f73-323b-e693-9088-88745df2ab39/AppIcon-0-0-1x_U007emarketing-0-5-0-85-220.png/256x256bb.jpg",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/08/97/53/0897533b-27ce-e043-d7db-1393114860b0/pr_source.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/12/2d/33/122d33ff-222d-9aff-cb36-4ea0e9f0f233/pr_source.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b4/0f/e4/b40fe4bf-83da-3b02-b449-55aefa3e5ea8/pr_source.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/09/e7/65/09e7656e-ba78-f25e-1ab7-3de60323082e/pr_source.png/392x696bb.png"
+      ]
+    },
+    "googlePlay": null,
+    "directUrl": null
+  },
+  "addedAt": "2026-12-08",
+  "verifiedAt": "2026-12-08"
+}

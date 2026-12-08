@@ -1,0 +1,52 @@
+{
+  "slug": "actions-shortcuts",
+  "name": "Actions",
+  "tagline": "Free, open-source pack of 100+ missing utility actions for Apple Shortcuts across iOS and Mac.",
+  "summary": "Actions supercharges Apple Shortcuts with regex transforms, global variables, audio state checks, device info, and text utilities that Apple forgot, completely free and open-source.",
+  "skipIf": "You never build or customize workflows inside Apple Shortcuts.",
+  "category": "utilities",
+  "tags": [
+    "shortcuts",
+    "automation",
+    "open-source",
+    "power-user"
+  ],
+  "platforms": [
+    "ios",
+    "ipados",
+    "macos"
+  ],
+  "pricing": {
+    "model": "free-forever",
+    "label": "Free & open-source",
+    "upfrontPrice": 0,
+    "lifetimePrice": 0,
+    "subscriptionPrice": null,
+    "notes": "100% free and open-source across iOS, iPadOS, and macOS by Sindre Sorhus."
+  },
+  "developer": "Sindre Sorhus",
+  "website": "https://sindresorhus.com/actions",
+  "maintainerApp": false,
+  "stores": {
+    "apple": {
+      "id": "1586435171",
+      "bundleId": "com.sindresorhus.Actions",
+      "url": "https://apps.apple.com/us/app/actions/id1586435171",
+      "kind": "software",
+      "storePrice": 0,
+      "formattedPrice": "Free",
+      "rating": 4.79,
+      "ratingCount": 545,
+      "version": "4.2.0",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/50/6a/19/506a19ee-e1e8-df2c-9df9-aee0265e07dd/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/256x256bb.jpg",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/8f/6e/05/8f6e05c8-cc5c-d021-b5c4-01aa56fdeeff/fdbb0868-17fa-4172-9bd1-d3240d81cd8b_Simulator_Screen_Shot_-_iPhone_8_Plus__U00285.5_U0022_display_U0029_-_2021-10-31_at_13.30.10.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/09/8e/b0/098eb063-9621-085a-5fb8-c5d8e72ac01c/c79c626c-849c-4f93-8bd8-33e64e309050_Simulator_Screen_Shot_-_iPhone_8_Plus__U00285.5_U0022_display_U0029_-_2021-10-31_at_13.39.32.png/392x696bb.png"
+      ]
+    },
+    "googlePlay": null,
+    "directUrl": null
+  },
+  "addedAt": "2026-12-08",
+  "verifiedAt": "2026-12-08"
+}

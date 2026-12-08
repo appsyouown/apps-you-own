@@ -1,0 +1,55 @@
+{
+  "slug": "focustrain",
+  "name": "Focus Train",
+  "tagline": "Pomodoro focus timer that turns every deep-work session into a live train ride across real rail maps.",
+  "summary": "Focus Train transforms 25 to 120 minute study and work blocks into animated rail journeys with Live Activities, 20 ambient soundscapes, and native Mac + Watch sync. Available with a one-time Lifetime unlock.",
+  "skipIf": "You want a strict work time-tracking invoice sheet rather than a visual focus companion.",
+  "category": "focus",
+  "tags": [
+    "pomodoro",
+    "focus",
+    "live-activities",
+    "macos"
+  ],
+  "platforms": [
+    "ios",
+    "ipados",
+    "macos",
+    "watchos"
+  ],
+  "pricing": {
+    "model": "lifetime-option",
+    "label": "Free · $69.99 lifetime",
+    "upfrontPrice": 0,
+    "lifetimePrice": 69.99,
+    "subscriptionPrice": "$29.99/yr optional",
+    "notes": "Free starter rides; optional $69.99 one-time Lifetime Pro (or $29.99/yr) unlocks unlimited routes, 120-min expeditions, all soundscapes, and iCloud sync."
+  },
+  "developer": "帅 陈",
+  "website": "https://focustrain.app/",
+  "maintainerApp": true,
+  "stores": {
+    "apple": {
+      "id": "6774918673",
+      "bundleId": "com.elevenapril.focustrain",
+      "url": "https://apps.apple.com/us/app/focus-train-pomodoro-timer/id6774918673",
+      "kind": "software",
+      "storePrice": 0,
+      "formattedPrice": "Free",
+      "rating": 5,
+      "ratingCount": 5,
+      "version": "8.1",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9d/f0/71/9df07111-b5fc-0203-a2a6-ebdd26f105aa/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/256x256bb.jpg",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7b/9a/61/7b9a61e4-d58c-a482-4d2c-926a7aea5c72/01.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/46/29/eb/4629ebbc-9bd0-448e-6fda-cf463131b096/02.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/11/37/16/1137166a-df24-3547-6882-1d31f948567c/03.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/15/47/42/15474294-7752-c7d4-ae48-213e7bac9ea5/04.png/320x480bb.jpg"
+      ]
+    },
+    "googlePlay": null,
+    "directUrl": null
+  },
+  "addedAt": "2026-12-08",
+  "verifiedAt": "2026-12-08"
+}

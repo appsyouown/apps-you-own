@@ -1,0 +1,54 @@
+{
+  "slug": "migrainepal",
+  "name": "MigrainePal",
+  "tagline": "Low-glare migraine diary with trigger patterns, barometric tracking, and doctor-ready PDF exports.",
+  "summary": "MigrainePal is built for fast logging during an attack with dark eye-friendly screens, medication relief tracking, weather pressure correlation, and printable neurologist reports. Includes an explicit Lifetime unlock.",
+  "skipIf": "You want a general-purpose multi-condition health record portal tied to a clinic EHR.",
+  "category": "health",
+  "tags": [
+    "migraine",
+    "symptom-tracker",
+    "health-log",
+    "pdf-export"
+  ],
+  "platforms": [
+    "ios",
+    "ipados",
+    "watchos"
+  ],
+  "pricing": {
+    "model": "lifetime-option",
+    "label": "Free · $79.99 lifetime",
+    "upfrontPrice": 0,
+    "lifetimePrice": 79.99,
+    "subscriptionPrice": "$29.99/yr optional",
+    "notes": "Free episode logging; optional $79.99 one-time Lifetime Pro (or $29.99/yr) unlocks full trigger analytics, weather pressure history, and doctor PDF exports."
+  },
+  "developer": "帅 陈",
+  "website": "https://elevenapril.com/migrainepal",
+  "maintainerApp": true,
+  "stores": {
+    "apple": {
+      "id": "6773201655",
+      "bundleId": "com.elevenapril.Migraine",
+      "url": "https://apps.apple.com/us/app/migraine-pal-pain-diary/id6773201655",
+      "kind": "software",
+      "storePrice": 0,
+      "formattedPrice": "Free",
+      "rating": 4.75,
+      "ratingCount": 8,
+      "version": "3.10",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/41/64/19/416419ad-8c00-284e-f6ec-350ff5258440/AppIcon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.jpg",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7c/2a/f0/7c2af08e-e821-3818-cf97-a65e5721b582/01.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c8/b1/92/c8b192f3-6b1b-bb87-50bc-44d4b7731aa7/02.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d4/0a/1c/d40a1ce2-a779-3d8b-fa29-8e82bf4cdad4/03.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ed/3f/6f/ed3f6fe5-0621-0765-3245-c2d2a082c7a6/04.png/320x480bb.jpg"
+      ]
+    },
+    "googlePlay": null,
+    "directUrl": null
+  },
+  "addedAt": "2026-12-08",
+  "verifiedAt": "2026-12-08"
+}

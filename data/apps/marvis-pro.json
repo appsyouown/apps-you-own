@@ -1,0 +1,53 @@
+{
+  "slug": "marvis-pro",
+  "name": "Marvis Pro",
+  "tagline": "Deeply customizable Apple Music and local library client with smart rules and Last.fm scrobbling.",
+  "summary": "Marvis Pro transforms your Apple Music library with custom home sections, smart filtering rules, rich metadata badges, and seamless Last.fm integration for a single upfront purchase.",
+  "skipIf": "You use Spotify or YouTube Music instead of Apple Music or local iOS music libraries.",
+  "category": "creative",
+  "tags": [
+    "music",
+    "apple-music",
+    "lastfm",
+    "customizable"
+  ],
+  "platforms": [
+    "ios",
+    "ipados"
+  ],
+  "pricing": {
+    "model": "pay-once",
+    "label": "$11.99 one-time",
+    "upfrontPrice": 11.99,
+    "lifetimePrice": 11.99,
+    "subscriptionPrice": null,
+    "notes": "Single $11.99 upfront purchase (optional one-time Last.fm+ add-on). Zero recurring subscription."
+  },
+  "developer": "Aditya Rajveer",
+  "website": "https://apps.apple.com/us/app/id1447768809",
+  "maintainerApp": false,
+  "stores": {
+    "apple": {
+      "id": "1447768809",
+      "bundleId": "com.adityarajveer.Marvis",
+      "url": "https://apps.apple.com/us/app/marvis-pro/id1447768809",
+      "kind": "software",
+      "storePrice": 11.99,
+      "formattedPrice": "$11.99",
+      "rating": 4.75,
+      "ratingCount": 1290,
+      "version": "11.1",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4c/de/cb/4cdecb01-ecad-5c83-1b4c-0aa4a8b43ca8/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/256x256bb.jpg",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ac/0a/de/ac0ade6a-1f67-6c63-3147-1a57d64c3fef/mzl.iroabibt.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8f/6e/6c/8f6e6cd2-004f-817b-d04a-6f2892f72e73/mzl.pqsunkfo.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/25/6b/42/256b424e-401e-92b4-1d88-b3a9a79ea46a/mzl.qidtfkui.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f5/45/0c/f5450ce1-7db9-4dc2-104f-2a49278c8269/mzl.zgljpnlo.jpg/392x696bb.jpg"
+      ]
+    },
+    "googlePlay": null,
+    "directUrl": null
+  },
+  "addedAt": "2026-12-08",
+  "verifiedAt": "2026-12-08"
+}

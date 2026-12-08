@@ -1,0 +1,57 @@
+{
+  "slug": "paprika-4",
+  "name": "Paprika Recipe Manager 4",
+  "tagline": "Battle-tested recipe organizer, meal planner, and pantry grocery list with zero subscription.",
+  "summary": "Paprika has been the gold standard for subscription-free recipe management for over a decade, offering fast web clipping, automatic ingredient scaling, aisle-sorted grocery lists, and free cloud sync across devices.",
+  "skipIf": "You want a minimalist social recipe feed rather than a utilitarian personal cookbook.",
+  "category": "food",
+  "tags": [
+    "recipes",
+    "meal-planning",
+    "grocery-list",
+    "cross-platform"
+  ],
+  "platforms": [
+    "ios",
+    "ipados",
+    "macos",
+    "watchos",
+    "android",
+    "windows"
+  ],
+  "pricing": {
+    "model": "pay-once",
+    "label": "One-time purchase",
+    "upfrontPrice": 0,
+    "lifetimePrice": 4.99,
+    "subscriptionPrice": null,
+    "notes": "Sold as a one-time purchase per platform with free Paprika Cloud Sync and zero recurring subscription."
+  },
+  "developer": "Hindsight Labs LLC",
+  "website": "https://www.paprikaapp.com/",
+  "maintainerApp": false,
+  "stores": {
+    "apple": {
+      "id": "1303222868",
+      "bundleId": "com.hindsightlabs.paprika.ios.v3",
+      "url": "https://apps.apple.com/us/app/paprika-recipe-manager-4/id1303222868",
+      "kind": "software",
+      "storePrice": 0,
+      "formattedPrice": "Free",
+      "rating": 4.89,
+      "ratingCount": 54819,
+      "version": "4.0.27",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/21/18/db/2118dbfd-a1ec-600c-164e-e75160d9ea49/Paprika4-Cutout-Curl-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/256x256bb.jpg",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9d/a9/fb/9da9fb1f-e019-c924-5e90-ba90b7e3a575/01-recipes.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d1/9c/ac/d19cacd4-de8d-4667-22f0-105f3951c516/02-recipe.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8b/40/cc/8b40ccac-4e86-ef78-2f62-6b0cb83eb256/04-groceries.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/97/13/5f/97135fd3-4999-78c1-c0bf-bd3a950afd2e/05-meals.png/320x480bb.jpg"
+      ]
+    },
+    "googlePlay": null,
+    "directUrl": null
+  },
+  "addedAt": "2026-12-08",
+  "verifiedAt": "2026-12-08"
+}

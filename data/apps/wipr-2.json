@@ -1,0 +1,54 @@
+{
+  "slug": "wipr-2",
+  "name": "Wipr 2",
+  "tagline": "Set-and-forget Safari ad, tracker, and cookie-banner blocker across iPhone, iPad, and Mac.",
+  "summary": "Wipr 2 quietly updates its blocklists in the background to strip ads, trackers, crypto miners, and EU cookie popups from Safari with minimal battery impact. One $4.99 purchase covers all Apple platforms.",
+  "skipIf": "You want granular per-element custom filter scripting (use AdGuard or 1Blocker instead) or browse in Chrome.",
+  "category": "utilities",
+  "tags": [
+    "safari",
+    "ad-blocker",
+    "privacy",
+    "universal"
+  ],
+  "platforms": [
+    "ios",
+    "ipados",
+    "macos"
+  ],
+  "pricing": {
+    "model": "pay-once",
+    "label": "$4.99 one-time",
+    "upfrontPrice": 4.99,
+    "lifetimePrice": 4.99,
+    "subscriptionPrice": null,
+    "notes": "Single $4.99 universal purchase covering iOS, iPadOS, and macOS Safari with automatic list updates."
+  },
+  "developer": "Kaylee Calderolla",
+  "website": "https://kaylees.site/wipr2.html",
+  "maintainerApp": false,
+  "stores": {
+    "apple": {
+      "id": "1662217862",
+      "bundleId": "site.kaylees.Wipr2",
+      "url": "https://apps.apple.com/us/app/wipr-2/id1662217862",
+      "kind": "software",
+      "storePrice": 4.99,
+      "formattedPrice": "$4.99",
+      "rating": 4.68,
+      "ratingCount": 1396,
+      "version": "2.48.2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e6/ce/8f/e6ce8f9a-d4b5-542b-5a90-16755dd47d3c/AppIcon-0-0-1x_U007epad-0-0-0-1-0-85-220.png/256x256bb.jpg",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ee/2a/03/ee2a034f-e474-3a2a-95b7-f02c4f1f19f8/iphone-1.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/90/99/78/90997865-a3d2-c851-8060-a958096f9efc/iphone-2.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/60/ec/d7/60ecd7ef-37e4-7821-254e-091402774851/iphone-3.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/57/d8/c2/57d8c22b-4100-fe97-fd9d-fd37e6e83b91/iphone-4.png/320x480bb.jpg"
+      ]
+    },
+    "googlePlay": null,
+    "directUrl": null
+  },
+  "addedAt": "2026-12-08",
+  "verifiedAt": "2026-12-08"
+}

@@ -1,0 +1,55 @@
+{
+  "slug": "calzy",
+  "name": "Calzy",
+  "tagline": "Apple Design Award everyday calculator with drag-and-drop Memory Area and tax/history bookmarks.",
+  "summary": "Calzy upgrades the standard calculator with a live Memory Area for storing intermediate numbers, labeled bookmarks, natural expression preview, and Face ID private history for a single $1.99 fee.",
+  "skipIf": "You need RPN stack entry or binary programmer bit-shifting (get PCalc instead).",
+  "category": "utilities",
+  "tags": [
+    "calculator",
+    "apple-design-award",
+    "everyday",
+    "bookmarks"
+  ],
+  "platforms": [
+    "ios",
+    "ipados",
+    "macos",
+    "watchos"
+  ],
+  "pricing": {
+    "model": "pay-once",
+    "label": "$1.99 one-time",
+    "upfrontPrice": 1.99,
+    "lifetimePrice": 1.99,
+    "subscriptionPrice": null,
+    "notes": "Single $1.99 upfront purchase with zero ads and zero subscription."
+  },
+  "developer": "Raja Vijayaraman",
+  "website": "https://calzy.app/",
+  "maintainerApp": false,
+  "stores": {
+    "apple": {
+      "id": "623690732",
+      "bundleId": "com.waplestuff.calzy",
+      "url": "https://apps.apple.com/us/app/calzy/id623690732",
+      "kind": "software",
+      "storePrice": 1.99,
+      "formattedPrice": "$1.99",
+      "rating": 4.71,
+      "ratingCount": 1950,
+      "version": "4.0",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/28/b9/17/28b9177d-4094-844a-24be-787599ed8da0/calzy_v3-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/256x256bb.jpg",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/48/e4/44/48e444ad-36fc-ae00-0fbf-a244b9ce6f5c/8de63a39-ed0d-4373-aa13-9de27e808587_01_APP_IPHONE_55.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/07/d3/11/07d31158-7989-dac5-2d55-782abacffd5e/b526234f-f077-4e40-b679-a88a6045c72a_02_APP_IPHONE_55.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5f/31/28/5f312809-453f-5121-c393-40e96f401555/5a75e6b4-f3db-4646-bcd1-d00de4c55269_03_APP_IPHONE_55.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/65/34/cd/6534cd2b-738a-0f30-daab-1793c9d303a1/2ca664b5-f2a7-4559-90dc-2f1dd8527c50_04_APP_IPHONE_55.png/392x696bb.png"
+      ]
+    },
+    "googlePlay": null,
+    "directUrl": null
+  },
+  "addedAt": "2026-12-08",
+  "verifiedAt": "2026-12-08"
+}

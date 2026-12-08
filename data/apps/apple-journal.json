@@ -1,0 +1,53 @@
+{
+  "slug": "apple-journal",
+  "name": "Journal",
+  "tagline": "Private on-device daily journal built by Apple with photo, location, and workout reflection prompts.",
+  "summary": "Apple Journal turns everyday moments, photos, music, and workouts into private writing prompts locked behind Face ID and encrypted iCloud sync completely free forever.",
+  "skipIf": "You need multi-journal tags, Markdown export, or full Mac/web access (look at Obsidian or Day One).",
+  "category": "lifestyle",
+  "tags": [
+    "journaling",
+    "privacy",
+    "diary",
+    "apple"
+  ],
+  "platforms": [
+    "ios",
+    "ipados"
+  ],
+  "pricing": {
+    "model": "free-forever",
+    "label": "Free forever",
+    "upfrontPrice": 0,
+    "lifetimePrice": 0,
+    "subscriptionPrice": null,
+    "notes": "100% free from Apple with end-to-end encrypted iCloud backup and zero subscription."
+  },
+  "developer": "Apple Inc.",
+  "website": "https://www.apple.com/ios/",
+  "maintainerApp": false,
+  "stores": {
+    "apple": {
+      "id": "6447391597",
+      "bundleId": "com.apple.journal",
+      "url": "https://apps.apple.com/us/app/journal/id6447391597",
+      "kind": "software",
+      "storePrice": 0,
+      "formattedPrice": "Free",
+      "rating": 4.77,
+      "ratingCount": 351151,
+      "version": "1.12",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/21/ac/78/21ac7835-8a35-8137-b912-890e3d7f1043/journalCalistoga-0-0-1x_U007epad-0-1-85-220.png/256x256bb.jpg",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/67/79/99/677999e4-bf5e-8e56-ba4b-99215cd96d22/iPhone_0_Hero.PNG/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1a/2c/da/1a2cdae8-2f8f-7b89-5086-c439ad048dfe/iPhone_1_Prompts.PNG/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c5/8c/e2/c58ce216-6b0d-c67c-f72a-92f965656446/iPhone_1_Sidebar.PNG/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d3/f1/7c/d3f17cbc-41c7-ce16-4950-96de22b575a8/iPhone_2_Suggestions.png/320x480bb.jpg"
+      ]
+    },
+    "googlePlay": null,
+    "directUrl": null
+  },
+  "addedAt": "2026-12-08",
+  "verifiedAt": "2026-12-08"
+}

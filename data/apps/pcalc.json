@@ -1,0 +1,55 @@
+{
+  "slug": "pcalc",
+  "name": "PCalc",
+  "tagline": "Legendary scientific, RPN, programmer, and unit-conversion calculator built for power users.",
+  "summary": "PCalc has been continuously refined for over 30 years with customizable layouts, full paper tape, hex/binary modes, and Apple Watch support. Buy once upfront with zero subscriptions.",
+  "skipIf": "You only ever do basic grocery addition that the built-in Apple Calculator covers.",
+  "category": "utilities",
+  "tags": [
+    "calculator",
+    "rpn",
+    "engineering",
+    "apple-watch"
+  ],
+  "platforms": [
+    "ios",
+    "ipados",
+    "macos",
+    "watchos"
+  ],
+  "pricing": {
+    "model": "pay-once",
+    "label": "$9.99 one-time",
+    "upfrontPrice": 9.99,
+    "lifetimePrice": 9.99,
+    "subscriptionPrice": null,
+    "notes": "Single $9.99 upfront purchase on iOS/iPadOS/watchOS (separate one-time macOS version). No subscription."
+  },
+  "developer": "TLA Systems Ltd.",
+  "website": "https://pcalc.com/",
+  "maintainerApp": false,
+  "stores": {
+    "apple": {
+      "id": "284666222",
+      "bundleId": "com.pcalc.mobile",
+      "url": "https://apps.apple.com/us/app/pcalc/id284666222",
+      "kind": "software",
+      "storePrice": 9.99,
+      "formattedPrice": "$9.99",
+      "rating": 4.65,
+      "ratingCount": 779,
+      "version": "3.15.2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ba/d0/3a/bad03ad3-bd45-1952-e745-f327b0dfe30d/RoyalBlue-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/256x256bb.jpg",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/61/9a/41/619a4149-c3d9-f3d2-b7df-574a214e829f/1.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/69/50/ca/6950cafa-9dd1-f4c7-4ee9-61a1e9d627f1/2.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1c/eb/15/1ceb15a8-e9b1-70ba-77a8-ebc0cdef1e0f/3.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0f/d5/68/0fd568ff-0cc3-8a81-52c6-ee10c37dad18/4.png/320x480bb.jpg"
+      ]
+    },
+    "googlePlay": null,
+    "directUrl": null
+  },
+  "addedAt": "2026-12-08",
+  "verifiedAt": "2026-12-08"
+}

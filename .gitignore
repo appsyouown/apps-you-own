@@ -1,0 +1,4 @@
+.DS_Store
+node_modules/
+dist/deal-candidates.json
+dist/deal-candidates.md

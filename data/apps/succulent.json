@@ -1,0 +1,54 @@
+{
+  "slug": "succulent",
+  "name": "Succulent",
+  "tagline": "Visual cactus and succulent care journal tracking dormancy, watering gaps, and seasonal color shifts.",
+  "summary": "Succulent records watering dates, soil mixes, dormancy reminders, and progress photos so you avoid overwatering sensitive cacti and succulents. Available with a one-time Lifetime unlock.",
+  "skipIf": "You do not grow succulents or cacti and only want automated smart-sensor integration.",
+  "category": "plants",
+  "tags": [
+    "succulents",
+    "cactus",
+    "houseplants",
+    "journal"
+  ],
+  "platforms": [
+    "ios",
+    "ipados",
+    "watchos"
+  ],
+  "pricing": {
+    "model": "lifetime-option",
+    "label": "Free · $79.99 lifetime",
+    "upfrontPrice": 0,
+    "lifetimePrice": 79.99,
+    "subscriptionPrice": "$29.99/yr optional",
+    "notes": "Free starter collection; optional $79.99 one-time Lifetime Pro (or $29.99/yr) unlocks unlimited plants, timelines, and custom care logs."
+  },
+  "developer": "帅 陈",
+  "website": "https://elevenapril.com/succulent",
+  "maintainerApp": true,
+  "stores": {
+    "apple": {
+      "id": "6762547489",
+      "bundleId": "com.elevenapril.succulent",
+      "url": "https://apps.apple.com/us/app/succulent-cactus-care-journal/id6762547489",
+      "kind": "software",
+      "storePrice": 0,
+      "formattedPrice": "Free",
+      "rating": 5,
+      "ratingCount": 10,
+      "version": "6.19",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b3/56/5f/b3565f55-f5ea-5719-be96-20a6ba0f9a02/AppIcon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.jpg",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d6/9d/00/d69d0041-f368-55f1-9de9-7d4ece90001d/01_iphone619.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/34/bf/a0/34bfa060-67e0-5aa0-6ab1-e91e94b4a278/02_iphone619.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5e/c5/8c/5ec58c42-003d-4778-6bdf-1ec75ad7c792/03_iphone619.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/71/f7/ab/71f7ab4d-b1cf-1f3d-ef36-eb3b17106f49/04_iphone619.png/320x480bb.jpg"
+      ]
+    },
+    "googlePlay": null,
+    "directUrl": null
+  },
+  "addedAt": "2026-12-08",
+  "verifiedAt": "2026-12-08"
+}

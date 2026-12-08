@@ -1,0 +1,54 @@
+{
+  "slug": "gentler-streak",
+  "name": "Gentler Streak",
+  "tagline": "Sustainable fitness tracker that balances workouts with rest days and offers Lifetime Pro.",
+  "summary": "Winner of Apple App of the Year and an Apple Design Award, Gentler Streak reads your Apple Health history to show an active Activity Path that protects rest days instead of punishing breaks.",
+  "skipIf": "You want hardcore marathon periodization or strength-training set/rep logging.",
+  "category": "health",
+  "tags": [
+    "fitness",
+    "recovery",
+    "apple-design-award",
+    "healthkit"
+  ],
+  "platforms": [
+    "ios",
+    "ipados",
+    "watchos"
+  ],
+  "pricing": {
+    "model": "lifetime-option",
+    "label": "Free · Lifetime option",
+    "upfrontPrice": 0,
+    "lifetimePrice": 129.99,
+    "subscriptionPrice": "Annual plan optional",
+    "notes": "Usable free tracker; Premium insights and full Activity Path history can be unlocked via a one-time Lifetime option."
+  },
+  "developer": "Gentler Stories d.o.o.",
+  "website": "https://gentler.app/",
+  "maintainerApp": false,
+  "stores": {
+    "apple": {
+      "id": "1576857102",
+      "bundleId": "app.gentler.activity",
+      "url": "https://apps.apple.com/us/app/gentler-streak-workout-tracker/id1576857102",
+      "kind": "software",
+      "storePrice": 0,
+      "formattedPrice": "Free",
+      "rating": 4.71,
+      "ratingCount": 8933,
+      "version": "6.1",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/dd/67/2f/dd672f20-a9ad-143d-3941-9ccd2b796053/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-85-220.png/256x256bb.jpg",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f6/63/30/f66330b7-70f0-94d8-b1bf-a8594d5abab2/product_page_alt_1_iphone_1@3x.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6c/56/a8/6c56a889-f5f4-fa26-7cca-39921f1a65a4/product_page_alt_1_iphone_2@3x.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a4/c8/0f/a4c80f91-64c5-65b9-c17f-b538800ed74f/product_page_alt_1_iphone_3@3x.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/67/2e/5c/672e5c78-1ad5-c949-5ffd-4735c94b2f63/product_page_alt_1_iphone_4@3x.png/320x480bb.jpg"
+      ]
+    },
+    "googlePlay": null,
+    "directUrl": null
+  },
+  "addedAt": "2026-12-08",
+  "verifiedAt": "2026-12-08"
+}

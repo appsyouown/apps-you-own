@@ -1,0 +1,52 @@
+{
+  "slug": "aiko",
+  "name": "Aiko",
+  "tagline": "100% on-device Whisper speech-to-text transcription across 100 languages with zero cloud fees.",
+  "summary": "Created by indie developer Sindre Sorhus, Aiko runs OpenAI Whisper locally on Apple Silicon so voice memos, interviews, and meetings transcribe privately offline with SRT/JSON export and no per-minute billing.",
+  "skipIf": "You need real-time multi-speaker Zoom bot recording or run older iPhones with limited RAM.",
+  "category": "utilities",
+  "tags": [
+    "transcription",
+    "whisper",
+    "on-device",
+    "privacy"
+  ],
+  "platforms": [
+    "ios",
+    "ipados",
+    "macos"
+  ],
+  "pricing": {
+    "model": "pay-once",
+    "label": "$24.00 one-time",
+    "upfrontPrice": 24,
+    "lifetimePrice": 24,
+    "subscriptionPrice": null,
+    "notes": "Single $24.00 universal purchase across iPhone, iPad, and Mac. Unlimited offline transcriptions, zero API subscription."
+  },
+  "developer": "Sindre Sorhus",
+  "website": "https://sindresorhus.com/aiko",
+  "maintainerApp": false,
+  "stores": {
+    "apple": {
+      "id": "1672085276",
+      "bundleId": "com.sindresorhus.Aiko",
+      "url": "https://apps.apple.com/us/app/aiko/id1672085276",
+      "kind": "software",
+      "storePrice": 24,
+      "formattedPrice": "$24.00",
+      "rating": 4.69,
+      "ratingCount": 344,
+      "version": "1.11.1",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b6/7a/df/b67adf6a-68d2-36cd-f8af-6a64ed2f3b73/AppIcon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.jpg",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/51/66/5c/51665ca0-9be6-5f64-4863-3c5b438c0e71/11d4e44f-588a-4782-9d4b-01e221af2656_Simulator_Screen_Shot_-_iPhone_8_Plus_-_2023-03-03_at_01.45.13.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/d4/fe/c4/d4fec4d1-43e2-68a3-d07c-3cf47d5e8170/8ff55810-9dd9-418e-bd83-23f161a35fc9_Simulator_Screen_Shot_-_iPhone_8_Plus_-_2023-03-03_at_01.46.53.png/392x696bb.png"
+      ]
+    },
+    "googlePlay": null,
+    "directUrl": null
+  },
+  "addedAt": "2026-12-08",
+  "verifiedAt": "2026-12-08"
+}

@@ -1,0 +1,55 @@
+{
+  "slug": "libby",
+  "name": "Libby",
+  "tagline": "Borrow ebooks, audiobooks, and magazines 100% free with your public library card.",
+  "summary": "Libby connects directly to thousands of public libraries so you can read on iPhone, iPad, or Kindle and listen to audiobooks in CarPlay without paying a monthly Audible or Kindle Unlimited subscription.",
+  "skipIf": "You want instant zero-wait access to brand-new bestsellers without library hold queues.",
+  "category": "reading",
+  "tags": [
+    "ebooks",
+    "audiobooks",
+    "library",
+    "reading"
+  ],
+  "platforms": [
+    "ios",
+    "ipados",
+    "android",
+    "web"
+  ],
+  "pricing": {
+    "model": "free-forever",
+    "label": "Free forever",
+    "upfrontPrice": 0,
+    "lifetimePrice": 0,
+    "subscriptionPrice": null,
+    "notes": "100% free forever with any participating public library card. Zero ads or in-app purchases."
+  },
+  "developer": "OverDrive, Inc.",
+  "website": "https://libbyapp.com/",
+  "maintainerApp": false,
+  "stores": {
+    "apple": {
+      "id": "1076402606",
+      "bundleId": "com.overdrive.dewey",
+      "url": "https://apps.apple.com/us/app/libby-the-library-app/id1076402606",
+      "kind": "software",
+      "storePrice": 0,
+      "formattedPrice": "Free",
+      "rating": 4.85,
+      "ratingCount": 4662188,
+      "version": "9.2.7",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/10/23/62/10236224-4fbf-2e10-1026-2b6857694d43/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/256x256bb.jpg",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/95/65/a3/9565a318-058e-706f-413f-11afed8c7cf4/01-libby-app-store.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/89/a1/ff/89a1ff3c-4d4d-e54b-5744-404461a8123d/02-libby-app-store.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fe/43/bb/fe43bba9-1ed5-4ffc-44ea-a22a057b868e/03-libby-app-store.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/be/0a/28/be0a2857-33eb-114b-b0ec-5d6bb59fc952/04-libby-app-store.png/320x480bb.jpg"
+      ]
+    },
+    "googlePlay": null,
+    "directUrl": null
+  },
+  "addedAt": "2026-12-08",
+  "verifiedAt": "2026-12-08"
+}

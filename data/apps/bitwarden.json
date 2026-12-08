@@ -1,0 +1,58 @@
+{
+  "slug": "bitwarden",
+  "name": "Bitwarden",
+  "tagline": "Audited open-source password manager with unlimited free passwords and unlimited devices.",
+  "summary": "Bitwarden gives you cross-platform autofill, passkeys, and end-to-end encrypted vault sync across iPhone, Mac, Windows, and Linux free forever, with an optional low-cost plan only for built-in TOTP and file attachments.",
+  "skipIf": "You only use Apple devices and are completely happy with Apple Passwords.",
+  "category": "utilities",
+  "tags": [
+    "passwords",
+    "security",
+    "open-source",
+    "cross-platform"
+  ],
+  "platforms": [
+    "ios",
+    "ipados",
+    "macos",
+    "watchos",
+    "android",
+    "windows",
+    "web"
+  ],
+  "pricing": {
+    "model": "free-forever",
+    "label": "Free forever",
+    "upfrontPrice": 0,
+    "lifetimePrice": 0,
+    "subscriptionPrice": null,
+    "notes": "Unlimited passwords, passkeys, and synced devices are free forever and open-source."
+  },
+  "developer": "Bitwarden Inc",
+  "website": "https://bitwarden.com/",
+  "maintainerApp": false,
+  "stores": {
+    "apple": {
+      "id": "1137397744",
+      "bundleId": "com.8bit.bitwarden",
+      "url": "https://apps.apple.com/us/app/bitwarden-password-manager/id1137397744",
+      "kind": "software",
+      "storePrice": 0,
+      "formattedPrice": "Free",
+      "rating": 4.76,
+      "ratingCount": 37761,
+      "version": "2026.11.0",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5d/10/c7/5d10c767-7445-7be0-3fc0-7b358e4b2be0/AppIcon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.jpg",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b3/81/4f/b3814f0f-daec-d0a0-dd7a-44a2345b1cdd/apple-store-mobile-1.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/15/9f/45/159f45b7-cd76-7dee-5d3a-934d0760b0f2/apple-store-mobile-2.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/93/62/ba/9362ba31-2f78-6a30-c995-e660e55444d7/apple-store-mobile-3.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5b/2b/6a/5b2b6a12-7588-ef6f-c1f0-93149bf7ceaf/apple-store-mobile-4.png/320x480bb.jpg"
+      ]
+    },
+    "googlePlay": null,
+    "directUrl": null
+  },
+  "addedAt": "2026-12-08",
+  "verifiedAt": "2026-12-08"
+}

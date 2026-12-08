@@ -1,0 +1,54 @@
+{
+  "slug": "freeform",
+  "name": "Freeform",
+  "tagline": "Infinite Apple-native whiteboard canvas for moodboards, diagrams, and Apple Pencil brainstorming.",
+  "summary": "Freeform gives you an unlimited zoomable canvas with sticky notes, connectors, embedded PDFs, and real-time iCloud collaboration across iPhone, iPad, and Mac completely free forever.",
+  "skipIf": "You need cross-platform browser collaboration with Windows or Android teammates.",
+  "category": "creative",
+  "tags": [
+    "whiteboard",
+    "diagrams",
+    "apple-pencil",
+    "brainstorming"
+  ],
+  "platforms": [
+    "ios",
+    "ipados",
+    "macos"
+  ],
+  "pricing": {
+    "model": "free-forever",
+    "label": "Free forever",
+    "upfrontPrice": 0,
+    "lifetimePrice": 0,
+    "subscriptionPrice": null,
+    "notes": "100% free from Apple with iCloud sync and zero seat fees."
+  },
+  "developer": "Apple Inc.",
+  "website": "https://www.apple.com/ios/",
+  "maintainerApp": false,
+  "stores": {
+    "apple": {
+      "id": "6443742539",
+      "bundleId": "com.apple.freeform",
+      "url": "https://apps.apple.com/us/app/freeform/id6443742539",
+      "kind": "software",
+      "storePrice": 0,
+      "formattedPrice": "Free",
+      "rating": 4.55,
+      "ratingCount": 455036,
+      "version": "2.11",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/30/02/e4/3002e4db-623c-9dab-162e-5b59e7d7df1b/FreeformCalistoga-0-0-1x_U007epad-0-1-85-220.png/256x256bb.jpg",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b9/0b/26/b90b26b3-e1f2-9878-b553-86d9ac0eb63a/00_CreatorStudio-iPhone6p9-iOS26-USEN-Wrapper4.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/76/09/49/76094993-1080-f989-4122-f0b373380dcc/01_01_rich-media.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b7/fe/11/b7fe1159-3c2c-0927-675b-17b32e3dd7c2/02_02_pattern-study.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/db/0d/94/db0d940c-fe4f-4f08-e893-0ccf6c16faf8/03_03_collaboration.png/320x480bb.jpg"
+      ]
+    },
+    "googlePlay": null,
+    "directUrl": null
+  },
+  "addedAt": "2026-12-08",
+  "verifiedAt": "2026-12-08"
+}

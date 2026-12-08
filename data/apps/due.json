@@ -1,0 +1,55 @@
+{
+  "slug": "due",
+  "name": "Due",
+  "tagline": "Persistent reminders and countdown timers that keep nudging until you mark them done.",
+  "summary": "Due fixes the biggest flaw of standard reminders: forgetting after a single notification vanishes. Auto-snooze pings you at customizable intervals until you complete or reschedule, backed by quick natural-language entry and reusable timers.",
+  "skipIf": "You want full project management hierarchies or dislike repeated reminder alerts.",
+  "category": "productivity",
+  "tags": [
+    "reminders",
+    "timers",
+    "adhd-friendly",
+    "icloud"
+  ],
+  "platforms": [
+    "ios",
+    "ipados",
+    "macos",
+    "watchos"
+  ],
+  "pricing": {
+    "model": "pay-once",
+    "label": "$7.99 one-time",
+    "upfrontPrice": 7.99,
+    "lifetimePrice": 7.99,
+    "subscriptionPrice": null,
+    "notes": "Pay once upfront for permanent ownership of the app and current features; optional non-renewing upgrade passes exist only if you want future major-version additions."
+  },
+  "developer": "Due Apps LLP",
+  "website": "https://www.dueapp.com/",
+  "maintainerApp": false,
+  "stores": {
+    "apple": {
+      "id": "390017969",
+      "bundleId": "com.phocusllp.due",
+      "url": "https://apps.apple.com/us/app/due-reminders-timers/id390017969",
+      "kind": "software",
+      "storePrice": 7.99,
+      "formattedPrice": "$7.99",
+      "rating": 4.66,
+      "ratingCount": 2858,
+      "version": "26.7",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/80/10/88/801088d3-d576-83f9-25f1-de7f080ea0d3/AppIcon-Default-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/256x256bb.jpg",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/46/7e/41/467e412a-9a61-fa7a-2efd-621db37c56d5/01-Keeps-reminding.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cc/5f/e3/cc5fe359-cec2-08ac-7287-7a6507e51b2d/02-Snooze-from-Lock-Screen.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e1/16/0d/e1160d6a-504f-ebfc-1bd4-59073dc9a186/03-Tap-to-set-times.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f3/70/52/f370528d-c94c-d97e-cf11-7f1e8afb33c2/04-Or-just-type-it.png/320x480bb.jpg"
+      ]
+    },
+    "googlePlay": null,
+    "directUrl": null
+  },
+  "addedAt": "2026-12-08",
+  "verifiedAt": "2026-12-08"
+}

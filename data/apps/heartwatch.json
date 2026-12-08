@@ -1,0 +1,53 @@
+{
+  "slug": "heartwatch",
+  "name": "HeartWatch",
+  "tagline": "Deep Apple Watch heart rate, HRV, and workout zone dashboard paid once.",
+  "summary": "HeartWatch turns raw Apple Health heart measurements into color-coded daily trends for waking, resting, workout, and sleeping pulses. Like sister app AutoSleep, everything runs locally with a single upfront purchase.",
+  "skipIf": "You want guided workout videos or use a Garmin/Fitbit instead of Apple Watch.",
+  "category": "health",
+  "tags": [
+    "heart-rate",
+    "hrv",
+    "apple-watch",
+    "healthkit"
+  ],
+  "platforms": [
+    "ios",
+    "watchos"
+  ],
+  "pricing": {
+    "model": "pay-once",
+    "label": "$8.99 one-time",
+    "upfrontPrice": 8.99,
+    "lifetimePrice": 8.99,
+    "subscriptionPrice": null,
+    "notes": "Single $8.99 upfront App Store purchase. Zero recurring fees and zero cloud tracking."
+  },
+  "developer": "TANTSISSA HOLDINGS PTY LTD",
+  "website": "https://heartwatch.tantsissa.com/",
+  "maintainerApp": false,
+  "stores": {
+    "apple": {
+      "id": "1062745479",
+      "bundleId": "com.tantsissa.Heartbeat",
+      "url": "https://apps.apple.com/us/app/heartwatch-heart-rate-monitor/id1062745479",
+      "kind": "software",
+      "storePrice": 8.99,
+      "formattedPrice": "$8.99",
+      "rating": 4.68,
+      "ratingCount": 13654,
+      "version": "4.10",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/94/06/9b/94069b9f-c96c-279a-6d34-8fecf4aa7f9d/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/256x256bb.jpg",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/62/91/95/629195c1-b029-e397-5451-f512840caaca/Frame_1_no_alpha.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/42/53/cb/4253cba3-2422-3258-ceac-80fa425b0efb/Frame_2_no_alpha.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e2/43/8e/e2438ebf-e9d8-807c-91ca-3c8347a2117b/Frame_3_no_alpha.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/59/a9/30/59a930cd-eb4c-553f-0c82-4f7c741fc4ed/Frame_4_no_alpha.png/392x696bb.png"
+      ]
+    },
+    "googlePlay": null,
+    "directUrl": null
+  },
+  "addedAt": "2026-12-08",
+  "verifiedAt": "2026-12-08"
+}

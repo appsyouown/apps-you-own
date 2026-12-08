@@ -1,0 +1,54 @@
+{
+  "slug": "merlin-bird-id",
+  "name": "Merlin Bird ID",
+  "tagline": "100% free bird sound and photo identifier built by the Cornell Lab of Ornithology.",
+  "summary": "Merlin Bird ID listens in real time to identify singing birds around your yard or trail offline, paired with high-resolution field guides and photo ID. Completely free forever with zero ads or subscriptions.",
+  "skipIf": "You are looking strictly for indoor botanical or garden maintenance tracking.",
+  "category": "plants",
+  "tags": [
+    "nature",
+    "birds",
+    "sound-id",
+    "offline"
+  ],
+  "platforms": [
+    "ios",
+    "ipados",
+    "android"
+  ],
+  "pricing": {
+    "model": "free-forever",
+    "label": "Free forever",
+    "upfrontPrice": 0,
+    "lifetimePrice": 0,
+    "subscriptionPrice": null,
+    "notes": "100% free forever, funded by the Cornell Lab of Ornithology. Offline regional bird packs included free."
+  },
+  "developer": "Cornell University",
+  "website": "https://merlin.allaboutbirds.org/",
+  "maintainerApp": false,
+  "stores": {
+    "apple": {
+      "id": "773457673",
+      "bundleId": "edu.cornell.birds.merlin",
+      "url": "https://apps.apple.com/us/app/merlin-bird-id-by-cornell-lab/id773457673",
+      "kind": "software",
+      "storePrice": 0,
+      "formattedPrice": "Free",
+      "rating": 4.86,
+      "ratingCount": 114093,
+      "version": "4.3.1",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4c/9b/65/4c9b6580-123e-956d-bae3-9b10f5c9d23e/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/256x256bb.jpg",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/72/97/bd/7297bddd-890e-e372-5d30-801a716d73c2/a6b7e521-aa2e-49a0-9db6-39fcd401273b_1.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/33/6b/81/336b8145-24cb-666f-4767-27b018dfc17b/8bbdc76c-95c9-4549-81f1-61b2de3a91d5_2.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e6/c7/b7/e6c7b78b-36b9-617e-97af-829ec6675c69/078e6700-6b93-4c27-a6c5-0988f9e1c859_3.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e3/62/ff/e362ffc7-ce82-f469-82c3-424586be813c/aa96ddf1-ce06-4cc8-80c8-ea2de4f73c25_7.png/392x696bb.png"
+      ]
+    },
+    "googlePlay": null,
+    "directUrl": null
+  },
+  "addedAt": "2026-12-08",
+  "verifiedAt": "2026-12-08"
+}

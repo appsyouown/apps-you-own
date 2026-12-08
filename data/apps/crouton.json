@@ -1,0 +1,55 @@
+{
+  "slug": "crouton",
+  "name": "Crouton",
+  "tagline": "Apple Design Award recipe book with hands-free cooking mode, timers, and a lifetime option.",
+  "summary": "Crouton scans cookbook pages, imports URLs cleanly, plans weekly meals, and even lets you wink or nod to advance cooking steps when your hands are messy. Offers a one-time Lifetime Pro unlock.",
+  "skipIf": "You need web browser access on Windows or Android.",
+  "category": "food",
+  "tags": [
+    "recipes",
+    "apple-design-award",
+    "meal-planner",
+    "icloud"
+  ],
+  "platforms": [
+    "ios",
+    "ipados",
+    "macos",
+    "watchos"
+  ],
+  "pricing": {
+    "model": "lifetime-option",
+    "label": "Free · Lifetime option",
+    "upfrontPrice": 0,
+    "lifetimePrice": 39.99,
+    "subscriptionPrice": "Annual plan optional",
+    "notes": "Free up to 10 recipes; unlock unlimited recipes, meal planning, and family sharing forever via the one-time Lifetime option."
+  },
+  "developer": "CROUTON LLC",
+  "website": "https://crouton.app/",
+  "maintainerApp": false,
+  "stores": {
+    "apple": {
+      "id": "1461650987",
+      "bundleId": "com.meal.plan.ios",
+      "url": "https://apps.apple.com/us/app/crouton-recipe-manager/id1461650987",
+      "kind": "software",
+      "storePrice": 0,
+      "formattedPrice": "Free",
+      "rating": 4.82,
+      "ratingCount": 3022,
+      "version": "2026.5.1",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/42/9a/bd/429abd76-17e3-55e0-1c71-9498a7739b19/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/256x256bb.jpg",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/62/dd/f3/62ddf34d-ec5b-da06-fd87-31a745cb7337/a5de2fc4-6635-460f-b7d7-97a748652005_1._Meal_Detail.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/56/c0/83/56c0834b-ef4b-c872-0f54-dc4b4adbbcc3/ce8e3d9b-8588-4064-a914-074e6ef825b0_2._Timers.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/08/9c/1e/089c1e6a-bd09-0745-88cd-a84272b3b16f/851588e6-fd7d-48f3-b51f-3d64917749a7_3._Meal_Plan.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/08/fd/5a/08fd5a15-8920-09fb-3b4b-ffcc8c6399a3/1618dd00-b1ce-4cc2-8997-2ee45122ce87_4._Steps.png/392x696bb.png"
+      ]
+    },
+    "googlePlay": null,
+    "directUrl": null
+  },
+  "addedAt": "2026-12-08",
+  "verifiedAt": "2026-12-08"
+}

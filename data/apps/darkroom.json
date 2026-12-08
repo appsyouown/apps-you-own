@@ -1,0 +1,54 @@
+{
+  "slug": "darkroom",
+  "name": "Darkroom",
+  "tagline": "Fast native photo and video color-grading studio wired directly into Apple Photos with Forever unlock.",
+  "summary": "Darkroom edits directly on top of your Apple Photos library with zero duplicate imports, offering RAW curves, masks, video LUTs, and batch presets across iOS, iPadOS, and macOS with a one-time Forever option.",
+  "skipIf": "You need full Adobe Lightroom cloud catalog syncing to Windows.",
+  "category": "creative",
+  "tags": [
+    "photo-editor",
+    "video-editing",
+    "apple-photos",
+    "raw"
+  ],
+  "platforms": [
+    "ios",
+    "ipados",
+    "macos"
+  ],
+  "pricing": {
+    "model": "lifetime-option",
+    "label": "Free · Forever unlock",
+    "upfrontPrice": 0,
+    "lifetimePrice": 74.99,
+    "subscriptionPrice": "Annual plan optional",
+    "notes": "Strong free photo editor; Darkroom+ (video grading, masks, curves, Mac app) can be unlocked permanently via the Forever one-time purchase."
+  },
+  "developer": "Bergen Co.",
+  "website": "https://darkroom.co/",
+  "maintainerApp": false,
+  "stores": {
+    "apple": {
+      "id": "953286746",
+      "bundleId": "co.bergen.Darkroom",
+      "url": "https://apps.apple.com/us/app/darkroom-photo-video-editor/id953286746",
+      "kind": "software",
+      "storePrice": 0,
+      "formattedPrice": "Free",
+      "rating": 4.78,
+      "ratingCount": 29402,
+      "version": "7.7.1",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/30/c6/e3/30c6e311-56b3-bdde-b2b0-1f59eb1744c5/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/256x256bb.jpg",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e4/7b/bc/e47bbcef-41ba-7fa0-4c6f-72efbd1be995/860502cb-b72a-474e-b89c-bcec75b94d34_55-1-masks.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9f/7d/4c/9f7d4c2f-bade-194a-eb3e-7ce1c60a0496/5ea2eb45-1299-46ee-875a-0746c380cb3f_55-2-sell.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/24/61/08/246108f9-1efe-3b43-59e9-6fabd260e122/9b66e9ba-536c-4b30-bc2e-5afa6288b487_55-3-presets.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3d/b4/e0/3db4e046-c41d-5bbd-4c3c-f4e6120cc1e7/8fe53768-1bf0-4553-9c40-b0362e59088e_55-4-grade.jpg/392x696bb.jpg"
+      ]
+    },
+    "googlePlay": null,
+    "directUrl": null
+  },
+  "addedAt": "2026-12-08",
+  "verifiedAt": "2026-12-08"
+}

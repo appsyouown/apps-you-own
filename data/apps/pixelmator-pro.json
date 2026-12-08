@@ -1,0 +1,52 @@
+{
+  "slug": "pixelmator-pro",
+  "name": "Pixelmator Pro",
+  "tagline": "Native macOS image editor, RAW processor, and vector tool that replaces Photoshop without monthly fees.",
+  "summary": "Pixelmator Pro harnesses Apple Silicon Metal acceleration for non-destructive RAW editing, ML background removal, vector design, and PSD compatibility in a single one-time Mac App Store purchase.",
+  "skipIf": "You need CMYK print prepress workflows or Windows desktop support.",
+  "category": "creative",
+  "tags": [
+    "photo-editor",
+    "macos",
+    "design",
+    "photoshop-alternative"
+  ],
+  "platforms": [
+    "macos"
+  ],
+  "pricing": {
+    "model": "pay-once",
+    "label": "$49.99 one-time",
+    "upfrontPrice": 49.99,
+    "lifetimePrice": 49.99,
+    "subscriptionPrice": null,
+    "notes": "Single $49.99 one-time macOS App Store license. Zero Creative Cloud subscription."
+  },
+  "developer": "Apple Inc.",
+  "website": "https://www.pixelmator.com/pro/",
+  "maintainerApp": false,
+  "stores": {
+    "apple": {
+      "id": "1289583905",
+      "bundleId": "com.pixelmatorteam.pixelmator.x",
+      "url": "https://apps.apple.com/us/app/pixelmator-pro/id1289583905",
+      "kind": "mac-software",
+      "storePrice": 49.99,
+      "formattedPrice": "$49.99",
+      "rating": null,
+      "ratingCount": 0,
+      "version": "3.8",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a1/e9/19/a1e91908-afba-6b30-d789-b03300253ab2/AppIcon-0-0-85-220-0-0-5-0-2x-0-0-0.png/256x256bb.png",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ec/9a/85/ec9a8585-7af0-d465-5c0c-2412f7fd34fd/Mac_Screenshot1.png/800x500bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3f/3c/24/3f3c248a-73fe-fe1b-cba6-ebc163464b62/5989e68a-d037-40fe-a254-c7a580b6a83d_Appstore_texts__copy_2_4.png/800x500bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c5/44/e2/c544e2db-aa34-810b-e4d3-3c211ee818a4/Mac_Screenshot3.png/800x500bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/98/57/e9/9857e92c-bfe8-8461-3428-3427caa88258/Mac_Screenshot4.png/800x500bb.jpg"
+      ]
+    },
+    "googlePlay": null,
+    "directUrl": null
+  },
+  "addedAt": "2026-12-08",
+  "verifiedAt": "2026-12-08"
+}

@@ -1,0 +1,54 @@
+{
+  "slug": "organic-maps",
+  "name": "Organic Maps",
+  "tagline": "Free, open-source offline hiking, cycling, and driving maps with zero ads or location tracking.",
+  "summary": "Organic Maps packages fast downloadable OpenStreetMap country maps with topographic contour lines, trailheads, and turn-by-turn offline navigation while consuming minimal battery and collecting zero telemetry.",
+  "skipIf": "You depend on live real-time traffic rerouting or Yelp-style restaurant reviews.",
+  "category": "lifestyle",
+  "tags": [
+    "maps",
+    "offline",
+    "hiking",
+    "open-source"
+  ],
+  "platforms": [
+    "ios",
+    "ipados",
+    "android"
+  ],
+  "pricing": {
+    "model": "free-forever",
+    "label": "Free & open-source",
+    "upfrontPrice": 0,
+    "lifetimePrice": 0,
+    "subscriptionPrice": null,
+    "notes": "100% free, open-source, community-funded offline maps with zero ads or subscriptions."
+  },
+  "developer": "Organic Maps OU",
+  "website": "https://organicmaps.app/",
+  "maintainerApp": false,
+  "stores": {
+    "apple": {
+      "id": "1567437057",
+      "bundleId": "app.organicmaps",
+      "url": "https://apps.apple.com/us/app/organic-maps-offline-maps-gps/id1567437057",
+      "kind": "software",
+      "storePrice": 0,
+      "formattedPrice": "Free",
+      "rating": 4.73,
+      "ratingCount": 4213,
+      "version": "2026.12.02",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cd/6f/3a/cd6f3a95-77b2-ec48-9cf2-c51eee90fac4/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/256x256bb.jpg",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/26/5a/c5/265ac579-5018-e6d6-ea00-1f96a7de90cc/0_APP_IPHONE_67_0_3.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/be/9b/93/be9b93c7-db5d-0ee7-854d-af94e0c4001d/1_APP_IPHONE_67_1_4.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8e/5f/54/8e5f5412-7ec6-cc13-be14-14ce96c4791a/2_APP_IPHONE_67_2_3.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1e/f4/41/1ef441bc-4cc2-f2e5-9615-86afc47e367a/3_APP_IPHONE_67_3_3.jpg/320x480bb.jpg"
+      ]
+    },
+    "googlePlay": null,
+    "directUrl": null
+  },
+  "addedAt": "2026-12-08",
+  "verifiedAt": "2026-12-08"
+}

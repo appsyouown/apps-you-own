@@ -1,0 +1,55 @@
+{
+  "slug": "umami",
+  "name": "Umami",
+  "tagline": "Clean family-shared recipe manager with instant web sync and a one-time lifetime unlock.",
+  "summary": "Umami imports recipes from websites, scans paper cards, syncs shared family cookbooks across iPhone, Android, and web, and supports an explicit one-time lifetime upgrade with family sharing.",
+  "skipIf": "You strictly require local-only offline storage with zero cloud account.",
+  "category": "food",
+  "tags": [
+    "recipes",
+    "family-sharing",
+    "cross-platform",
+    "cookbook"
+  ],
+  "platforms": [
+    "ios",
+    "ipados",
+    "android",
+    "web"
+  ],
+  "pricing": {
+    "model": "lifetime-option",
+    "label": "Free · Lifetime option",
+    "upfrontPrice": 0,
+    "lifetimePrice": 49.99,
+    "subscriptionPrice": "Annual plan optional",
+    "notes": "Free starter tier; one-time Lifetime purchase unlocks unlimited recipes and shared household cookbooks across platforms."
+  },
+  "developer": "Strange Quark LLC",
+  "website": "https://www.umami.recipes/",
+  "maintainerApp": false,
+  "stores": {
+    "apple": {
+      "id": "1597523594",
+      "bundleId": "app.umamirecipes.umami",
+      "url": "https://apps.apple.com/us/app/umami-recipe-manager/id1597523594",
+      "kind": "software",
+      "storePrice": 0,
+      "formattedPrice": "Free",
+      "rating": 4.8,
+      "ratingCount": 488,
+      "version": "3.37",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4c/39/be/4c39be4c-5407-80db-d1b9-33f28168dcec/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/256x256bb.jpg",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/4e/09/ac/4e09ac1b-a88c-5fab-cdba-f796e24cb8ab/9589b9c7-b57b-4503-a213-79e6d6e43b05_5.5_U0022_-_1.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/87/31/2a/87312ae7-6d20-f19e-0c9f-a0a6ef972183/980a33ae-fe19-4813-89d9-5e696f8b0b86_5.5_U0022_-_2.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/0d/ed/36/0ded3649-f49e-6fa5-3f52-e9f325776757/9082a688-dbec-473c-b3e8-42c957e3cbed_5.5_U0022_-_3.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/a5/c5/13/a5c513f9-b3a1-1525-3d43-4c595eb5e674/c615fa25-d9b4-4871-bfde-af90ef2b4a04_5.5_U0022_-_4.png/392x696bb.png"
+      ]
+    },
+    "googlePlay": null,
+    "directUrl": null
+  },
+  "addedAt": "2026-12-08",
+  "verifiedAt": "2026-12-08"
+}

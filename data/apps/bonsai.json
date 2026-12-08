@@ -1,0 +1,54 @@
+{
+  "slug": "bonsai",
+  "name": "Bonsai",
+  "tagline": "Dedicated bonsai care diary and multi-year photo timeline for tracking pruning, wiring, and repotting.",
+  "summary": "Bonsai organizes each tree with species care notes, watering/pruning history, and side-by-side growth collages built for multi-year progression. Free up to 3 trees or unlock everything once with Lifetime Pro.",
+  "skipIf": "You only need a quick camera scanner to identify unknown outdoor weeds.",
+  "category": "plants",
+  "tags": [
+    "bonsai",
+    "plant-journal",
+    "photo-timeline",
+    "gardening"
+  ],
+  "platforms": [
+    "ios",
+    "ipados",
+    "watchos"
+  ],
+  "pricing": {
+    "model": "lifetime-option",
+    "label": "Free · $79.99 lifetime",
+    "upfrontPrice": 0,
+    "lifetimePrice": 79.99,
+    "subscriptionPrice": "$29.99/yr optional",
+    "notes": "Free for up to 3 trees (5 records each); optional $79.99 one-time Lifetime Pro (or $29.99/yr) unlocks unlimited trees, records, batch photo import, and collages."
+  },
+  "developer": "帅 陈",
+  "website": "https://elevenapril.com/bonsai",
+  "maintainerApp": true,
+  "stores": {
+    "apple": {
+      "id": "6772092929",
+      "bundleId": "com.elevenapril.Bonsai",
+      "url": "https://apps.apple.com/us/app/bonsai-care-growth-journal/id6772092929",
+      "kind": "software",
+      "storePrice": 0,
+      "formattedPrice": "Free",
+      "rating": 5,
+      "ratingCount": 8,
+      "version": "6.6",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d9/cf/e6/d9cfe635-26f7-f114-4c21-61eed6735679/AppIcon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.jpg",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b7/4c/98/b74c9861-2e9e-0255-6845-b8595bf32f16/04.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a2/96/ed/a296edec-e4cf-067f-6f94-6f6fc213ccb9/02.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d6/ed/d8/d6edd8d5-a984-a56b-673a-1a4d39dfab2a/09.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0e/64/0d/0e640dc0-cf64-3561-cc23-e9279f2b6e98/01.png/320x480bb.jpg"
+      ]
+    },
+    "googlePlay": null,
+    "directUrl": null
+  },
+  "addedAt": "2026-12-08",
+  "verifiedAt": "2026-12-08"
+}

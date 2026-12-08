@@ -1,0 +1,54 @@
+{
+  "slug": "fern",
+  "name": "Fern (StaghornPal)",
+  "tagline": "Specialized care log and growth journal built for staghorn ferns, epiphytes, and collector plants.",
+  "summary": "Fern tracks watering cycles, mounting dates, fertile/shield frond growth photos, and humidity logs for indoor fern collectors. Includes an optional one-time Lifetime unlock with iCloud backup.",
+  "skipIf": "You want a generic backyard lawn and vegetable garden planner.",
+  "category": "plants",
+  "tags": [
+    "staghorn-fern",
+    "houseplants",
+    "care-log",
+    "photo-journal"
+  ],
+  "platforms": [
+    "ios",
+    "ipados",
+    "watchos"
+  ],
+  "pricing": {
+    "model": "lifetime-option",
+    "label": "Free · $79.99 lifetime",
+    "upfrontPrice": 0,
+    "lifetimePrice": 79.99,
+    "subscriptionPrice": "$29.99/yr optional",
+    "notes": "Free starter plants; optional $79.99 one-time Lifetime Pro (or $29.99/yr) unlocks unlimited plants, photo timelines, and full care reminders."
+  },
+  "developer": "帅 陈",
+  "website": "https://elevenapril.com/staghornpal",
+  "maintainerApp": true,
+  "stores": {
+    "apple": {
+      "id": "6757193004",
+      "bundleId": "com.elevenapril.staghornpal",
+      "url": "https://apps.apple.com/us/app/fern-plant-journal-care/id6757193004",
+      "kind": "software",
+      "storePrice": 0,
+      "formattedPrice": "Free",
+      "rating": 5,
+      "ratingCount": 6,
+      "version": "1.61",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3b/bd/de/3bbdde19-d076-e37e-573e-a2e78c29415a/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/256x256bb.jpg",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b0/86/26/b0862667-d865-49f4-ec94-624eb19ace45/01.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9f/03/bc/9f03bc8c-7ca7-7615-f3c9-37b097fcc39e/02.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9f/71/25/9f712575-2fc7-48ee-094c-b892e2326c77/03.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f7/82/86/f78286f4-0386-adbf-8af6-9172d8399b6c/04.png/320x480bb.jpg"
+      ]
+    },
+    "googlePlay": null,
+    "directUrl": null
+  },
+  "addedAt": "2026-12-08",
+  "verifiedAt": "2026-12-08"
+}
