@@ -1,0 +1,57 @@
+{
+  "slug": "logseq",
+  "name": "Logseq",
+  "tagline": "Open-source local-first outliner and bidirectional knowledge graph stored in plain files.",
+  "summary": "Logseq turns daily bullet outlines, backlinks, flashcards, and PDF highlights into a local Markdown knowledge base you own on disk and can sync via iCloud Drive without a Roam Research bill.",
+  "skipIf": "You prefer long-form prose documents over bullet-point outliners or want instant cloud web editing.",
+  "category": "productivity",
+  "tags": [
+    "open-source",
+    "outliner",
+    "pkm",
+    "local-first"
+  ],
+  "platforms": [
+    "ios",
+    "ipados",
+    "macos",
+    "android",
+    "windows"
+  ],
+  "pricing": {
+    "model": "free-forever",
+    "label": "Free forever",
+    "upfrontPrice": 0,
+    "lifetimePrice": 0,
+    "subscriptionPrice": null,
+    "notes": "Free and open-source local-first knowledge base syncing over iCloud Drive or Git with zero required subscription."
+  },
+  "developer": "Logseq, Inc.",
+  "website": "https://logseq.com",
+  "featured": false,
+  "maintainerApp": false,
+  "stores": {
+    "apple": {
+      "id": "1601013908",
+      "bundleId": "com.logseq.logseq",
+      "url": "https://apps.apple.com/us/app/logseq/id1601013908",
+      "kind": "software",
+      "storePrice": 0,
+      "formattedPrice": "Free",
+      "rating": 4.38,
+      "ratingCount": 266,
+      "version": "0.10.9",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0a/4a/ff/0a4affb6-7f92-b2cf-4e94-9990bb7a5891/AppIcon-1x_U007emarketing-0-7-0-85-220.png/256x256bb.jpg",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource112/v4/b2/b7/a2/b2b7a204-ea67-e56c-345c-1520031c8be1/57836c3f-ad52-4d45-bb62-664393683f74_simulator_screenshot_BA9815EA-001D-4EF3-AB20-40550F1B1C7C.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource112/v4/16/cd/f5/16cdf51e-689b-fedc-fcc1-a82be1dc6780/dd7af733-eb5a-4b72-b54c-f4cc08bb0ff4_simulator_screenshot_AAA5D5F3-E621-4CFE-BF16-80FF4B6B5305.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource122/v4/b4/40/af/b440af50-dcc8-e38e-e23b-a99de14685d4/b2c8eca8-3b66-4a6a-9021-29754c61dd5a_simulator_screenshot_E57B1979-3C84-4CFA-BD3E-2CA8E80004E0.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource122/v4/73/63/ef/7363efdf-b734-ed8d-1cb8-c6bafa0e73b7/1cd3a849-5ab0-45dc-a44d-63ae5d0b88bd_simulator_screenshot_48B996BE-FAB4-42F1-8EE2-CECD3EA0F4DE.png/392x696bb.png"
+      ]
+    },
+    "googlePlay": null,
+    "directUrl": null
+  },
+  "addedAt": "2026-12-08",
+  "verifiedAt": "2026-12-08"
+}

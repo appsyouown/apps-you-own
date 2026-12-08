@@ -1,0 +1,55 @@
+{
+  "slug": "mochi-checklist",
+  "name": "Mochi Checklist",
+  "tagline": "Cozy illustrated checklist with Home Screen and Apple Watch widgets for a $3.99 one-time buy.",
+  "summary": "Mochi pairs playful themes, emoji categories, and glanceable iPhone and Apple Watch checklist widgets with a single low one-time Premium unlock instead of recurring to-do subscriptions.",
+  "skipIf": "You manage complex multi-level work projects requiring Kanban boards, calendar time-blocking, or team sharing.",
+  "category": "productivity",
+  "tags": [
+    "checklists",
+    "widgets",
+    "minimal",
+    "apple-watch"
+  ],
+  "platforms": [
+    "ios",
+    "ipados",
+    "watchos"
+  ],
+  "pricing": {
+    "model": "pay-once",
+    "label": "Free core · $3.99 unlock",
+    "upfrontPrice": 0,
+    "lifetimePrice": 3.99,
+    "subscriptionPrice": null,
+    "notes": "Free tier includes 2 lists and 5 themes; a single $3.99 one-time Premium purchase unlocks unlimited lists and all 101 themes with zero subscription."
+  },
+  "developer": "Guan Feng Lai",
+  "website": "https://alice51849.github.io/mochitodo-support/",
+  "featured": false,
+  "maintainerApp": false,
+  "stores": {
+    "apple": {
+      "id": "6785004775",
+      "bundleId": "com.alice51849.MochiTodo",
+      "url": "https://apps.apple.com/us/app/mochi-cute-checklist/id6785004775",
+      "kind": "software",
+      "storePrice": 0,
+      "formattedPrice": "Free",
+      "rating": 4.21,
+      "ratingCount": 64,
+      "version": "1.0.22",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e3/ba/44/e3ba4457-3100-87a0-bde2-5c88bc04c35c/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/256x256bb.jpg",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/35/60/18/356018f8-122c-9dea-2fb6-53896733b998/01_hero.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/03/b4/11/03b411fa-09ae-103c-fbdf-db87d413e7a0/02_holiday.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/48/a6/b6/48a6b6e1-2b96-1c1e-1df9-9d16d185153e/03_themes.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d9/c6/e4/d9c6e491-d53f-1de4-782a-7e120f872edd/04_widget.png/320x480bb.jpg"
+      ]
+    },
+    "googlePlay": null,
+    "directUrl": null
+  },
+  "addedAt": "2026-12-08",
+  "verifiedAt": "2026-12-08"
+}

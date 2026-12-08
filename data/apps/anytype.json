@@ -1,0 +1,56 @@
+{
+  "slug": "anytype",
+  "name": "Anytype",
+  "tagline": "Local-first, encrypted Notion-style workspace with free peer-to-peer sync across devices.",
+  "summary": "Anytype lets you build linked objects, Kanban boards, galleries, and personal wikis stored locally on your devices with end-to-end encryption and free local peer-to-peer sync or self-hosting.",
+  "skipIf": "You want simple instant web publishing or large shared team databases without learning an object-graph model.",
+  "category": "productivity",
+  "tags": [
+    "notes",
+    "local-first",
+    "notion-alternative",
+    "encrypted"
+  ],
+  "platforms": [
+    "ios",
+    "ipados",
+    "macos",
+    "android"
+  ],
+  "pricing": {
+    "model": "free-forever",
+    "label": "Free forever",
+    "upfrontPrice": 0,
+    "lifetimePrice": 0,
+    "subscriptionPrice": "Optional cloud storage",
+    "notes": "Core local-first app, offline databases, P2P device sync, and self-hosting are free forever; optional paid memberships only expand hosted remote backup storage."
+  },
+  "developer": "Any Association",
+  "website": "https://anytype.io",
+  "featured": false,
+  "maintainerApp": false,
+  "stores": {
+    "apple": {
+      "id": "6449487029",
+      "bundleId": "io.anytype.app",
+      "url": "https://apps.apple.com/us/app/anytype-the-everything-app/id6449487029",
+      "kind": "software",
+      "storePrice": 0,
+      "formattedPrice": "Free",
+      "rating": 4.52,
+      "ratingCount": 254,
+      "version": "0.49.2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/34/21/65/342165f8-30c2-fb4b-fd71-302488afc1fb/AppIcon-0-0-1x_U007epad-0-1-P3-85-220.png/256x256bb.jpg",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c7/d2/88/c7d28881-846c-a1df-4a7d-820d30f0ccc7/1.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cd/44/93/cd44933d-a913-4a5b-6bbf-6db7ddaeffc2/2.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ef/4b/68/ef4b685d-33aa-187d-42aa-e2b9049ffc63/3.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ae/65/44/ae65442f-04a4-731c-8984-d83416e3d5ab/4.jpg/392x696bb.jpg"
+      ]
+    },
+    "googlePlay": null,
+    "directUrl": null
+  },
+  "addedAt": "2026-12-08",
+  "verifiedAt": "2026-12-08"
+}

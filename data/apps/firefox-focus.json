@@ -1,0 +1,55 @@
+{
+  "slug": "firefox-focus",
+  "name": "Firefox Focus",
+  "tagline": "Dedicated one-tap private browser that erases history, cookies, and trackers automatically.",
+  "summary": "Firefox Focus acts as a fast, zero-clutter privacy browser and Safari content blocker that strips ad trackers and clears every session with a single tap, backed by Mozilla completely free.",
+  "skipIf": "You want persistent tabs, saved logins, and synced bookmarks for everyday browsing.",
+  "category": "utilities",
+  "tags": [
+    "open-source",
+    "browser",
+    "privacy",
+    "content-blocker"
+  ],
+  "platforms": [
+    "ios",
+    "ipados",
+    "android"
+  ],
+  "pricing": {
+    "model": "free-forever",
+    "label": "Free forever",
+    "upfrontPrice": 0,
+    "lifetimePrice": 0,
+    "subscriptionPrice": null,
+    "notes": "100% free privacy browser and tracker blocker by Mozilla with zero subscription or in-app purchases."
+  },
+  "developer": "Mozilla",
+  "website": "https://www.mozilla.org/firefox/browsers/mobile/focus/",
+  "featured": false,
+  "maintainerApp": false,
+  "stores": {
+    "apple": {
+      "id": "1055677337",
+      "bundleId": "org.mozilla.ios.Focus",
+      "url": "https://apps.apple.com/us/app/firefox-focus-privacy-browser/id1055677337",
+      "kind": "software",
+      "storePrice": 0,
+      "formattedPrice": "Free",
+      "rating": 4.65,
+      "ratingCount": 83564,
+      "version": "155.0",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/68/db/93/68db9301-1361-2f0e-8514-050819826ffe/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/256x256bb.jpg",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/25/78/6e/25786e15-fde9-c2cf-2246-fbfe7bfba010/2f80bba6-53eb-4456-b4a6-99920bb486bd_01_app_iphone_55_1242x2208.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/6c/b3/c0/6cb3c079-422e-9eb7-b1d2-a7f8b72da083/b6fdeeba-ca07-4b7d-8584-6c32dfeaaad0_02_app_iphone_55_1242x2208.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/7e/43/cd/7e43cd68-b6c9-0eb8-1cb6-bdd81bd4617b/755c2547-7ba4-4e87-897d-26bf0cf0596b_1242x2208bb.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/f3/fa/16/f3fa1674-7cca-5862-fc80-4434e8462a1b/a990d686-e588-46e6-a6a5-ac045cd35f19_04_app_iphone_55_1242x2208.jpg/392x696bb.jpg"
+      ]
+    },
+    "googlePlay": null,
+    "directUrl": null
+  },
+  "addedAt": "2026-12-08",
+  "verifiedAt": "2026-12-08"
+}

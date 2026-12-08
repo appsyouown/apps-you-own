@@ -1,0 +1,54 @@
+{
+  "slug": "2do",
+  "name": "2Do",
+  "tagline": "Power-user GTD task manager with smart lists, focus filters, and multiple sync backends.",
+  "summary": "2Do handles complex checklists, projects, location alerts, custom smart search filters, and CalDAV or Dropbox sync without locking you into a cloud subscription or proprietary server.",
+  "skipIf": "You prefer an ultra-minimal daily checklist or modern real-time team collaboration.",
+  "category": "productivity",
+  "tags": [
+    "tasks",
+    "gtd",
+    "caldav",
+    "checklists"
+  ],
+  "platforms": [
+    "ios",
+    "ipados"
+  ],
+  "pricing": {
+    "model": "pay-once",
+    "label": "$9.99 one-time",
+    "upfrontPrice": 9.99,
+    "lifetimePrice": 9.99,
+    "subscriptionPrice": null,
+    "notes": "Single $9.99 one-time purchase on iPhone and iPad with no recurring subscription fee."
+  },
+  "developer": "Beehive Innovations Services",
+  "website": "https://www.2doapp.com/",
+  "featured": false,
+  "maintainerApp": false,
+  "stores": {
+    "apple": {
+      "id": "1470214600",
+      "bundleId": "com.2doapp.2Do4iOS",
+      "url": "https://apps.apple.com/us/app/2do-to-do-list-task-manager/id1470214600",
+      "kind": "software",
+      "storePrice": 9.99,
+      "formattedPrice": "$9.99",
+      "rating": 4.89,
+      "ratingCount": 209,
+      "version": "4.3.8",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/dc/f5/62/dcf5625d-d536-449d-9ba5-0616597acb1d/Icon2Do-0-0-1x_U007ephone-0-1-0-85-220.png/256x256bb.jpg",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/eb/28/22/eb2822bf-4e61-16aa-e451-78266fe96993/iphone-01-day.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/19/04/c5/1904c5d5-abda-7075-17b7-2c93ad75ab3e/iphone-02-projects.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/45/c8/1a/45c81a8f-18f0-a382-abb6-9a94fad689be/iphone-03-details.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f6/8a/c2/f68ac2ed-d194-1b91-4d03-22908d9ee1b9/iphone-04-search.png/320x480bb.jpg"
+      ]
+    },
+    "googlePlay": null,
+    "directUrl": null
+  },
+  "addedAt": "2026-12-08",
+  "verifiedAt": "2026-12-08"
+}

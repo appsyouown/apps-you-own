@@ -1,0 +1,54 @@
+{
+  "slug": "collanote",
+  "name": "CollaNote",
+  "tagline": "Handwritten Apple Pencil notebook and PDF markup studio with a single one-time Pro unlock.",
+  "summary": "CollaNote combines low-latency Apple Pencil ink, PDF annotation, audio-synced lecture notes, and customizable templates with a generous free tier and a single one-time Premium unlock instead of recurring Goodnotes or Notability fees.",
+  "skipIf": "You prefer plain Markdown typing over stylus handwriting and PDF markup.",
+  "category": "productivity",
+  "tags": [
+    "handwriting",
+    "apple-pencil",
+    "pdf-markup",
+    "study-notes"
+  ],
+  "platforms": [
+    "ios",
+    "ipados"
+  ],
+  "pricing": {
+    "model": "pay-once",
+    "label": "Free core · $13.90 unlock",
+    "upfrontPrice": 0,
+    "lifetimePrice": 13.9,
+    "subscriptionPrice": null,
+    "notes": "Generous free notebook core with a single one-time Premium lifetime unlock (~$13.90 US standard, occasionally discounted) and zero mandatory subscription."
+  },
+  "developer": "Zauberberg Lab Company Limited",
+  "website": "https://www.collanote.com",
+  "featured": true,
+  "maintainerApp": false,
+  "stores": {
+    "apple": {
+      "id": "1540956268",
+      "bundleId": "net.quochuywdm.collanote496",
+      "url": "https://apps.apple.com/us/app/collanote-notes-pdf-markup/id1540956268",
+      "kind": "software",
+      "storePrice": 0,
+      "formattedPrice": "Free",
+      "rating": 4.69,
+      "ratingCount": 15707,
+      "version": "5.1.2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1b/fa/1b/1bfa1bb2-55f8-bec6-a07a-3c8127929bc6/AppIcon_5.0-0-0-1x_U007epad-0-1-0-0-sRGB-GLES2_U002c0-85-220.png/256x256bb.jpg",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2b/55/a4/2b55a491-9ba3-e833-46f8-c1dcb93e5a2f/f7b1c99c-a6cf-4747-ac03-4dbad9c4ca98_1_-_Pens_and_Brushes.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/99/99/79/999979b2-648d-20d8-dee1-9eb3e86fb53e/7336be6b-48a9-4c88-9641-7102c8ec2962_2_-_Ink_And_Audio.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/dd/a2/2a/dda22a59-be78-4036-fbd7-e34c1b7bd879/69e9cad2-1b81-4dab-ae6a-bff5481ed1f4_3_-_Dark__U0026_Light_Mode.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/16/f6/68/16f6689a-2706-0a0c-a0ff-3d5f46c03fac/2a68418a-23eb-4701-8bdd-b0992135f446_4_-_Teaching__U0026_Presenting.png/392x696bb.png"
+      ]
+    },
+    "googlePlay": null,
+    "directUrl": null
+  },
+  "addedAt": "2026-12-08",
+  "verifiedAt": "2026-12-08"
+}

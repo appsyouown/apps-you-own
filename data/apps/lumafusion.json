@@ -1,0 +1,55 @@
+{
+  "slug": "lumafusion",
+  "name": "LumaFusion",
+  "tagline": "Multi-track 4K ProRes and HDR video editor for iPhone and iPad sold for a single purchase.",
+  "summary": "LumaFusion brings six video and audio tracks, magnetic timeline editing, color grading, and external drive workflows to iPhone and iPad for one upfront price instead of a monthly creative suite bill.",
+  "skipIf": "You only cut short vertical clips with preset templates and prefer lightweight social editors.",
+  "category": "creative",
+  "tags": [
+    "video-editing",
+    "4k",
+    "prores",
+    "ipad-pro"
+  ],
+  "platforms": [
+    "ios",
+    "ipados",
+    "android"
+  ],
+  "pricing": {
+    "model": "pay-once",
+    "label": "$29.99 one-time",
+    "upfrontPrice": 29.99,
+    "lifetimePrice": 29.99,
+    "subscriptionPrice": null,
+    "notes": "Sold once for $29.99 on iPhone and iPad with core multitrack editing included and zero mandatory subscription. Optional specialized add-ons (like Storyblocks or Multicam) are separate."
+  },
+  "developer": "Luma Touch LLC",
+  "website": "https://www.luma-touch.com/lumafusion",
+  "featured": true,
+  "maintainerApp": false,
+  "stores": {
+    "apple": {
+      "id": "1062022008",
+      "bundleId": "com.luma-touch.LumaFusion",
+      "url": "https://apps.apple.com/us/app/lumafusion/id1062022008",
+      "kind": "software",
+      "storePrice": 29.99,
+      "formattedPrice": "$29.99",
+      "rating": 4.75,
+      "ratingCount": 24868,
+      "version": "5.6.2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8a/52/45/8a5245e8-55d1-cd55-da16-238df7b0ddca/LumaFusionComposerIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/256x256bb.jpg",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6b/7d/3c/6b7d3cdd-077c-415d-33a7-bf89ccbfaf83/iPhone-en-1-Awards.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4f/8a/e5/4f8ae5cb-ad93-df47-634d-ac2de772f4f4/iPhone-en-2-Timeline.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9f/47/d8/9f47d88d-f355-e850-a2ba-e8ea4810d530/iPhone-en-3-Color.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/47/31/be/4731be69-e148-3337-a8a3-decfbced6629/iPhone-en-4-Effects.png/320x480bb.jpg"
+      ]
+    },
+    "googlePlay": null,
+    "directUrl": null
+  },
+  "addedAt": "2026-12-08",
+  "verifiedAt": "2026-12-08"
+}

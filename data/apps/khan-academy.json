@@ -1,0 +1,56 @@
+{
+  "slug": "khan-academy",
+  "name": "Khan Academy",
+  "tagline": "Nonprofit video courses and interactive exercises across math, science, and economics free.",
+  "summary": "Khan Academy delivers thousands of structured lessons, practice problems, and offline study downloads from elementary math to college calculus and computer science completely free and ad-free.",
+  "skipIf": "You want accredited university certificates or interactive live coding sandboxes on mobile.",
+  "category": "reading",
+  "tags": [
+    "education",
+    "nonprofit",
+    "study",
+    "zero-paywall"
+  ],
+  "platforms": [
+    "ios",
+    "ipados",
+    "android",
+    "web"
+  ],
+  "pricing": {
+    "model": "free-forever",
+    "label": "Free forever",
+    "upfrontPrice": 0,
+    "lifetimePrice": 0,
+    "subscriptionPrice": null,
+    "notes": "100% free nonprofit learning platform with zero subscriptions, zero ads, and zero locked lessons."
+  },
+  "developer": "Khan Academy",
+  "website": "https://www.khanacademy.org/",
+  "featured": false,
+  "maintainerApp": false,
+  "stores": {
+    "apple": {
+      "id": "469863705",
+      "bundleId": "org.khanacademy.Khan-Academy",
+      "url": "https://apps.apple.com/us/app/khan-academy/id469863705",
+      "kind": "software",
+      "storePrice": 0,
+      "formattedPrice": "Free",
+      "rating": 4.57,
+      "ratingCount": 113946,
+      "version": "8.5.2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/13/b3/37/13b337e2-3351-9147-ecee-b6b48674ed31/AppIconDefault-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/256x256bb.jpg",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/6d/95/0a/6d950a24-dab9-cd4d-84d0-9bbb8f63fbd4/2202ea67-fa88-4a35-a215-26e47da28d94_0_APP_IPHONE_55_0.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/f6/ba/14/f6ba1421-5cd5-6be9-27e9-d0fcef00dde8/5b614bf0-8fe3-4734-9af6-093a9c4ede20_1_APP_IPHONE_55_1.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/1d/95/8b/1d958b3a-6db7-c084-407a-c3432e7d52b8/6f94f77f-3431-4f20-8007-d1d44a10f0a1_2_APP_IPHONE_55_2.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/8b/ca/47/8bca474a-78be-33f4-b663-64a65d4e092a/ec539f1f-1de6-4808-b179-c0e2e8a2c2c4_3_APP_IPHONE_55_3.png/392x696bb.png"
+      ]
+    },
+    "googlePlay": null,
+    "directUrl": null
+  },
+  "addedAt": "2026-12-08",
+  "verifiedAt": "2026-12-08"
+}

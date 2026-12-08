@@ -1,0 +1,54 @@
+{
+  "slug": "halide-mark-iii",
+  "name": "Halide Mark III",
+  "tagline": "Pro manual RAW and Process Zero iPhone camera with an explicit one-time lifetime buyout.",
+  "summary": "Halide gives photographers manual focus peaking, histograms, RAW capture, and natural Process Zero rendering that bypasses heavy smartphone sharpening. You can subscribe yearly or buy a permanent one-time license.",
+  "skipIf": "You prefer point-and-shoot computational HDR photos and never adjust shutter speed, ISO, or RAW files.",
+  "category": "creative",
+  "tags": [
+    "camera",
+    "raw",
+    "photography",
+    "manual-controls"
+  ],
+  "platforms": [
+    "ios",
+    "ipados"
+  ],
+  "pricing": {
+    "model": "lifetime-option",
+    "label": "Free · $59.99 lifetime",
+    "upfrontPrice": 0,
+    "lifetimePrice": 59.99,
+    "subscriptionPrice": "~$19.99/yr (optional)",
+    "notes": "7-day free trial with an optional annual membership or an explicit ~$59.99 one-time lifetime purchase so you never have to subscribe."
+  },
+  "developer": "Lux Optics Incorporated",
+  "website": "https://halide.cam",
+  "featured": false,
+  "maintainerApp": false,
+  "stores": {
+    "apple": {
+      "id": "885697368",
+      "bundleId": "com.chromanoir.Zeit",
+      "url": "https://apps.apple.com/us/app/halide-mark-iii-pro-camera/id885697368",
+      "kind": "software",
+      "storePrice": 0,
+      "formattedPrice": "Free",
+      "rating": 4.45,
+      "ratingCount": 13760,
+      "version": "3.4.1",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/46/d4/33/46d4336a-869b-793a-da6f-47141d6c55b0/titanium-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/256x256bb.jpg",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/53/55/6a/53556af7-0831-9684-ef81-792950fa8b8e/5ffe57d2-d636-4b17-bbdb-bc4be089574c_55_App_Store_Screen_1.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9c/17/2c/9c172c2f-16d2-da0e-f90a-1c1c05165eb9/786972e1-d2b2-4411-b7f6-9f8591e595f6_Untitled-2.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cf/b2/70/cfb270c6-72cc-584b-ead9-109b54c8fd78/113a60cb-733d-499d-a4a3-718ec45d2f23_55_App_Store_Screen_8.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/19/d8/73/19d87379-6ed5-5421-f549-1a21179fe193/8c05f609-feba-4c0e-9a84-4eb7559caee9_55_App_Store_Screen_3.png/392x696bb.png"
+      ]
+    },
+    "googlePlay": null,
+    "directUrl": null
+  },
+  "addedAt": "2026-12-08",
+  "verifiedAt": "2026-12-08"
+}

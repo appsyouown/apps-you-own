@@ -1,0 +1,58 @@
+{
+  "slug": "microsoft-to-do",
+  "name": "Microsoft To Do",
+  "tagline": "Clean daily planner, shared lists, and reminders synced free across Apple, Windows, and web.",
+  "summary": "Microsoft To Do pairs a focused My Day planner, recurring due dates, subtasks, and shared household or shopping lists completely free with instant sync across iPhone, iPad, Mac, and PC.",
+  "skipIf": "You want local-only privacy without a Microsoft account or deep Apple Reminders/Shortcuts integration.",
+  "category": "productivity",
+  "tags": [
+    "tasks",
+    "cross-platform",
+    "shared-lists",
+    "zero-paywall"
+  ],
+  "platforms": [
+    "ios",
+    "ipados",
+    "macos",
+    "android",
+    "windows",
+    "web"
+  ],
+  "pricing": {
+    "model": "free-forever",
+    "label": "Free forever",
+    "upfrontPrice": 0,
+    "lifetimePrice": 0,
+    "subscriptionPrice": null,
+    "notes": "100% free personal task manager with cross-platform cloud sync and zero subscription required."
+  },
+  "developer": "Microsoft Corporation",
+  "website": "https://to-do.office.com/",
+  "featured": false,
+  "maintainerApp": false,
+  "stores": {
+    "apple": {
+      "id": "1212616790",
+      "bundleId": "com.microsoft.to-do",
+      "url": "https://apps.apple.com/us/app/microsoft-to-do/id1212616790",
+      "kind": "software",
+      "storePrice": 0,
+      "formattedPrice": "Free",
+      "rating": 4.72,
+      "ratingCount": 271404,
+      "version": "2.184",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cf/ad/c9/cfadc937-8c14-8c9e-e7e9-9f4f5a2a8167/To-Do-AppStore-0-1x_U007emarketing-0-11-0-sRGB-85-220-0.png/256x256bb.jpg",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/c7/d5/02/c7d5020a-288b-8c9b-5a20-52c70352d104/pr_source.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/e7/36/25/e73625a1-e763-2a71-bb80-1ef87fcc4d38/pr_source.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/1a/87/43/1a8743b9-bd5d-c998-a40e-ab2394c00e5a/pr_source.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/64/88/08/64880887-49cd-a291-a2e5-3e903a8ef989/pr_source.png/392x696bb.png"
+      ]
+    },
+    "googlePlay": null,
+    "directUrl": null
+  },
+  "addedAt": "2026-12-08",
+  "verifiedAt": "2026-12-08"
+}

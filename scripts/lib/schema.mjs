@@ -73,6 +73,9 @@ export function validateApp(app, categorySlugs, fileName = '') {
       errors.push(`${ctx}Missing pricing.notes`);
     }
   }
+  if (app.featured !== undefined && typeof app.featured !== 'boolean') {
+    errors.push(`${ctx}featured must be a boolean`);
+  }
   if (!app.developer || typeof app.developer !== 'string') {
     errors.push(`${ctx}Missing developer`);
   }

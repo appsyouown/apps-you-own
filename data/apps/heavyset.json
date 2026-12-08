@@ -1,0 +1,53 @@
+{
+  "slug": "heavyset",
+  "name": "HeavySet",
+  "tagline": "Fast weightlifting and strength-training log with 1RM progression charts for a one-time unlock.",
+  "summary": "HeavySet replaces $60/yr gym subscriptions with rapid set logging, automatic plate calculators, rest timers, estimated 1RM graphs, and Apple Health sync for a single one-time Pro unlock.",
+  "skipIf": "You want AI-generated daily workout routines or social follower feeds rather than a fast personal lifting log.",
+  "category": "health",
+  "tags": [
+    "gym",
+    "weightlifting",
+    "strength",
+    "apple-health"
+  ],
+  "platforms": [
+    "ios"
+  ],
+  "pricing": {
+    "model": "pay-once",
+    "label": "Free core · $19.99 unlock",
+    "upfrontPrice": 0,
+    "lifetimePrice": 19.99,
+    "subscriptionPrice": null,
+    "notes": "Free starter logging with a single $19.99 one-time Pro unlock for unlimited routines and charts. Zero recurring gym subscription."
+  },
+  "developer": "Runloop Ltd",
+  "website": "https://www.heavyset.app",
+  "featured": true,
+  "maintainerApp": false,
+  "stores": {
+    "apple": {
+      "id": "1171500310",
+      "bundleId": "com.runloop.heavyset",
+      "url": "https://apps.apple.com/us/app/heavyset-gym-workout-log/id1171500310",
+      "kind": "software",
+      "storePrice": 0,
+      "formattedPrice": "Free",
+      "rating": 4.56,
+      "ratingCount": 1275,
+      "version": "2026.1",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/eb/17/de/eb17de71-4f25-efaa-9726-b419c892502d/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/256x256bb.jpg",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/b4/cd/32/b4cd3219-b30f-3794-e367-87981e752db4/mzl.fsvgrbvx.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/b6/1e/45/b61e459b-55c8-b84e-ee72-db1a28ff4292/mzl.qjfbjaet.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/73/3e/34/733e3442-afe3-b671-022c-d1c082ff4462/mzl.nnzwkzve.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/de/89/82/de898240-9677-5ce2-b1c2-1f13f51bb992/mzl.crfsdnzu.png/392x696bb.png"
+      ]
+    },
+    "googlePlay": null,
+    "directUrl": null
+  },
+  "addedAt": "2026-12-08",
+  "verifiedAt": "2026-12-08"
+}

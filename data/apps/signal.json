@@ -1,0 +1,57 @@
+{
+  "slug": "signal",
+  "name": "Signal",
+  "tagline": "Nonprofit, open-source end-to-end encrypted messenger and calling app free forever.",
+  "summary": "Signal provides audited end-to-end encrypted chats, group calls, disappearing messages, and username privacy funded entirely by a 501(c)(3) nonprofit with zero ads, trackers, or subscription tiers.",
+  "skipIf": "Your contacts will not install a separate messaging app outside iMessage or WhatsApp.",
+  "category": "utilities",
+  "tags": [
+    "open-source",
+    "privacy",
+    "encrypted",
+    "messaging"
+  ],
+  "platforms": [
+    "ios",
+    "ipados",
+    "macos",
+    "android",
+    "windows"
+  ],
+  "pricing": {
+    "model": "free-forever",
+    "label": "Free forever",
+    "upfrontPrice": 0,
+    "lifetimePrice": 0,
+    "subscriptionPrice": null,
+    "notes": "100% free, open-source, nonprofit-funded encrypted messenger with optional voluntary donations only."
+  },
+  "developer": "Signal Messenger, LLC",
+  "website": "https://signal.org/",
+  "featured": false,
+  "maintainerApp": false,
+  "stores": {
+    "apple": {
+      "id": "874139669",
+      "bundleId": "org.whispersystems.signal",
+      "url": "https://apps.apple.com/us/app/signal-private-messenger/id874139669",
+      "kind": "software",
+      "storePrice": 0,
+      "formattedPrice": "Free",
+      "rating": 4.73,
+      "ratingCount": 1125702,
+      "version": "8.39.1",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f1/ef/bd/f1efbdad-d24b-c242-5cd9-970a15de8904/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-85-220.png/256x256bb.jpg",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8f/f9/29/8ff9299e-a322-e85e-8a8e-dd618fbe8125/5.5_Privacy.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fa/af/35/faaf353c-d6f6-bb00-4780-7e801ed38926/5.5_DisappearingMessages.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/24/38/7d/24387d33-e49e-679b-24e2-46aa57aa0425/5.5_VideoCalling.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6e/31/04/6e3104fd-557a-52f2-5dbd-83015f3276c2/5.5_Stories.png/392x696bb.png"
+      ]
+    },
+    "googlePlay": null,
+    "directUrl": null
+  },
+  "addedAt": "2026-12-08",
+  "verifiedAt": "2026-12-08"
+}

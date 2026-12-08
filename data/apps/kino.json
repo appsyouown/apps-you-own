@@ -1,0 +1,54 @@
+{
+  "slug": "kino",
+  "name": "Kino",
+  "tagline": "Pro cinema video camera for iPhone with instant LUT grades and manual controls for $9.99 once.",
+  "summary": "Built by the makers of Halide, Kino pairs 180-degree shutter auto-motion, Apple Log recording, and filmmaker-crafted Instant Grade color presets in a single one-time purchase with zero subscription.",
+  "skipIf": "You want an all-in-one timeline editor or rarely shoot manual video beyond Apple Camera defaults.",
+  "category": "creative",
+  "tags": [
+    "video-camera",
+    "cinema",
+    "apple-log",
+    "luts"
+  ],
+  "platforms": [
+    "ios",
+    "ipados"
+  ],
+  "pricing": {
+    "model": "pay-once",
+    "label": "$9.99 one-time",
+    "upfrontPrice": 9.99,
+    "lifetimePrice": 9.99,
+    "subscriptionPrice": null,
+    "notes": "Single $9.99 upfront purchase with all filmmaker LUTs, manual tools, and Apple Log recording included and no recurring subscription."
+  },
+  "developer": "Lux Optics Incorporated",
+  "website": "https://shotwithkino.com",
+  "featured": false,
+  "maintainerApp": false,
+  "stores": {
+    "apple": {
+      "id": "6472380172",
+      "bundleId": "camera.lux.kino",
+      "url": "https://apps.apple.com/us/app/kino-pro-video-camera/id6472380172",
+      "kind": "software",
+      "storePrice": 9.99,
+      "formattedPrice": "$9.99",
+      "rating": 4.73,
+      "ratingCount": 2027,
+      "version": "1.4.3",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8d/df/57/8ddf5799-ae9f-c92a-967d-70e14e36d4da/AppIcon-0-0-1x_U007ephone-0-1-0-0-sRGB-85-220.png/256x256bb.jpg",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1d/98/2b/1d982b27-1094-dcf8-4da8-d4a7f2da65d5/d268a7f7-d078-44b1-a9a4-a5a43be65292_1.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3d/90/b3/3d90b3aa-46be-bf39-80b9-b3923f72ced8/bd081660-87e9-4570-9a89-3d5d69ee0a5b_2.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7c/38/47/7c38470e-3679-fede-6823-c4c98cc0d93f/12f21088-2532-4801-ba1b-40ddb7efba7a_3.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f5/d9/27/f5d927a2-a914-5ed6-2ae5-fc79397f2df0/70596225-6550-4c3f-a645-e771e5ef2dc8_4.png/392x696bb.png"
+      ]
+    },
+    "googlePlay": null,
+    "directUrl": null
+  },
+  "addedAt": "2026-12-08",
+  "verifiedAt": "2026-12-08"
+}

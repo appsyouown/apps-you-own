@@ -1,0 +1,54 @@
+{
+  "slug": "tailscale",
+  "name": "Tailscale",
+  "tagline": "Zero-config WireGuard mesh VPN connecting your personal Apple and home devices free.",
+  "summary": "Tailscale creates a private encrypted WireGuard mesh between your iPhone, iPad, Mac, NAS, and home server in minutes without port forwarding, free for personal use up to 100 devices.",
+  "skipIf": "You are looking for a commercial streaming-unblock VPN to spoof countries rather than private device networking.",
+  "category": "utilities",
+  "tags": [
+    "vpn",
+    "wireguard",
+    "networking",
+    "self-hosted"
+  ],
+  "platforms": [
+    "ios",
+    "ipados",
+    "macos",
+    "android",
+    "windows"
+  ],
+  "pricing": {
+    "model": "free-forever",
+    "label": "Free forever",
+    "upfrontPrice": 0,
+    "lifetimePrice": 0,
+    "subscriptionPrice": "Team plans optional",
+    "notes": "Personal tier is free forever for up to 3 users and 100 devices across iOS, iPadOS, macOS, Linux, and Windows."
+  },
+  "developer": "Tailscale Inc.",
+  "website": "https://tailscale.com",
+  "featured": false,
+  "maintainerApp": false,
+  "stores": {
+    "apple": {
+      "id": "1470499037",
+      "bundleId": "io.tailscale.ipn.ios",
+      "url": "https://apps.apple.com/us/app/tailscale/id1470499037",
+      "kind": "software",
+      "storePrice": 0,
+      "formattedPrice": "Free",
+      "rating": 4.39,
+      "ratingCount": 821,
+      "version": "1.106.4",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/21/eb/48/21eb480a-1232-57a7-3f4e-b7548e5911c0/AppIcon-0-0-1x_U007epad-0-0-0-1-0-85-220.png/256x256bb.jpg",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/dd/67/1a/dd671a06-89b0-cba4-2931-dda74f6c6d17/8f843374-afb2-4a74-af05-4d2b051dbf55_iOS_redesign_smaller__U00281_U0029.png/392x696bb.png"
+      ]
+    },
+    "googlePlay": null,
+    "directUrl": null
+  },
+  "addedAt": "2026-12-08",
+  "verifiedAt": "2026-12-08"
+}

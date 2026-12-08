@@ -1,0 +1,54 @@
+{
+  "slug": "pixelmator-classic-ios",
+  "name": "Pixelmator Classic",
+  "tagline": "Layer-based image editor and retouching studio for iPhone and iPad for a single $9.99 buy.",
+  "summary": "Pixelmator Classic brings multi-layer compositing, repair brushes, color adjustments, and Photoshop PSD compatibility to iPhone and iPad for one upfront payment without a Creative Cloud plan.",
+  "skipIf": "You want the latest desktop-class AI masking and vector studio tools found in macOS Pixelmator Pro.",
+  "category": "creative",
+  "tags": [
+    "image-editor",
+    "layers",
+    "psd",
+    "retouching"
+  ],
+  "platforms": [
+    "ios",
+    "ipados"
+  ],
+  "pricing": {
+    "model": "pay-once",
+    "label": "$9.99 one-time",
+    "upfrontPrice": 9.99,
+    "lifetimePrice": 9.99,
+    "subscriptionPrice": null,
+    "notes": "Single $9.99 one-time App Store purchase for iPhone and iPad with zero recurring subscription."
+  },
+  "developer": "Apple",
+  "website": "https://www.pixelmator.com/ios/",
+  "featured": false,
+  "maintainerApp": false,
+  "stores": {
+    "apple": {
+      "id": "924695435",
+      "bundleId": "com.pixelmatorteam.pixelmator.touch",
+      "url": "https://apps.apple.com/us/app/pixelmator-classic-ios/id924695435",
+      "kind": "software",
+      "storePrice": 9.99,
+      "formattedPrice": "$9.99",
+      "rating": 4.44,
+      "ratingCount": 1235,
+      "version": "3.1.18",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f8/1d/05/f81d0598-c04b-aac5-1048-47ef376a6e90/AppIcon-0-0-1x_U007emarketing-0-7-0-0-0-85-220.png/256x256bb.jpg",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d0/01/42/d001424e-caa4-146e-2f8b-086edeba555b/d38cd402-178e-4fa7-b2a9-e4fd3d8ddfa7_iOS-5.5-main-light.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/72/f2/4f/72f24f3d-933b-be23-6793-ea034ae02ef7/dd3c30cb-b832-492c-b74f-18d692912117_foriSO-5.5-layers.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ae/a5/27/aea52704-6e40-c4bf-5d8a-5f881fe09449/399330e9-5008-452b-be3d-cf9a14cffe86_iOS-5.5-text-light.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/76/11/b1/7611b17d-2276-5e28-4922-4998da6f4d25/e0b32b1e-e01a-4b41-aeaf-eaf70a73b3af_foriSO-5.5-color-adjustments.png/392x696bb.png"
+      ]
+    },
+    "googlePlay": null,
+    "directUrl": null
+  },
+  "addedAt": "2026-12-08",
+  "verifiedAt": "2026-12-08"
+}

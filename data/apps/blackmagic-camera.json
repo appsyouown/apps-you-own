@@ -1,0 +1,55 @@
+{
+  "slug": "blackmagic-camera",
+  "name": "Blackmagic Camera",
+  "tagline": "Cinema-grade manual iPhone and iPad video camera with ProRes, LUTs, and DaVinci workflow free.",
+  "summary": "Blackmagic Camera brings broadcast HUD controls, frame rate, shutter angle, zebra guides, timecode, and Apple Log ProRes recording to iPhone and iPad completely free with zero ads or subscription paywalls.",
+  "skipIf": "You want a casual one-tap camera app without exposure meters, scopes, or cinema menus.",
+  "category": "creative",
+  "tags": [
+    "video-camera",
+    "prores",
+    "filmmaking",
+    "zero-paywall"
+  ],
+  "platforms": [
+    "ios",
+    "ipados",
+    "android"
+  ],
+  "pricing": {
+    "model": "free-forever",
+    "label": "Free forever",
+    "upfrontPrice": 0,
+    "lifetimePrice": 0,
+    "subscriptionPrice": null,
+    "notes": "100% free download with all cinema camera controls unlocked and zero mandatory subscription or watermark."
+  },
+  "developer": "Blackmagic Design Inc",
+  "website": "https://www.blackmagicdesign.com/products/blackmagiccamera",
+  "featured": true,
+  "maintainerApp": false,
+  "stores": {
+    "apple": {
+      "id": "6449580241",
+      "bundleId": "com.blackmagic-design.DaVinciCamera",
+      "url": "https://apps.apple.com/us/app/blackmagic-camera/id6449580241",
+      "kind": "software",
+      "storePrice": 0,
+      "formattedPrice": "Free",
+      "rating": 4.82,
+      "ratingCount": 25623,
+      "version": "3.5.4",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4f/cb/e1/4fcbe1d6-2f8e-6812-ca75-7fa26da439d4/AppIcon-0-0-1x_U007epad-0-9-0-85-220.png/256x256bb.jpg",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ef/45/b6/ef45b6e6-d8f9-5266-2c79-6741124c266c/5e275a60-9b80-4a07-b80e-29f211424d93_01_Camera_Recording.jpg/406x228bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bb/ff/de/bbffdec1-e9a9-0e5a-ae4e-cf1e0245c11b/0dcff140-b261-4c92-bcaf-a724e49f2fe3_02_Camera_ISO.jpg/406x228bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/30/2d/bf/302dbf6d-f94f-82e7-049b-f5c3ff7963b9/4e6800df-1f4e-4fd5-a583-d04b9aab0dfb_03_Camera_Focus_Assist.jpg/406x228bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7c/bb/6d/7cbb6dbe-ed28-6893-2267-6fe0e991677d/bb881f2c-99ce-4380-97bf-58701ad7d163_04_Camera_Slate.jpg/406x228bb.jpg"
+      ]
+    },
+    "googlePlay": null,
+    "directUrl": null
+  },
+  "addedAt": "2026-12-08",
+  "verifiedAt": "2026-12-08"
+}

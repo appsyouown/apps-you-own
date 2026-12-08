@@ -1,0 +1,56 @@
+{
+  "slug": "simplex-chat",
+  "name": "SimpleX Chat",
+  "tagline": "Open-source private messenger with zero user IDs, no phone number required, and free use.",
+  "summary": "SimpleX Chat eliminates even random user identifiers from network metadata, letting you connect via one-time invite links with multiple chat profiles, independent security audits, and zero subscription.",
+  "skipIf": "You want mainstream contact discovery via phone book sync or seamless multi-device cloud history.",
+  "category": "utilities",
+  "tags": [
+    "open-source",
+    "privacy",
+    "messaging",
+    "no-account"
+  ],
+  "platforms": [
+    "ios",
+    "ipados",
+    "macos",
+    "android"
+  ],
+  "pricing": {
+    "model": "free-forever",
+    "label": "Free forever",
+    "upfrontPrice": 0,
+    "lifetimePrice": 0,
+    "subscriptionPrice": null,
+    "notes": "100% free and open-source private messenger with zero subscription, ads, or required phone number."
+  },
+  "developer": "SimpleX Chat",
+  "website": "https://simplex.chat",
+  "featured": false,
+  "maintainerApp": false,
+  "stores": {
+    "apple": {
+      "id": "1605771084",
+      "bundleId": "chat.simplex.app",
+      "url": "https://apps.apple.com/us/app/simplex-chat-secure-messenger/id1605771084",
+      "kind": "software",
+      "storePrice": 0,
+      "formattedPrice": "Free",
+      "rating": 4.24,
+      "ratingCount": 285,
+      "version": "7.1.6",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a1/62/af/a162af43-f7bb-c990-bec8-04a0bac7374f/AppIcon-0-0-1x_U007emarketing-0-0-0-11-0-0-85-220.png/256x256bb.jpg",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d4/8b/0c/d48b0c83-85fd-e607-0711-51bd3d52c2a2/43c5f49a-0866-42b6-afe8-760bbdc46f36_App_store_sml_1.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d2/a1/16/d2a11652-7b8d-b782-7c99-2583dade4e96/e7aae99f-b87d-4f7b-9f03-d471a61548e7_App_store_sml_2.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/55/6c/7a/556c7ab8-ac82-de63-dafd-8ec03b5d46a8/8ecf96af-bad2-4b7f-8ea6-ec64b1866906_App_store_sml_3.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/29/8a/36/298a36bc-a601-3157-1b05-e07b84597d1b/07a84691-18fd-4bce-a5a9-0de11a371627_App_store_sml_4.jpg/392x696bb.jpg"
+      ]
+    },
+    "googlePlay": null,
+    "directUrl": null
+  },
+  "addedAt": "2026-12-08",
+  "verifiedAt": "2026-12-08"
+}

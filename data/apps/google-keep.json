@@ -1,0 +1,56 @@
+{
+  "slug": "google-keep",
+  "name": "Google Keep",
+  "tagline": "Fast sticky-note capture, voice memos, and shared checklists synced free across platforms.",
+  "summary": "Google Keep captures quick notes, color-coded checklists, photos with OCR text extraction, and shared grocery lists instantly across iPhone, iPad, Android, and desktop browsers for free.",
+  "skipIf": "You need nested folders, Markdown formatting, or offline local-first privacy away from Google accounts.",
+  "category": "productivity",
+  "tags": [
+    "notes",
+    "checklists",
+    "cross-platform",
+    "zero-paywall"
+  ],
+  "platforms": [
+    "ios",
+    "ipados",
+    "android",
+    "web"
+  ],
+  "pricing": {
+    "model": "free-forever",
+    "label": "Free forever",
+    "upfrontPrice": 0,
+    "lifetimePrice": 0,
+    "subscriptionPrice": null,
+    "notes": "100% free note and checklist app with zero subscription tier or feature paywall."
+  },
+  "developer": "Google",
+  "website": "https://keep.google.com/",
+  "featured": false,
+  "maintainerApp": false,
+  "stores": {
+    "apple": {
+      "id": "1029207872",
+      "bundleId": "com.google.Keep",
+      "url": "https://apps.apple.com/us/app/google-keep-notes-and-lists/id1029207872",
+      "kind": "software",
+      "storePrice": 0,
+      "formattedPrice": "Free",
+      "rating": 4.58,
+      "ratingCount": 29047,
+      "version": "2.2026.48100",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b1/c0/5d/b1c05da8-77b7-2d4e-b155-effad05b6301/keep_2026_ios-0-0-1x_U007epad-0-0-0-1-0-0-0-85-220.png/256x256bb.jpg",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1c/88/6b/1c886be6-e86d-e148-43be-f59ae9ddb3fa/4ae13ad7-295e-4498-a9be-11da1aa330ba_APP_IPHONE_55-0.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/49/ba/dc/49badc48-afc5-e6c4-f12e-1cace7c3b6e2/314da5ab-d457-48d4-993c-84b670c863cf_APP_IPHONE_55-1.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f1/4f/4e/f14f4e9d-c483-6399-c0b1-9d770d6cd83d/1f59a6f1-f823-4869-82c6-65a1a96c00e1_APP_IPHONE_55-2.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1b/6d/37/1b6d3776-8e74-43db-bf60-1fcbc02aeba4/7a463167-8681-44b9-acd1-3de20deb9573_APP_IPHONE_55-3.png/392x696bb.png"
+      ]
+    },
+    "googlePlay": null,
+    "directUrl": null
+  },
+  "addedAt": "2026-12-08",
+  "verifiedAt": "2026-12-08"
+}

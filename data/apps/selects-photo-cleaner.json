@@ -1,0 +1,54 @@
+{
+  "slug": "selects-photo-cleaner",
+  "name": "Selects Photo Cleaner",
+  "tagline": "Smart photoshoot grouping and swipe curation for your Apple Photos library, 100% free.",
+  "summary": "Selects groups your camera roll by photoshoot, month, or map location so you can swipe through keepers, favorites, and discards completely offline without weekly storage-cleaner subscriptions.",
+  "skipIf": "You need deep video compression or contact-merging tools beyond photo library curation.",
+  "category": "utilities",
+  "tags": [
+    "photo-cleaner",
+    "photos",
+    "offline",
+    "zero-paywall"
+  ],
+  "platforms": [
+    "ios",
+    "ipados"
+  ],
+  "pricing": {
+    "model": "free-forever",
+    "label": "Free forever",
+    "upfrontPrice": 0,
+    "lifetimePrice": 0,
+    "subscriptionPrice": null,
+    "notes": "Every feature is 100% free forever with zero trials, zero locked screens, and zero subscriptions (optional tip jar only)."
+  },
+  "developer": "VACLAV TRNKA",
+  "website": "https://vaclavtrnka.cz/selects/",
+  "featured": false,
+  "maintainerApp": false,
+  "stores": {
+    "apple": {
+      "id": "6790501172",
+      "bundleId": "cz.vaskiscz.selects",
+      "url": "https://apps.apple.com/us/app/selects-photo-cleaner/id6790501172",
+      "kind": "software",
+      "storePrice": 0,
+      "formattedPrice": "Free",
+      "rating": 4.95,
+      "ratingCount": 69,
+      "version": "2.5.0",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/eb/8d/e1/eb8de19d-eb88-46da-85c1-869d3cf349ea/Selects-icon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.jpg",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3d/b4/3c/3db43c7a-019a-6d5e-26aa-2633840d7c02/01-review.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/32/b3/8b/32b38b9a-175b-19e2-9d1c-e25db4044195/02-swipe.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a7/1a/7a/a71a7aae-70c5-a179-14a0-10e9cf498537/03-free.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/65/6e/af/656eaf5f-50e2-2485-ec5f-d3f5c6ab8a36/04-compress.jpg/320x480bb.jpg"
+      ]
+    },
+    "googlePlay": null,
+    "directUrl": null
+  },
+  "addedAt": "2026-12-08",
+  "verifiedAt": "2026-12-08"
+}

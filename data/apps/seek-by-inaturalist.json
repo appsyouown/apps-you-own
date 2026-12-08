@@ -1,0 +1,55 @@
+{
+  "slug": "seek-by-inaturalist",
+  "name": "Seek by iNaturalist",
+  "tagline": "Instant offline camera ID for plants, insects, birds, and wildlife, 100% free and nonprofit.",
+  "summary": "Built by the nonprofit iNaturalist team, Seek identifies plants, flowers, mushrooms, and wildlife live through your iPhone camera with kid-safe privacy, badges, and zero subscriptions or scan limits.",
+  "skipIf": "You need ongoing indoor plant watering reminders and multi-year care logs rather than live species identification.",
+  "category": "plants",
+  "tags": [
+    "plants",
+    "wildlife",
+    "nonprofit",
+    "zero-paywall"
+  ],
+  "platforms": [
+    "ios",
+    "ipados",
+    "android"
+  ],
+  "pricing": {
+    "model": "free-forever",
+    "label": "Free forever",
+    "upfrontPrice": 0,
+    "lifetimePrice": 0,
+    "subscriptionPrice": null,
+    "notes": "100% free, ad-free, nonprofit citizen-science nature identifier with no account required and zero subscription."
+  },
+  "developer": "iNaturalist",
+  "website": "https://www.inaturalist.org/pages/seek_app",
+  "featured": true,
+  "maintainerApp": false,
+  "stores": {
+    "apple": {
+      "id": "1353224144",
+      "bundleId": "org.inaturalist.iNatLite",
+      "url": "https://apps.apple.com/us/app/seek-by-inaturalist/id1353224144",
+      "kind": "software",
+      "storePrice": 0,
+      "formattedPrice": "Free",
+      "rating": 4.75,
+      "ratingCount": 30925,
+      "version": "2.18.3",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f2/a7/96/f2a796e7-db4e-40a3-f757-e7dd69d8a981/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/256x256bb.jpg",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource114/v4/30/9b/37/309b3775-6975-8bee-fa2d-38d49ab67dec/46fc4e87-fa48-4f86-9bae-42a59bf2e2b0_iPhone8Plus-1.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple114/v4/89/0e/76/890e76cd-a0d9-419a-056e-72e0397425c4/pr_source.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple114/v4/af/2e/95/af2e954d-af36-8999-8124-58486b9f3ee0/pr_source.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple114/v4/65/a4/79/65a479b6-1535-9a20-deb9-abc7f610272e/pr_source.png/392x696bb.png"
+      ]
+    },
+    "googlePlay": null,
+    "directUrl": null
+  },
+  "addedAt": "2026-12-08",
+  "verifiedAt": "2026-12-08"
+}

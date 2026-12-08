@@ -33,7 +33,7 @@ function todayIso() {
 function popularityScore(app) {
   const rating = app.stores?.apple?.rating ?? 4.5;
   const count = Math.min(app.stores?.apple?.ratingCount ?? 0, 80000);
-  // Balanced score rewarding iconic indie pay-once ownership without megacorp review counts monopolizing top slots
+  // Balanced score rewarding iconic indie pay-once ownership & Editor's Picks without megacorp review counts monopolizing top slots
   const volumeWeight = Math.log10(count + 10);
   const ownershipBonus =
     app.pricing.model === 'pay-once'
@@ -41,7 +41,8 @@ function popularityScore(app) {
       : app.pricing.model === 'lifetime-option'
         ? 1.05
         : 0.94;
-  return Number((rating * volumeWeight * ownershipBonus).toFixed(3));
+  const featuredBonus = app.featured ? 1.15 : 1.0;
+  return Number((rating * volumeWeight * ownershipBonus * featuredBonus).toFixed(3));
 }
 
 function escapeMd(text) {
@@ -55,6 +56,7 @@ function formatPlatforms(platforms) {
 function generateReadme({ apps, categories, activeDeals, today }) {
   const counts = {
     total: apps.length,
+    featured: apps.filter((a) => a.featured).length,
     payOnce: apps.filter((a) => a.pricing.model === 'pay-once').length,
     freeForever: apps.filter((a) => a.pricing.model === 'free-forever').length,
     lifetimeOption: apps.filter((a) => a.pricing.model === 'lifetime-option').length,
@@ -67,7 +69,7 @@ function generateReadme({ apps, categories, activeDeals, today }) {
   lines.push('');
   lines.push(`**Browse the interactive directory and live deals at [appsyouown.com](https://appsyouown.com)**`);
   lines.push('');
-  lines.push(`- **${counts.total} verified apps** (${counts.payOnce} Pay Once, ${counts.lifetimeOption} Lifetime Option, ${counts.freeForever} Free Forever)`);
+  lines.push(`- **${counts.total} verified apps** (${counts.featured} Editor's Picks · ${counts.payOnce} Pay Once, ${counts.lifetimeOption} Lifetime Option, ${counts.freeForever} Free Forever)`);
   lines.push(`- **${activeDeals.length} active deals** tracked daily (expired offers archive automatically, zero dead promo codes)`);
   lines.push(`- **Shared open database**: every entry in \`data/apps/\` powers both this README and [appsyouown.com](https://appsyouown.com) via [\`dist/catalog.json\`](dist/catalog.json)`);
   lines.push(`- **Want to add an app or a live discount?** [Submit an app](https://github.com/appsyouown/apps-you-own/issues/new?template=submit-app.yml) or [submit a deal](https://github.com/appsyouown/apps-you-own/issues/new?template=submit-deal.yml) or open a Pull Request (see [CONTRIBUTING.md](CONTRIBUTING.md)).`);
@@ -120,7 +122,10 @@ function generateReadme({ apps, categories, activeDeals, today }) {
     lines.push('| App | Pricing | Platforms | What it does |');
     lines.push('| --- | --- | --- | --- |');
     for (const app of catApps) {
-      const suffix = app.maintainerApp ? ' <sup>*</sup>' : '';
+      const badges = [];
+      if (app.featured) badges.push('★');
+      if (app.maintainerApp) badges.push('<sup>*</sup>');
+      const suffix = badges.length ? ' ' + badges.join(' ') : '';
       const link = `[**${escapeMd(app.name)}**](https://appsyouown.com/app/${app.slug})${suffix}`;
       const pricingCol = `${PRICING_BADGES[app.pricing.model]} (${escapeMd(app.pricing.label)})`;
       lines.push(`| ${link} | ${pricingCol} | ${formatPlatforms(app.platforms)} | ${escapeMd(app.tagline)} |`);
@@ -130,7 +135,7 @@ function generateReadme({ apps, categories, activeDeals, today }) {
 
   lines.push('---');
   lines.push('');
-  lines.push('<sup>*</sup> Transparently marked as an app built by the directory maintainers. Maintainer apps follow the exact same ownership rules and are capped below 15% of the catalog.');
+  lines.push('★ Editor\'s Pick · <sup>*</sup> Transparently marked as an app built by the directory maintainers. Maintainer apps follow the exact same ownership rules and are capped below 15% of the catalog.');
   lines.push('');
   lines.push(`*Auto-generated from \`data/\` on ${today}. Edit files in \`data/apps/\` or \`data/deals.json\` and run \`npm run build\`.*`);
   lines.push('');
@@ -186,6 +191,7 @@ async function main() {
   const apps = rawApps
     .map((app) => ({
       ...app,
+      featured: Boolean(app.featured),
       popularityScore: popularityScore(app),
       activeDeals: activeByApp.get(app.slug) ?? [],
       dealHistory: historyByApp.get(app.slug) ?? [],
@@ -198,6 +204,7 @@ async function main() {
     updatedDate: today,
     stats: {
       totalApps: apps.length,
+      featuredCount: apps.filter((a) => a.featured).length,
       payOnceCount: apps.filter((a) => a.pricing.model === 'pay-once').length,
       lifetimeOptionCount: apps.filter((a) => a.pricing.model === 'lifetime-option').length,
       freeForeverCount: apps.filter((a) => a.pricing.model === 'free-forever').length,

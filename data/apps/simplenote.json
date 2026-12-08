@@ -1,0 +1,58 @@
+{
+  "slug": "simplenote",
+  "name": "Simplenote",
+  "tagline": "Fast, lightweight plain-text and Markdown notes with free instant sync across every device.",
+  "summary": "Simplenote strips note taking down to instant search, tags, Markdown preview, and version history across iPhone, iPad, Mac, and web with zero ads, storage caps, or paywalled sync.",
+  "skipIf": "You need embedded images, PDF attachments, tables, or Apple Pencil sketching inside your notes.",
+  "category": "productivity",
+  "tags": [
+    "notes",
+    "plain-text",
+    "markdown",
+    "zero-paywall"
+  ],
+  "platforms": [
+    "ios",
+    "ipados",
+    "macos",
+    "android",
+    "windows",
+    "web"
+  ],
+  "pricing": {
+    "model": "free-forever",
+    "label": "Free forever",
+    "upfrontPrice": 0,
+    "lifetimePrice": 0,
+    "subscriptionPrice": null,
+    "notes": "100% free cross-platform plain-text note syncing backed by Automattic with zero subscription or ads."
+  },
+  "developer": "Automattic",
+  "website": "https://simplenote.com/",
+  "featured": false,
+  "maintainerApp": false,
+  "stores": {
+    "apple": {
+      "id": "289429962",
+      "bundleId": "com.codality.NotationalFlow",
+      "url": "https://apps.apple.com/us/app/simplenote/id289429962",
+      "kind": "software",
+      "storePrice": 0,
+      "formattedPrice": "Free",
+      "rating": 4.74,
+      "ratingCount": 4324,
+      "version": "4.55",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/70/45/67/7045673b-5e74-76ae-a026-af4b96071bed/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/256x256bb.jpg",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple115/v4/7d/ea/a2/7deaa288-6455-bc98-da97-4e820ca5951b/89bba97b-983c-4484-8341-aaefe6d5b750_iPhone_8_Plus-01.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple115/v4/04/f4/ea/04f4eab2-2abd-8376-4bb0-ba8d9b48c946/c6f2009f-8c92-4d3d-9a65-089ec915de40_iPhone_8_Plus-02.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple115/v4/9d/c2/ca/9dc2caab-563b-ae61-8bf3-250790ffae05/d8b31795-7ddc-4b52-be12-4520b2793887_iPhone_8_Plus-03.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple125/v4/b0/83/6f/b0836f92-7edd-7a94-60ae-832524a3e2ec/7e4cf216-13eb-46c2-a21b-48f7ab9e236d_iPhone_8_Plus-04.png/392x696bb.png"
+      ]
+    },
+    "googlePlay": null,
+    "directUrl": null
+  },
+  "addedAt": "2026-12-08",
+  "verifiedAt": "2026-12-08"
+}

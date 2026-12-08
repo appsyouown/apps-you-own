@@ -1,0 +1,54 @@
+{
+  "slug": "opengym",
+  "name": "openGym",
+  "tagline": "Open-source, ad-free gym workout tracker with linear and double progression rules.",
+  "summary": "openGym logs sets, reps, progression rules, body weight trends, and side-by-side progress photos completely offline and open source (AGPL) with zero account wall or monthly fitness subscription.",
+  "skipIf": "You rely on an Apple Watch companion app or massive pre-built video exercise libraries.",
+  "category": "health",
+  "tags": [
+    "open-source",
+    "gym",
+    "weightlifting",
+    "zero-paywall"
+  ],
+  "platforms": [
+    "ios",
+    "ipados"
+  ],
+  "pricing": {
+    "model": "free-forever",
+    "label": "Free forever",
+    "upfrontPrice": 0,
+    "lifetimePrice": 0,
+    "subscriptionPrice": null,
+    "notes": "100% free and open-source (AGPL) workout tracker with zero ads, zero tracking, and zero subscription."
+  },
+  "developer": "Duarte Lavouras Reis Santos",
+  "website": "https://opengym.ch",
+  "featured": false,
+  "maintainerApp": false,
+  "stores": {
+    "apple": {
+      "id": "6822275400",
+      "bundleId": "ch.opengym.app",
+      "url": "https://apps.apple.com/us/app/opengym-workout-tracker/id6822275400",
+      "kind": "software",
+      "storePrice": 0,
+      "formattedPrice": "Free",
+      "rating": 4.96,
+      "ratingCount": 55,
+      "version": "1.4.6",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bc/ce/6c/bcce6c97-2dee-463d-b9a9-4e96bc7e83cd/AppIcon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.jpg",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/da/47/17/da47176a-48e9-7c3e-5119-1c820fd8396a/01-circuit-145.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f8/52/6b/f8526ba5-4d52-62df-9025-491516a093a7/02-bands-145.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a0/ae/1c/a0ae1c5e-64d5-98d0-0d51-7aed4bbf3801/03-coach-145.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/17/df/fa/17dffac0-4b21-0534-c4c0-ba82183bc7d8/04-routines-145.png/320x480bb.jpg"
+      ]
+    },
+    "googlePlay": null,
+    "directUrl": null
+  },
+  "addedAt": "2026-12-08",
+  "verifiedAt": "2026-12-08"
+}

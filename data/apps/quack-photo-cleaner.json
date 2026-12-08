@@ -1,0 +1,53 @@
+{
+  "slug": "quack-photo-cleaner",
+  "name": "Quack Photo Cleaner",
+  "tagline": "Offline swipe-to-clean iPhone photo library declutterer completely free with zero subscriptions.",
+  "summary": "Quack replaces predatory $10/week photo cleaner subscriptions with fast offline swiping to keep or trash camera-roll clutter, showing exact storage reclaimed while keeping every photo private on device.",
+  "skipIf": "You want automated AI duplicate-burst grouping rather than manually swiping through recent shots.",
+  "category": "utilities",
+  "tags": [
+    "photo-cleaner",
+    "storage",
+    "offline",
+    "zero-paywall"
+  ],
+  "platforms": [
+    "ios",
+    "ipados"
+  ],
+  "pricing": {
+    "model": "free-forever",
+    "label": "Free forever",
+    "upfrontPrice": 0,
+    "lifetimePrice": 0,
+    "subscriptionPrice": null,
+    "notes": "100% free offline photo cleaner with no ads, no account, and no feature paywall (optional tip jar only)."
+  },
+  "developer": "Karol Samujlo",
+  "website": "https://apps.apple.com/us/app/quack-swipe-photo-cleaner/id6763568587",
+  "featured": false,
+  "maintainerApp": false,
+  "stores": {
+    "apple": {
+      "id": "6763568587",
+      "bundleId": "com.karol.Quack",
+      "url": "https://apps.apple.com/us/app/quack-swipe-photo-cleaner/id6763568587",
+      "kind": "software",
+      "storePrice": 0,
+      "formattedPrice": "Free",
+      "rating": 4.93,
+      "ratingCount": 137,
+      "version": "1.4",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2e/69/73/2e6973a7-dae4-8127-0719-f74a5c487521/QuackIcon-0-0-1x_U007ephone-0-1-sRGB-85-220.png/256x256bb.jpg",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a7/de/39/a7de3972-df8e-60dc-78ff-e3c254fec92b/01-clean-for-free.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d0/5e/b5/d05eb5d0-4913-556c-3557-25774f113c22/02-swipe-to-decide.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/79/c0/ac/79c0acd0-ddc4-d8ed-ea05-1f98587815d6/03-review-before-delete.png/320x480bb.jpg"
+      ]
+    },
+    "googlePlay": null,
+    "directUrl": null
+  },
+  "addedAt": "2026-12-08",
+  "verifiedAt": "2026-12-08"
+}

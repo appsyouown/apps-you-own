@@ -1,0 +1,54 @@
+{
+  "slug": "joplin",
+  "name": "Joplin",
+  "tagline": "Open-source Markdown note taker and Evernote alternative with end-to-end encrypted sync.",
+  "summary": "Joplin organizes Markdown notes, notebooks, checklists, and web clips across Apple and desktop devices, syncing through your own iCloud, Dropbox, OneDrive, Nextcloud, or WebDAV server for free.",
+  "skipIf": "You want native Apple-first polish and drag-and-drop canvas blocks over utilitarian open-source Markdown.",
+  "category": "productivity",
+  "tags": [
+    "open-source",
+    "markdown",
+    "notes",
+    "encrypted"
+  ],
+  "platforms": [
+    "ios",
+    "ipados",
+    "macos",
+    "android",
+    "windows"
+  ],
+  "pricing": {
+    "model": "free-forever",
+    "label": "Free forever",
+    "upfrontPrice": 0,
+    "lifetimePrice": 0,
+    "subscriptionPrice": "Optional Joplin Cloud",
+    "notes": "100% free and open-source app with end-to-end encrypted sync via Dropbox, OneDrive, WebDAV, or S3. Optional hosted Joplin Cloud is never required."
+  },
+  "developer": "Laurent Cozic",
+  "website": "https://joplinapp.org",
+  "featured": false,
+  "maintainerApp": false,
+  "stores": {
+    "apple": {
+      "id": "1315599797",
+      "bundleId": "net.cozic.joplin",
+      "url": "https://apps.apple.com/us/app/joplin/id1315599797",
+      "kind": "software",
+      "storePrice": 0,
+      "formattedPrice": "Free",
+      "rating": 4.13,
+      "ratingCount": 486,
+      "version": "13.7.8",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a2/ec/fa/a2ecfa23-a183-84e1-04a1-87fd44226a32/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/256x256bb.jpg",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/93/0d/85/930d85d3-d2ae-3c7d-66db-fcaebc6913f8/pr_source.png/392x696bb.png"
+      ]
+    },
+    "googlePlay": null,
+    "directUrl": null
+  },
+  "addedAt": "2026-12-08",
+  "verifiedAt": "2026-12-08"
+}

@@ -1,0 +1,57 @@
+{
+  "slug": "firefox",
+  "name": "Firefox",
+  "tagline": "Open-source privacy browser backed by Mozilla with tracker blocking and free tab sync.",
+  "summary": "Firefox blocks cross-site trackers by default, syncs bookmarks, tabs, and history end-to-end across iPhone, iPad, and desktop browsers, and stays completely free without data-broker monetization.",
+  "skipIf": "You rely heavily on Safari-exclusive iOS extensions, Apple Keychain passkeys, or iCloud Private Relay.",
+  "category": "utilities",
+  "tags": [
+    "open-source",
+    "browser",
+    "privacy",
+    "cross-platform"
+  ],
+  "platforms": [
+    "ios",
+    "ipados",
+    "macos",
+    "android",
+    "windows"
+  ],
+  "pricing": {
+    "model": "free-forever",
+    "label": "Free forever",
+    "upfrontPrice": 0,
+    "lifetimePrice": 0,
+    "subscriptionPrice": null,
+    "notes": "100% free open-source browser backed by Mozilla with zero mandatory subscription."
+  },
+  "developer": "Mozilla",
+  "website": "https://www.mozilla.org/firefox/ios/",
+  "featured": false,
+  "maintainerApp": false,
+  "stores": {
+    "apple": {
+      "id": "989804926",
+      "bundleId": "org.mozilla.ios.Firefox",
+      "url": "https://apps.apple.com/us/app/firefox-fast-private-browser/id989804926",
+      "kind": "software",
+      "storePrice": 0,
+      "formattedPrice": "Free",
+      "rating": 4.65,
+      "ratingCount": 220761,
+      "version": "162.0",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/eb/93/b2/eb93b27e-5c0a-7789-578a-f800cc6335f7/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/256x256bb.jpg",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/17/9d/4b/179d4b43-d18e-8e8b-d091-d3707cff305e/Ease_of_Use_iOS_Phone_EN-US_01.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7c/a0/70/7ca070e1-f281-d2cb-34d9-401b0ad86b52/Ease_of_Use_iOS_Phone_EN-US_02.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e1/3d/6d/e13d6dc7-0cbe-f15c-6771-c0712eef5bc3/Ease_of_Use_iOS_Phone_EN-US_03.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5d/38/9d/5d389d5b-1ba2-9825-c3ef-4a7e9236bc58/Ease_of_Use_iOS_Phone_EN-US_04.jpg/320x480bb.jpg"
+      ]
+    },
+    "googlePlay": null,
+    "directUrl": null
+  },
+  "addedAt": "2026-12-08",
+  "verifiedAt": "2026-12-08"
+}

@@ -1,0 +1,54 @@
+{
+  "slug": "countdown-buddy",
+  "name": "Countdown Buddy",
+  "tagline": "Customizable event countdown widgets for iPhone and iPad with a small one-time Pro unlock.",
+  "summary": "Countdown Buddy puts clean holiday, trip, and deadline widgets on your Home Screen with custom photo backgrounds and typography unlocked forever via a single low one-time purchase.",
+  "skipIf": "You want full task-management checklists or deep Apple Watch persistent complications alongside countdowns.",
+  "category": "utilities",
+  "tags": [
+    "countdown",
+    "widgets",
+    "events",
+    "home-screen"
+  ],
+  "platforms": [
+    "ios",
+    "ipados"
+  ],
+  "pricing": {
+    "model": "pay-once",
+    "label": "Free core · $3.59 unlock",
+    "upfrontPrice": 0,
+    "lifetimePrice": 3.59,
+    "subscriptionPrice": null,
+    "notes": "Free starter version includes one basic widget; a single one-time Countdown+ unlock (~$3.59 US) opens unlimited widgets and custom styles with no subscription."
+  },
+  "developer": "Taptics Ltd.",
+  "website": "https://apps.apple.com/us/app/countdown-buddy/id1534850579",
+  "featured": false,
+  "maintainerApp": false,
+  "stores": {
+    "apple": {
+      "id": "1534850579",
+      "bundleId": "com.taptics.countdown",
+      "url": "https://apps.apple.com/us/app/countdown-buddy/id1534850579",
+      "kind": "software",
+      "storePrice": 0,
+      "formattedPrice": "Free",
+      "rating": 4.63,
+      "ratingCount": 26701,
+      "version": "1.23.7",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c5/bd/6b/c5bd6bd5-e5cb-fbc4-ec29-ab1d1eb04996/appIconOriginal-0-0-1x_U007ephone-0-0-0-1-0-0-sRGB-85-220.png/256x256bb.jpg",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/93/eb/a0/93eba0f6-bee3-9f3a-01a5-86e78a0064ce/c994c111-f50f-4528-a751-1b057bd3037b_TEST_b01_55.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/40/40/6e/40406e26-7cce-847a-e5cc-30f78f4299e2/63fb93e9-de68-4be7-b840-5fbd4de66166_1_APP_IPHONE_55_1.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/b2/9a/b4/b29ab43b-5158-8339-dd2e-efc6a58f36db/4062c96a-e66f-4436-bfda-d58632c2674e_2_APP_IPHONE_55_2.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/d5/69/e5/d569e5e4-b63e-22fb-259c-b55b15206dc8/32f02d28-0666-421c-8e17-76b1ed0cd9c9_3_APP_IPHONE_55_3.png/392x696bb.png"
+      ]
+    },
+    "googlePlay": null,
+    "directUrl": null
+  },
+  "addedAt": "2026-12-08",
+  "verifiedAt": "2026-12-08"
+}
