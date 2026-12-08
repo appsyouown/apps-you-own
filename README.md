@@ -57,11 +57,11 @@ Pomodoro timers, ADHD visual countdowns, ambient soundscapes, and time blockers 
 | App | Pricing | Platforms | What it does |
 | --- | --- | --- | --- |
 | [**MultiTimer**](https://appsyouown.com/app/multitimer) | Pay Once (Free core · ~$7.99 unlock) | iOS, iPadOS, macOS, watchOS | Customizable multi-timer boards for cooking, workouts, Pomodoro blocks, and routines. |
-| [**Structured**](https://appsyouown.com/app/structured) | Lifetime Option (Free · ~$49.99 lifetime) | iOS, iPadOS, macOS, watchOS, Android | Visual day timeline that turns calendars and tasks into a single scannable schedule. |
+| [**Structured**](https://appsyouown.com/app/structured) | Lifetime Option (Free · $49.99 lifetime) | iOS, iPadOS, macOS, watchOS, Android | Visual day timeline that turns calendars and tasks into a single scannable schedule. |
 | [**Goblin Tools**](https://appsyouown.com/app/goblin-tools) | Pay Once ($0.99 one-time) | iOS, iPadOS, Android, Web | Neurodivergent toolkit that breaks overwhelming tasks into tiny concrete steps for $0.99. |
 | [**Be Focused Pro**](https://appsyouown.com/app/be-focused-pro) | Pay Once ($19.99 one-time) | iOS, iPadOS, macOS, watchOS | Classic Pomodoro timer with task intervals, CSV export, and iCloud sync paid once. |
-| [**FocusPomo**](https://appsyouown.com/app/focuspomo) | Lifetime Option (Free · Lifetime option) | iOS, iPadOS, macOS, watchOS | Clean Pomodoro timer with visual daily tomato log, Screen Time strict mode, and widgets. |
-| [**Dark Noise**](https://appsyouown.com/app/dark-noise) | Lifetime Option (Free · Lifetime option) | iOS, iPadOS, macOS | Native ambient soundscape mixer with 50+ studio sounds, Shortcuts, and widgets. |
+| [**FocusPomo**](https://appsyouown.com/app/focuspomo) | Lifetime Option (Free · $29.99 lifetime) | iOS, iPadOS, macOS, watchOS | Clean Pomodoro timer with visual daily tomato log, Screen Time strict mode, and widgets. |
+| [**Dark Noise**](https://appsyouown.com/app/dark-noise) | Lifetime Option (Free · $49.99 lifetime) | iOS, iPadOS, macOS | Native ambient soundscape mixer with 50+ studio sounds, Shortcuts, and widgets. |
 | [**Focus Train**](https://appsyouown.com/app/focustrain) <sup>*</sup> | Lifetime Option (Free · $69.99 lifetime) | iOS, iPadOS, macOS, watchOS | Pomodoro focus timer that turns every deep-work session into a live train ride across real rail maps. |
 | [**Due Pal**](https://appsyouown.com/app/duepal) <sup>*</sup> | Lifetime Option (Free · $79.99 lifetime) | iOS, iPadOS, macOS, watchOS | Always-visible Lock Screen and Watch countdowns to daily milestones for tackling time blindness. |
 
@@ -74,11 +74,11 @@ Sleep trackers, workout logs, habit trackers, and symptom journals that respect 
 | [**AutoSleep**](https://appsyouown.com/app/autosleep) | Pay Once ($9.99 one-time) | iOS, watchOS | Automatic Apple Watch sleep stage, readiness, and sleep-bank tracker with zero subscription. |
 | [**Streaks**](https://appsyouown.com/app/streaks) | Pay Once ($5.99 one-time) | iOS, iPadOS, macOS, watchOS | Apple Design Award habit tracker with deep Apple Health auto-completion and no subscription. |
 | [**HeartWatch**](https://appsyouown.com/app/heartwatch) | Pay Once ($8.99 one-time) | iOS, watchOS | Deep Apple Watch heart rate, HRV, and workout zone dashboard paid once. |
-| [**Waterllama**](https://appsyouown.com/app/waterllama) | Lifetime Option (Free · Lifetime option) | iOS, iPadOS, watchOS | Playful hydration tracker with drink hydration ratios, Apple Watch sync, and a lifetime unlock. |
-| [**StepsApp**](https://appsyouown.com/app/stepsapp) | Lifetime Option (Free · Lifetime option) | iOS, iPadOS, watchOS, Android | Fast, colorful pedometer and daily walking ring tracker with an explicit one-time Pro option. |
+| [**Waterllama**](https://appsyouown.com/app/waterllama) | Lifetime Option (Free · $39.99 lifetime) | iOS, iPadOS, watchOS | Playful hydration tracker with drink hydration ratios, Apple Watch sync, and a lifetime unlock. |
+| [**StepsApp**](https://appsyouown.com/app/stepsapp) | Lifetime Option (Free · $29.99 lifetime) | iOS, iPadOS, watchOS, Android | Fast, colorful pedometer and daily walking ring tracker with an explicit one-time Pro option. |
 | [**WorkOutDoors**](https://appsyouown.com/app/workoutdoors) | Pay Once ($8.99 one-time) | iOS, watchOS | Offline vector maps, GPX routing, and pro-grade customizable workout screens for Apple Watch. |
-| [**Gentler Streak**](https://appsyouown.com/app/gentler-streak) | Lifetime Option (Free · Lifetime option) | iOS, iPadOS, watchOS | Sustainable fitness tracker that balances workouts with rest days and offers Lifetime Pro. |
-| [**HabitKit**](https://appsyouown.com/app/habitkit) | Lifetime Option (Free · Lifetime option) | iOS, iPadOS, Android | Tile-grid habit tracker inspired by GitHub contribution graphs with a clean lifetime option. |
+| [**Gentler Streak**](https://appsyouown.com/app/gentler-streak) | Lifetime Option (Free · $129.99 lifetime) | iOS, iPadOS, watchOS | Sustainable fitness tracker that balances workouts with rest days and offers Lifetime Pro. |
+| [**HabitKit**](https://appsyouown.com/app/habitkit) | Lifetime Option (Free · $29.99 lifetime) | iOS, iPadOS, Android | Tile-grid habit tracker inspired by GitHub contribution graphs with a clean lifetime option. |
 | [**MigrainePal**](https://appsyouown.com/app/migrainepal) <sup>*</sup> | Lifetime Option (Free · $79.99 lifetime) | iOS, iPadOS, watchOS | Low-glare migraine diary with trigger patterns, barometric tracking, and doctor-ready PDF exports. |
 
 ## Finance & Budgets
@@ -87,9 +87,9 @@ Expense trackers, personal budgets, and smart calculators that never charge a re
 
 | App | Pricing | Platforms | What it does |
 | --- | --- | --- | --- |
-| [**Soulver 4**](https://appsyouown.com/app/soulver-4) | Pay Once (Free trial · One-time unlock) | iOS, iPadOS, macOS | Natural-language notepad calculator for currencies, percentages, dates, and quick financial modeling. |
-| [**MoneyStats**](https://appsyouown.com/app/moneystats) | Lifetime Option (Free · Lifetime option) | iOS, iPadOS, macOS | Privacy-first personal finance, multi-account cashflow, and forecasting app with Lifetime Pro. |
-| [**Budget Flow**](https://appsyouown.com/app/budget-flow) | Lifetime Option (Free · Lifetime option) | iOS, iPadOS, macOS, watchOS | Modern Apple-native expense tracker with receipt scanning, shared books, and a lifetime license. |
+| [**Soulver 4**](https://appsyouown.com/app/soulver-4) | Pay Once (Free trial · $14.99 unlock) | iOS, iPadOS, macOS | Natural-language notepad calculator for currencies, percentages, dates, and quick financial modeling. |
+| [**MoneyStats**](https://appsyouown.com/app/moneystats) | Lifetime Option (Free · $49.99 lifetime) | iOS, iPadOS, macOS | Privacy-first personal finance, multi-account cashflow, and forecasting app with Lifetime Pro. |
+| [**Budget Flow**](https://appsyouown.com/app/budget-flow) | Lifetime Option (Free · $49.99 lifetime) | iOS, iPadOS, macOS, watchOS | Modern Apple-native expense tracker with receipt scanning, shared books, and a lifetime license. |
 | [**Dime**](https://appsyouown.com/app/dime) | Free Forever (Free forever) | iOS, iPadOS | Minimalist, 100% free expense and budget tracker with zero ads, zero accounts, and iCloud sync. |
 
 ## Food & Cooking
@@ -98,11 +98,11 @@ Recipe managers, meal planners, and specialty coffee guides you buy once and kee
 
 | App | Pricing | Platforms | What it does |
 | --- | --- | --- | --- |
-| [**Paprika Recipe Manager 4**](https://appsyouown.com/app/paprika-4) | Pay Once (One-time purchase) | iOS, iPadOS, macOS, watchOS, Android, Windows | Battle-tested recipe organizer, meal planner, and pantry grocery list with zero subscription. |
+| [**Paprika Recipe Manager 4**](https://appsyouown.com/app/paprika-4) | Pay Once (Free trial · $4.99 unlock) | iOS, iPadOS, macOS, watchOS, Android, Windows | Battle-tested recipe organizer, meal planner, and pantry grocery list with zero subscription. |
 | [**Mela**](https://appsyouown.com/app/mela) | Pay Once (Free starter · ~$5.99 unlock) | iOS, iPadOS, macOS | Elegant recipe manager, built-in food blog RSS reader, and cook mode sold as a one-time unlock. |
-| [**Crouton**](https://appsyouown.com/app/crouton) | Lifetime Option (Free · Lifetime option) | iOS, iPadOS, macOS, watchOS | Apple Design Award recipe book with hands-free cooking mode, timers, and a lifetime option. |
+| [**Crouton**](https://appsyouown.com/app/crouton) | Lifetime Option (Free · $39.99 lifetime) | iOS, iPadOS, macOS, watchOS | Apple Design Award recipe book with hands-free cooking mode, timers, and a lifetime option. |
 | [**The Great Coffee App**](https://appsyouown.com/app/great-coffee-app) | Pay Once ($2.99 one-time) | iOS, iPadOS | Illustrated specialty coffee drink encyclopedia and espresso ratio reference for $2.99. |
-| [**Umami**](https://appsyouown.com/app/umami) | Lifetime Option (Free · Lifetime option) | iOS, iPadOS, Android, Web | Clean family-shared recipe manager with instant web sync and a one-time lifetime unlock. |
+| [**Umami**](https://appsyouown.com/app/umami) | Lifetime Option (Free · $49.99 lifetime) | iOS, iPadOS, Android, Web | Clean family-shared recipe manager with instant web sync and a one-time lifetime unlock. |
 
 ## Plants & Nature
 
@@ -124,7 +124,7 @@ Illustration studios, photo editors, sheet music readers, and music players buil
 | --- | --- | --- | --- |
 | [**forScore**](https://appsyouown.com/app/forscore) | Pay Once ($24.99 one-time) | iOS, iPadOS, macOS | Professional sheet music PDF reader with setlists, pedal page turns, and annotations paid once. |
 | [**Procreate**](https://appsyouown.com/app/procreate) | Pay Once ($12.99 one-time) | iPadOS | Industry-standard iPad illustration and painting studio sold for a single $12.99 payment. |
-| [**Darkroom**](https://appsyouown.com/app/darkroom) | Lifetime Option (Free · Forever unlock) | iOS, iPadOS, macOS | Fast native photo and video color-grading studio wired directly into Apple Photos with Forever unlock. |
+| [**Darkroom**](https://appsyouown.com/app/darkroom) | Lifetime Option (Free · $74.99 lifetime) | iOS, iPadOS, macOS | Fast native photo and video color-grading studio wired directly into Apple Photos with Forever unlock. |
 | [**Lumy**](https://appsyouown.com/app/lumy) | Pay Once ($6.99 one-time) | iOS, iPadOS, macOS, watchOS | Golden hour, blue hour, sun azimuth, and moonrise planner for photographers and filmmakers. |
 | [**Freeform**](https://appsyouown.com/app/freeform) | Free Forever (Free forever) | iOS, iPadOS, macOS | Infinite Apple-native whiteboard canvas for moodboards, diagrams, and Apple Pencil brainstorming. |
 | [**Procreate Pocket**](https://appsyouown.com/app/procreate-pocket) | Pay Once ($5.99 one-time) | iOS, iPadOS | Full-featured Procreate illustration engine scaled for sketching on iPhone, paid once. |
@@ -142,7 +142,7 @@ RSS readers, read-later bookmark managers, flashcard tools, and library apps wit
 | [**GoodLinks**](https://appsyouown.com/app/goodlinks) | Pay Once ($9.99 one-time) | iOS, iPadOS, macOS | Universal iOS, iPadOS, and macOS read-it-later and bookmark manager paid once with iCloud sync. |
 | [**Play**](https://appsyouown.com/app/play-watch-later) | Pay Once (Free core · ~$6.99 unlock) | iOS, iPadOS, macOS | Save YouTube and web videos to a calm watch-later queue without algorithmic distractions. |
 | [**Reeder Classic**](https://appsyouown.com/app/reeder-classic) | Pay Once ($4.99 one-time) | iOS, iPadOS, macOS | Classic distraction-free RSS reader with iCloud sync, Bionic Reading, and a single $4.99 price. |
-| [**Anybox**](https://appsyouown.com/app/anybox) | Lifetime Option (Free · Lifetime option) | iOS, iPadOS, macOS | Native Apple bookmark, snippet, and image collector with browser extensions and Lifetime Pro. |
+| [**Anybox**](https://appsyouown.com/app/anybox) | Lifetime Option (Free · $49.99 lifetime) | iOS, iPadOS, macOS | Native Apple bookmark, snippet, and image collector with browser extensions and Lifetime Pro. |
 | [**NetNewsWire**](https://appsyouown.com/app/netnewswire) | Free Forever (Free & open-source) | iOS, iPadOS, macOS | Fast, free, open-source RSS reader across iPhone, iPad, and Mac with iCloud sync. |
 
 ## Utilities & Privacy
@@ -173,7 +173,7 @@ Offline maps, sun trackers, media logs, journals, and travel tools free from sub
 | [**Journal**](https://appsyouown.com/app/apple-journal) | Free Forever (Free forever) | iOS, iPadOS | Private on-device daily journal built by Apple with photo, location, and workout reflection prompts. |
 | [**Infuse**](https://appsyouown.com/app/infuse) | Lifetime Option (Free · $99.99 lifetime) | iOS, iPadOS, macOS | Reference-grade media player for Plex, Jellyfin, NAS, and local MKV/HDR videos with Lifetime Pro. |
 | [**Organic Maps**](https://appsyouown.com/app/organic-maps) | Free Forever (Free & open-source) | iOS, iPadOS, Android | Free, open-source offline hiking, cycling, and driving maps with zero ads or location tracking. |
-| [**Sequel**](https://appsyouown.com/app/sequel) | Lifetime Option (Free · Lifetime option) | iOS, iPadOS, macOS | Clean media tracker for movies, TV shows, books, games, and audiobooks with Lifetime option. |
+| [**Sequel**](https://appsyouown.com/app/sequel) | Lifetime Option (Free · $59.99 lifetime) | iOS, iPadOS, macOS | Clean media tracker for movies, TV shows, books, games, and audiobooks with Lifetime option. |
 | [**MusicBox**](https://appsyouown.com/app/musicbox) | Pay Once (Free core · ~$2.99 unlock) | iOS, iPadOS, macOS | Read-later inbox for albums and tracks so music recommendations stop getting lost in chats. |
 | [**Map Poster**](https://appsyouown.com/app/mapposter) <sup>*</sup> | Lifetime Option (Free · $59.99 lifetime) | iOS, iPadOS | Turn city travels, hikes, and GPX footprints into minimalist high-res wall posters and wallpapers. |
 

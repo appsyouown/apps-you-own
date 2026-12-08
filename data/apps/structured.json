@@ -20,7 +20,7 @@
   ],
   "pricing": {
     "model": "lifetime-option",
-    "label": "Free · ~$49.99 lifetime",
+    "label": "Free · $49.99 lifetime",
     "upfrontPrice": 0,
     "lifetimePrice": 49.99,
     "subscriptionPrice": "$14.99/yr optional",

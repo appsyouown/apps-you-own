@@ -18,7 +18,7 @@
   ],
   "pricing": {
     "model": "pay-once",
-    "label": "Free trial · One-time unlock",
+    "label": "Free trial · $14.99 unlock",
     "upfrontPrice": 0,
     "lifetimePrice": 14.99,
     "subscriptionPrice": null,
