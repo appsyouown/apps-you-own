@@ -39,9 +39,9 @@
       "storePrice": 0,
       "formattedPrice": "Free",
       "rating": 4.89,
-      "ratingCount": 54819,
-      "version": "4.0.27",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/21/18/db/2118dbfd-a1ec-600c-164e-e75160d9ea49/Paprika4-Cutout-Curl-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/256x256bb.jpg",
+      "ratingCount": 54845,
+      "version": "4.0.28",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fb/f4/0d/fbf40dfa-cd15-7efa-f390-b68548ea1962/Paprika4-Cutout-Curl-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/256x256bb.jpg",
       "screenshots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9d/a9/fb/9da9fb1f-e019-c924-5e90-ba90b7e3a575/01-recipes.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d1/9c/ac/d19cacd4-de8d-4667-22f0-105f3951c516/02-recipe.png/320x480bb.jpg",
@@ -53,6 +53,6 @@
     "directUrl": null
   },
   "addedAt": "2026-12-08",
-  "verifiedAt": "2026-12-08",
+  "verifiedAt": "2026-12-09",
   "featured": true
 }

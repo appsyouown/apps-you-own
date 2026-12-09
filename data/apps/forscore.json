@@ -36,9 +36,9 @@
       "storePrice": 24.99,
       "formattedPrice": "$24.99",
       "rating": 4.8,
-      "ratingCount": 43866,
-      "version": "15.2.6",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4f/d3/74/4fd37470-6739-cbe7-297f-6942f39728da/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/256x256bb.jpg",
+      "ratingCount": 43882,
+      "version": "15.2.7",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bf/4c/d8/bf4cd871-723a-e939-b60c-fe9f384ada5e/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/256x256bb.jpg",
       "screenshots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ed/0e/47/ed0e477d-501e-9468-58da-438189ecdcda/EN-69-1.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4f/66/dc/4f66dc4c-94c5-9466-2d47-cdd3fb3b25be/EN-69-2.png/320x480bb.jpg",
@@ -50,6 +50,6 @@
     "directUrl": null
   },
   "addedAt": "2026-12-08",
-  "verifiedAt": "2026-12-08",
+  "verifiedAt": "2026-12-09",
   "featured": true
 }

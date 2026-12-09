@@ -37,7 +37,7 @@
       "storePrice": 6.99,
       "formattedPrice": "$6.99",
       "rating": 4.81,
-      "ratingCount": 2504,
+      "ratingCount": 2508,
       "version": "2026.2.4",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/95/a4/33/95a43399-296b-e9b3-0ed7-744f83af262c/lumy_v1-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/256x256bb.jpg",
       "screenshots": [
@@ -51,6 +51,6 @@
     "directUrl": null
   },
   "addedAt": "2026-12-08",
-  "verifiedAt": "2026-12-08",
+  "verifiedAt": "2026-12-09",
   "featured": false
 }

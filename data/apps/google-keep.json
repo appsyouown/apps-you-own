@@ -38,9 +38,9 @@
       "storePrice": 0,
       "formattedPrice": "Free",
       "rating": 4.58,
-      "ratingCount": 29047,
-      "version": "2.2026.48100",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b1/c0/5d/b1c05da8-77b7-2d4e-b155-effad05b6301/keep_2026_ios-0-0-1x_U007epad-0-0-0-1-0-0-0-85-220.png/256x256bb.jpg",
+      "ratingCount": 29045,
+      "version": "2.2026.49100",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d4/c6/eb/d4c6eb1f-a1e2-7dfd-0a35-38f150b598d5/keep_2026_ios-0-0-1x_U007epad-0-0-0-1-0-0-0-85-220.png/256x256bb.jpg",
       "screenshots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1c/88/6b/1c886be6-e86d-e148-43be-f59ae9ddb3fa/4ae13ad7-295e-4498-a9be-11da1aa330ba_APP_IPHONE_55-0.png/392x696bb.png",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/49/ba/dc/49badc48-afc5-e6c4-f12e-1cace7c3b6e2/314da5ab-d457-48d4-993c-84b670c863cf_APP_IPHONE_55-1.png/392x696bb.png",
@@ -52,5 +52,5 @@
     "directUrl": null
   },
   "addedAt": "2026-12-08",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

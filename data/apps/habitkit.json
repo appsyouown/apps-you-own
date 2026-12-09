@@ -36,7 +36,7 @@
       "storePrice": 0,
       "formattedPrice": "Free",
       "rating": 4.84,
-      "ratingCount": 2676,
+      "ratingCount": 2682,
       "version": "1.19.4",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c0/49/81/c0498144-28fc-6ff7-059d-d41013b675f0/NewAppIcon-0-0-1x_U007ephone-0-1-85-220.png/256x256bb.jpg",
       "screenshots": [
@@ -50,6 +50,6 @@
     "directUrl": null
   },
   "addedAt": "2026-12-08",
-  "verifiedAt": "2026-12-08",
+  "verifiedAt": "2026-12-09",
   "featured": false
 }

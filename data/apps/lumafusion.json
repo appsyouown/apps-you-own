@@ -37,7 +37,7 @@
       "storePrice": 29.99,
       "formattedPrice": "$29.99",
       "rating": 4.75,
-      "ratingCount": 24868,
+      "ratingCount": 24871,
       "version": "5.6.2",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8a/52/45/8a5245e8-55d1-cd55-da16-238df7b0ddca/LumaFusionComposerIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/256x256bb.jpg",
       "screenshots": [
@@ -51,5 +51,5 @@
     "directUrl": null
   },
   "addedAt": "2026-12-08",
-  "verifiedAt": "2026-12-08"
+  "verifiedAt": "2026-12-09"
 }

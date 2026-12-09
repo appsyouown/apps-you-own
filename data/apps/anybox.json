@@ -35,7 +35,7 @@
       "kind": "software",
       "storePrice": 0,
       "formattedPrice": "Free",
-      "rating": 4.68,
+      "rating": 4.69,
       "ratingCount": 532,
       "version": "2.16",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/53/dc/4e/53dc4e2b-8d2c-e7b2-6a98-76b0c2e510af/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/256x256bb.jpg",
@@ -50,6 +50,6 @@
     "directUrl": null
   },
   "addedAt": "2026-12-08",
-  "verifiedAt": "2026-12-08",
+  "verifiedAt": "2026-12-09",
   "featured": false
 }

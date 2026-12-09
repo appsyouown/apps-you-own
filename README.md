@@ -118,8 +118,8 @@ Task managers, note-taking apps, and daily planners you can buy once or use free
 | [**2Do**](https://appsyouown.com/app/2do) | Pay Once ($9.99 one-time) | iOS, iPadOS | Power-user GTD task manager with smart lists, focus filters, and multiple sync backends. |
 | [**UpNote**](https://appsyouown.com/app/upnote) | Lifetime Option (Free · $39.99 lifetime) | iOS, iPadOS, macOS, Android, Windows | Fast, clean cross-platform notebook with a single affordable lifetime unlock. |
 | [**Joplin**](https://appsyouown.com/app/joplin) | Free Forever (Free forever) | iOS, iPadOS, macOS, Android, Windows | Open-source Markdown note taker and Evernote alternative with end-to-end encrypted sync. |
-| [**Mochi Checklist**](https://appsyouown.com/app/mochi-checklist) | Pay Once (Free core · $3.99 unlock) | iOS, iPadOS, watchOS | Cozy illustrated checklist with Home Screen and Apple Watch widgets for a $3.99 one-time buy. |
 | [**Anytype**](https://appsyouown.com/app/anytype) | Free Forever (Free forever) | iOS, iPadOS, macOS, Android | Local-first, encrypted Notion-style workspace with free peer-to-peer sync across devices. |
+| [**Mochi Checklist**](https://appsyouown.com/app/mochi-checklist) | Pay Once (Free core · $3.99 unlock) | iOS, iPadOS, watchOS | Cozy illustrated checklist with Home Screen and Apple Watch widgets for a $3.99 one-time buy. |
 | [**Logseq**](https://appsyouown.com/app/logseq) | Free Forever (Free forever) | iOS, iPadOS, macOS, Android, Windows | Open-source local-first outliner and bidirectional knowledge graph stored in plain files. |
 | [**3 Things Pal**](https://appsyouown.com/app/3thingspal) <sup>*</sup> | Lifetime Option (Free · $59.99 lifetime) | iOS, iPadOS, watchOS | ADHD-friendly daily to-do app capped at three priorities with carry-over and evening check-in. |
 
