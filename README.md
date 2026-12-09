@@ -1,13 +1,20 @@
-# Apps You Own
+<p align="left">
+  <a href="https://appsyouown.com">
+    <img src="assets/logo.svg" alt="AppsYouOwn logo" width="64" height="64" />
+  </a>
+</p>
+
+# AppsYouOwn
 
 > Open, curated directory & subscription-escape calculator for apps you actually own: pay-once purchases, genuinely free open-source tools, and indie apps with an explicit lifetime unlock. Zero forced subscriptions.
 
-**[Explore the live site at appsyouown.com →](https://appsyouown.com)** · **[Savings Calculator](https://appsyouown.com/calculator)** · **[93 Subscription Swaps](https://appsyouown.com/alternatives)** · **[Open-Source Picks](https://appsyouown.com/apps?oss=1)** · **[Verified Deals](https://appsyouown.com/deals)**
+**[Explore appsyouown.com →](https://appsyouown.com)** · **[Savings Calculator](https://appsyouown.com/calculator)** · **[93 Subscription Swaps](https://appsyouown.com/alternatives)** · **[Open-Source Picks](https://appsyouown.com/apps?oss=1)** · **[Free AI & Resets](https://appsyouown.com/free-ai)** · **[Agents & RSS](https://appsyouown.com/agent)**
 
 - **103 open upstream entries** here (43 Pay Once, 25 Lifetime Option, 35 Free Forever) — expanded to **182+ verified apps (including 62 curated open-source tools)** and **93 side-by-side subscription replacement guides** on [appsyouown.com](https://appsyouown.com)
 - **Private Savings Calculator**: audit your monthly app subscriptions locally in-browser and generate a shareable 3-year savings receipt at [appsyouown.com/calculator](https://appsyouown.com/calculator)
-- **First-party Daily Deals Radar**: automated daily App Store price drops & official developer discounts (zero sketchy bundle links, auto-expiring) at [appsyouown.com/deals](https://appsyouown.com/deals)
-- **Strict editorial transparency**: read our [Ownership Manifesto](https://appsyouown.com/manifesto) and [Editor's Pick & Open-Source Curation Bar](https://appsyouown.com/about)
+- **First-party Daily Deals Radar**: automated daily App Store price drops & official developer discounts (zero sketchy bundle links, auto-expiring) at [appsyouown.com/deals](https://appsyouown.com/deals) ([RSS feed](https://appsyouown.com/deals.xml))
+- **Agent-Native JSON API & Skill**: anonymous read-only JSON snapshots & `/skill.md` for Claude Code, Cursor, Codex, and RSS readers at [appsyouown.com/agent](https://appsyouown.com/agent)
+- **Strict editorial transparency**: read our [Ownership Manifesto](https://appsyouown.com/manifesto), [Editor's Pick & Open-Source Curation Bar](https://appsyouown.com/about), and [Public Changelog](https://appsyouown.com/changelog)
 - **Want to suggest an app, missing subscription, or deal?** Use the quick web form at [appsyouown.com/submit](https://appsyouown.com/submit), open an [App Issue](https://github.com/appsyouown/apps-you-own/issues/new?template=submit-app.yml), or submit a Pull Request (see [CONTRIBUTING.md](CONTRIBUTING.md)).
 
 ## Pricing Definitions
