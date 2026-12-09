@@ -1,13 +1,14 @@
 # Apps You Own
 
-> Open, curated directory of Apple apps you actually own: pay-once purchases, genuinely free open-source tools, and indie apps with an explicit lifetime unlock. No forced subscriptions.
+> Open, curated directory & subscription-escape calculator for apps you actually own: pay-once purchases, genuinely free open-source tools, and indie apps with an explicit lifetime unlock. Zero forced subscriptions.
 
-**Browse the interactive directory and live deals at [appsyouown.com](https://appsyouown.com)**
+**[Explore the live site at appsyouown.com →](https://appsyouown.com)** · **[Savings Calculator](https://appsyouown.com/calculator)** · **[93 Subscription Swaps](https://appsyouown.com/alternatives)** · **[Open-Source Picks](https://appsyouown.com/apps?oss=1)** · **[Verified Deals](https://appsyouown.com/deals)**
 
-- **103 verified apps** (28 Editor's Picks · 43 Pay Once, 25 Lifetime Option, 35 Free Forever)
-- **0 active deals** tracked daily (expired offers archive automatically, zero dead promo codes)
-- **Shared open database**: every entry in `data/apps/` powers both this README and [appsyouown.com](https://appsyouown.com) via [`dist/catalog.json`](dist/catalog.json)
-- **Want to add an app or a live discount?** [Submit an app](https://github.com/appsyouown/apps-you-own/issues/new?template=submit-app.yml) or [submit a deal](https://github.com/appsyouown/apps-you-own/issues/new?template=submit-deal.yml) or open a Pull Request (see [CONTRIBUTING.md](CONTRIBUTING.md)).
+- **103 open upstream entries** here (43 Pay Once, 25 Lifetime Option, 35 Free Forever) — expanded to **182+ verified apps (including 62 curated open-source tools)** and **93 side-by-side subscription replacement guides** on [appsyouown.com](https://appsyouown.com)
+- **Private Savings Calculator**: audit your monthly app subscriptions locally in-browser and generate a shareable 3-year savings receipt at [appsyouown.com/calculator](https://appsyouown.com/calculator)
+- **First-party Daily Deals Radar**: automated daily App Store price drops & official developer discounts (zero sketchy bundle links, auto-expiring) at [appsyouown.com/deals](https://appsyouown.com/deals)
+- **Strict editorial transparency**: read our [Ownership Manifesto](https://appsyouown.com/manifesto) and [Editor's Pick & Open-Source Curation Bar](https://appsyouown.com/about)
+- **Want to suggest an app, missing subscription, or deal?** Use the quick web form at [appsyouown.com/submit](https://appsyouown.com/submit), open an [App Issue](https://github.com/appsyouown/apps-you-own/issues/new?template=submit-app.yml), or submit a Pull Request (see [CONTRIBUTING.md](CONTRIBUTING.md)).
 
 ## Pricing Definitions
 
@@ -19,7 +20,7 @@
 
 ## Active Deals & Price Drops
 
-No verified active deals right now (last checked 2026-12-08). Our automated daily radar monitors App Store price drops, r/AppHookup, r/iosapps, and indie submissions. [Submit a verified lifetime deal or Offer Code](https://github.com/appsyouown/apps-you-own/issues/new?template=submit-deal.yml).
+No verified active deals right now (last checked 2026-12-09). Our automated daily radar monitors App Store price drops, r/AppHookup, r/iosapps, and indie submissions. [Submit a verified lifetime deal or Offer Code](https://github.com/appsyouown/apps-you-own/issues/new?template=submit-deal.yml).
 
 ## Categories
 
@@ -211,4 +212,4 @@ Offline maps, sun trackers, media logs, journals, and travel tools free from sub
 
 ★ Editor's Pick · <sup>*</sup> Transparently marked as an app built by the directory maintainers. Maintainer apps follow the exact same ownership rules and are capped below 15% of the catalog.
 
-*Auto-generated from `data/` on 2026-12-08. Edit files in `data/apps/` or `data/deals.json` and run `npm run build`.*
+*Auto-generated from `data/` on 2026-12-09. Edit files in `data/apps/` or `data/deals.json` and run `npm run build`.*

@@ -65,14 +65,15 @@ function generateReadme({ apps, categories, activeDeals, today }) {
   const lines = [];
   lines.push('# Apps You Own');
   lines.push('');
-  lines.push('> Open, curated directory of Apple apps you actually own: pay-once purchases, genuinely free open-source tools, and indie apps with an explicit lifetime unlock. No forced subscriptions.');
+  lines.push('> Open, curated directory & subscription-escape calculator for apps you actually own: pay-once purchases, genuinely free open-source tools, and indie apps with an explicit lifetime unlock. Zero forced subscriptions.');
   lines.push('');
-  lines.push(`**Browse the interactive directory and live deals at [appsyouown.com](https://appsyouown.com)**`);
+  lines.push(`**[Explore the live site at appsyouown.com →](https://appsyouown.com)** · **[Savings Calculator](https://appsyouown.com/calculator)** · **[93 Subscription Swaps](https://appsyouown.com/alternatives)** · **[Open-Source Picks](https://appsyouown.com/apps?oss=1)** · **[Verified Deals](https://appsyouown.com/deals)**`);
   lines.push('');
-  lines.push(`- **${counts.total} verified apps** (${counts.featured} Editor's Picks · ${counts.payOnce} Pay Once, ${counts.lifetimeOption} Lifetime Option, ${counts.freeForever} Free Forever)`);
-  lines.push(`- **${activeDeals.length} active deals** tracked daily (expired offers archive automatically, zero dead promo codes)`);
-  lines.push(`- **Shared open database**: every entry in \`data/apps/\` powers both this README and [appsyouown.com](https://appsyouown.com) via [\`dist/catalog.json\`](dist/catalog.json)`);
-  lines.push(`- **Want to add an app or a live discount?** [Submit an app](https://github.com/appsyouown/apps-you-own/issues/new?template=submit-app.yml) or [submit a deal](https://github.com/appsyouown/apps-you-own/issues/new?template=submit-deal.yml) or open a Pull Request (see [CONTRIBUTING.md](CONTRIBUTING.md)).`);
+  lines.push(`- **${counts.total} open upstream entries** here (${counts.payOnce} Pay Once, ${counts.lifetimeOption} Lifetime Option, ${counts.freeForever} Free Forever) — expanded to **182+ verified apps (including 62 curated open-source tools)** and **93 side-by-side subscription replacement guides** on [appsyouown.com](https://appsyouown.com)`);
+  lines.push(`- **Private Savings Calculator**: audit your monthly app subscriptions locally in-browser and generate a shareable 3-year savings receipt at [appsyouown.com/calculator](https://appsyouown.com/calculator)`);
+  lines.push(`- **First-party Daily Deals Radar**: automated daily App Store price drops & official developer discounts (zero sketchy bundle links, auto-expiring) at [appsyouown.com/deals](https://appsyouown.com/deals)`);
+  lines.push(`- **Strict editorial transparency**: read our [Ownership Manifesto](https://appsyouown.com/manifesto) and [Editor's Pick & Open-Source Curation Bar](https://appsyouown.com/about)`);
+  lines.push(`- **Want to suggest an app, missing subscription, or deal?** Use the quick web form at [appsyouown.com/submit](https://appsyouown.com/submit), open an [App Issue](https://github.com/appsyouown/apps-you-own/issues/new?template=submit-app.yml), or submit a Pull Request (see [CONTRIBUTING.md](CONTRIBUTING.md)).`);
   lines.push('');
 
   lines.push('## Pricing Definitions');
