@@ -36,20 +36,20 @@
       "storePrice": 19.99,
       "formattedPrice": "$19.99",
       "rating": 4.56,
-      "ratingCount": 1573,
-      "version": "8.2.4",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9d/ce/15/9dce152b-ea77-58e1-2df1-38966f390115/Writer-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/256x256bb.jpg",
+      "ratingCount": 1575,
+      "version": "8.2.5",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/90/3b/66/903b6674-1085-55c0-e326-3956752d3834/Writer-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/256x256bb.jpg",
       "screenshots": [
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b7/32/47/b73247fe-c630-d58c-f731-30cde2fd865b/iPhone__U00286.9-inch_U0029_01.png/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/53/42/ea/5342eab9-135b-a1ee-7c89-d2506dc9cd4b/iPhone__U00286.9-inch_U0029_02.png/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/40/43/ff/4043ffe6-954e-f534-d218-dc5f411918aa/iPhone__U00286.9-inch_U0029_03.png/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/58/64/65/58646569-284f-bbe8-b55c-bc61c5435789/iPhone__U00286.9-inch_U0029_04.png/320x480bb.jpg"
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e5/a1/3b/e5a13b1b-fce8-6158-fe6b-5a2e78debe88/iPhone__U00286.9-inch_U0029_01.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5f/54/23/5f542353-32ba-a833-4fe1-67f49a054930/iPhone__U00286.9-inch_U0029_02.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/75/3d/d1/753dd11e-a0f3-6d82-6541-331e449c9cbf/iPhone__U00286.9-inch_U0029_03.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8d/86/5b/8d865bb5-6b6d-a52a-1949-a8e29db4b539/iPhone__U00286.9-inch_U0029_04.png/320x480bb.jpg"
       ]
     },
     "googlePlay": null,
     "directUrl": null
   },
   "addedAt": "2026-12-08",
-  "verifiedAt": "2026-12-09",
+  "verifiedAt": "2026-12-10",
   "featured": false
 }

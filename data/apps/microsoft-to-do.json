@@ -40,7 +40,7 @@
       "storePrice": 0,
       "formattedPrice": "Free",
       "rating": 4.72,
-      "ratingCount": 271461,
+      "ratingCount": 271541,
       "version": "2.184",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cf/ad/c9/cfadc937-8c14-8c9e-e7e9-9f4f5a2a8167/To-Do-AppStore-0-1x_U007emarketing-0-11-0-sRGB-85-220-0.png/256x256bb.jpg",
       "screenshots": [
@@ -54,5 +54,5 @@
     "directUrl": null
   },
   "addedAt": "2026-12-08",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

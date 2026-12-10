@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T20:00:23.184Z",
-  "updatedDate": "2026-12-09",
+  "generatedAt": "2026-12-10T21:59:40.625Z",
+  "updatedDate": "2026-12-10",
   "stats": {
     "totalApps": 103,
     "featuredCount": 28,
@@ -128,8 +128,8 @@
           "kind": "software",
           "storePrice": 0,
           "formattedPrice": "Free",
-          "rating": 4.89,
-          "ratingCount": 54845,
+          "rating": 4.88,
+          "ratingCount": 54859,
           "version": "4.0.28",
           "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fb/f4/0d/fbf40dfa-cd15-7efa-f390-b68548ea1962/Paprika4-Cutout-Curl-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/256x256bb.jpg",
           "screenshots": [
@@ -143,9 +143,9 @@
         "directUrl": null
       },
       "addedAt": "2026-12-08",
-      "verifiedAt": "2026-12-09",
+      "verifiedAt": "2026-12-10",
       "featured": true,
-      "popularityScore": 35.179,
+      "popularityScore": 35.108,
       "activeDeals": [],
       "dealHistory": []
     },
@@ -186,7 +186,7 @@
           "storePrice": 9.99,
           "formattedPrice": "$9.99",
           "rating": 4.7,
-          "ratingCount": 61998,
+          "ratingCount": 62001,
           "version": "6.19",
           "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/33/b8/2e/33b82e2d-8824-30f9-78a9-9dd70fa0384f/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/256x256bb.jpg",
           "screenshots": [
@@ -200,7 +200,7 @@
         "directUrl": null
       },
       "addedAt": "2026-12-08",
-      "verifiedAt": "2026-12-09",
+      "verifiedAt": "2026-12-10",
       "featured": true,
       "popularityScore": 34.192,
       "activeDeals": [],
@@ -244,7 +244,7 @@
           "storePrice": 24.99,
           "formattedPrice": "$24.99",
           "rating": 4.8,
-          "ratingCount": 43882,
+          "ratingCount": 43894,
           "version": "15.2.7",
           "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bf/4c/d8/bf4cd871-723a-e939-b60c-fe9f384ada5e/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/256x256bb.jpg",
           "screenshots": [
@@ -258,9 +258,9 @@
         "directUrl": null
       },
       "addedAt": "2026-12-08",
-      "verifiedAt": "2026-12-09",
+      "verifiedAt": "2026-12-10",
       "featured": true,
-      "popularityScore": 33.826,
+      "popularityScore": 33.827,
       "activeDeals": [],
       "dealHistory": []
     },
@@ -303,7 +303,7 @@
           "storePrice": 9.99,
           "formattedPrice": "$9.99",
           "rating": 4.82,
-          "ratingCount": 28166,
+          "ratingCount": 28176,
           "version": "3.25.3",
           "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/78/3c/8d/783c8d18-e284-9a0c-3cc5-9907be288273/AppIcon-0-0-1x_U007ephone-0-0-0-1-0-0-85-220.png/256x256bb.jpg",
           "screenshots": [
@@ -317,9 +317,9 @@
         "directUrl": null
       },
       "addedAt": "2026-12-08",
-      "verifiedAt": "2026-12-09",
+      "verifiedAt": "2026-12-10",
       "featured": true,
-      "popularityScore": 32.559,
+      "popularityScore": 32.56,
       "activeDeals": [],
       "dealHistory": []
     },
@@ -362,9 +362,9 @@
           "storePrice": 5.99,
           "formattedPrice": "$5.99",
           "rating": 4.81,
-          "ratingCount": 27361,
-          "version": "11.6.1",
-          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e5/45/49/e54549c4-3a60-e1df-3033-6deb56a97872/orange_normal-0-0-1x_U007epad-0-1-0-85-220.png/256x256bb.jpg",
+          "ratingCount": 27360,
+          "version": "11.6.2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4a/8c/1e/4a8c1eda-36b1-72e5-0568-9260b498f1fe/orange_normal-0-0-1x_U007epad-0-1-0-85-220.png/256x256bb.jpg",
           "screenshots": [
             "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9d/a4/ec/9da4ece5-35ab-49ed-8fcc-a3cbd3733213/iPhone_18_Pro_Max-05-tasks.png/320x480bb.jpg",
             "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9f/4f/7c/9f4f7c8c-1596-df27-531c-82a8786c230e/iPhone_18_Pro_Max-10-stats.png/320x480bb.jpg",
@@ -376,7 +376,7 @@
         "directUrl": null
       },
       "addedAt": "2026-12-08",
-      "verifiedAt": "2026-12-09",
+      "verifiedAt": "2026-12-10",
       "featured": true,
       "popularityScore": 32.399,
       "activeDeals": [],
@@ -421,7 +421,7 @@
           "storePrice": 29.99,
           "formattedPrice": "$29.99",
           "rating": 4.75,
-          "ratingCount": 24871,
+          "ratingCount": 24875,
           "version": "5.6.2",
           "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8a/52/45/8a5245e8-55d1-cd55-da16-238df7b0ddca/LumaFusionComposerIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/256x256bb.jpg",
           "screenshots": [
@@ -435,8 +435,8 @@
         "directUrl": null
       },
       "addedAt": "2026-12-08",
-      "verifiedAt": "2026-12-09",
-      "popularityScore": 31.696,
+      "verifiedAt": "2026-12-10",
+      "popularityScore": 31.697,
       "activeDeals": [],
       "dealHistory": []
     },
@@ -476,7 +476,7 @@
           "storePrice": 12.99,
           "formattedPrice": "$12.99",
           "rating": 4.42,
-          "ratingCount": 51196,
+          "ratingCount": 51199,
           "version": "5.4.15",
           "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/60/60/a1/6060a16d-f36e-9bc9-cdd2-a77fd6abc420/AppIcon-0-0-1x_U007emarketing-0-5-0-85-220.png/256x256bb.jpg",
           "screenshots": [
@@ -490,9 +490,9 @@
         "directUrl": null
       },
       "addedAt": "2026-12-08",
-      "verifiedAt": "2026-12-09",
+      "verifiedAt": "2026-12-10",
       "featured": true,
-      "popularityScore": 31.597,
+      "popularityScore": 31.598,
       "activeDeals": [],
       "dealHistory": []
     },
@@ -535,9 +535,9 @@
           "storePrice": 0,
           "formattedPrice": "Free",
           "rating": 4.74,
-          "ratingCount": 15787,
-          "version": "7.10.1",
-          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6b/4c/e2/6b4ce28f-dbc4-f5f1-70a8-71e34d902a26/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/256x256bb.jpg",
+          "ratingCount": 15801,
+          "version": "7.10.2",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/34/15/94/34159407-c6f7-cd69-45be-9de7568a4d44/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/256x256bb.jpg",
           "screenshots": [
             "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0e/57/02/0e57029e-7740-ac7d-f27c-2d738b70e50a/14fc3b00-c142-4b46-b458-50725402cf6d_En_5.5_1.png/392x696bb.png",
             "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5e/09/d4/5e09d4b2-a045-8973-65e1-d4bf39de74cf/9edc6b6f-b870-431e-83eb-75c358d3204b_En_5.5_2.png/392x696bb.png",
@@ -549,9 +549,9 @@
         "directUrl": null
       },
       "addedAt": "2026-12-08",
-      "verifiedAt": "2026-12-09",
+      "verifiedAt": "2026-12-10",
       "featured": true,
-      "popularityScore": 30.21,
+      "popularityScore": 30.213,
       "activeDeals": [],
       "dealHistory": []
     },
@@ -593,7 +593,7 @@
           "storePrice": 0,
           "formattedPrice": "Free",
           "rating": 4.69,
-          "ratingCount": 15710,
+          "ratingCount": 15735,
           "version": "5.1.2",
           "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1b/fa/1b/1bfa1bb2-55f8-bec6-a07a-3c8127929bc6/AppIcon_5.0-0-0-1x_U007epad-0-1-0-0-sRGB-GLES2_U002c0-85-220.png/256x256bb.jpg",
           "screenshots": [
@@ -607,8 +607,8 @@
         "directUrl": null
       },
       "addedAt": "2026-12-08",
-      "verifiedAt": "2026-12-09",
-      "popularityScore": 29.876,
+      "verifiedAt": "2026-12-10",
+      "popularityScore": 29.881,
       "activeDeals": [],
       "dealHistory": []
     },
@@ -652,7 +652,7 @@
           "storePrice": 0,
           "formattedPrice": "Free",
           "rating": 4.79,
-          "ratingCount": 169864,
+          "ratingCount": 169917,
           "version": "5.0.1",
           "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/97/3e/25/973e2530-6714-c1c0-06aa-fee654f1d188/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/256x256bb.jpg",
           "screenshots": [
@@ -666,7 +666,7 @@
         "directUrl": null
       },
       "addedAt": "2026-12-08",
-      "verifiedAt": "2026-12-09",
+      "verifiedAt": "2026-12-10",
       "featured": true,
       "popularityScore": 28.359,
       "activeDeals": [],
@@ -710,7 +710,7 @@
           "storePrice": 0,
           "formattedPrice": "Free",
           "rating": 4.63,
-          "ratingCount": 26713,
+          "ratingCount": 26730,
           "version": "1.23.7",
           "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c5/bd/6b/c5bd6bd5-e5cb-fbc4-ec29-ab1d1eb04996/appIconOriginal-0-0-1x_U007ephone-0-0-0-1-0-0-sRGB-85-220.png/256x256bb.jpg",
           "screenshots": [
@@ -724,8 +724,8 @@
         "directUrl": null
       },
       "addedAt": "2026-12-08",
-      "verifiedAt": "2026-12-09",
-      "popularityScore": 27.055,
+      "verifiedAt": "2026-12-10",
+      "popularityScore": 27.057,
       "activeDeals": [],
       "dealHistory": []
     },
@@ -782,7 +782,7 @@
         "directUrl": null
       },
       "addedAt": "2026-12-08",
-      "verifiedAt": "2026-12-09",
+      "verifiedAt": "2026-12-10",
       "featured": false,
       "popularityScore": 26.236,
       "activeDeals": [],
@@ -826,7 +826,7 @@
           "storePrice": 0,
           "formattedPrice": "Free",
           "rating": 4.86,
-          "ratingCount": 114097,
+          "ratingCount": 114102,
           "version": "4.3.1",
           "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4c/9b/65/4c9b6580-123e-956d-bae3-9b10f5c9d23e/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/256x256bb.jpg",
           "screenshots": [
@@ -840,7 +840,7 @@
         "directUrl": null
       },
       "addedAt": "2026-12-08",
-      "verifiedAt": "2026-12-09",
+      "verifiedAt": "2026-12-10",
       "featured": true,
       "popularityScore": 25.759,
       "activeDeals": [],
@@ -897,7 +897,7 @@
         "directUrl": null
       },
       "addedAt": "2026-12-08",
-      "verifiedAt": "2026-12-09",
+      "verifiedAt": "2026-12-10",
       "featured": false,
       "popularityScore": 25.548,
       "activeDeals": [],
@@ -941,7 +941,7 @@
           "storePrice": 0,
           "formattedPrice": "Free",
           "rating": 4.87,
-          "ratingCount": 166123,
+          "ratingCount": 166186,
           "version": "1.94.30",
           "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/31/b5/6c/31b56c91-99de-2aea-ed44-448ed05345d0/AppIcon-Main-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/256x256bb.jpg",
           "screenshots": [
@@ -955,7 +955,7 @@
         "directUrl": null
       },
       "addedAt": "2026-12-08",
-      "verifiedAt": "2026-12-09",
+      "verifiedAt": "2026-12-10",
       "featured": false,
       "popularityScore": 25.072,
       "activeDeals": [],
@@ -1000,7 +1000,7 @@
           "storePrice": 0,
           "formattedPrice": "Free",
           "rating": 4.81,
-          "ratingCount": 308202,
+          "ratingCount": 308367,
           "version": "8.16.3",
           "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4d/a7/47/4da7479b-dd21-2a95-966e-acb756ad0514/AppIconNew-0-0-1x_U007ephone-0-1-0-sRGB-0-85-220.png/256x256bb.jpg",
           "screenshots": [
@@ -1014,7 +1014,7 @@
         "directUrl": null
       },
       "addedAt": "2026-12-08",
-      "verifiedAt": "2026-12-09",
+      "verifiedAt": "2026-12-10",
       "featured": false,
       "popularityScore": 24.763,
       "activeDeals": [],
@@ -1062,7 +1062,7 @@
           "storePrice": 0,
           "formattedPrice": "Free",
           "rating": 4.76,
-          "ratingCount": 37852,
+          "ratingCount": 37938,
           "version": "2026.11.0",
           "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5d/10/c7/5d10c767-7445-7be0-3fc0-7b358e4b2be0/AppIcon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.jpg",
           "screenshots": [
@@ -1076,9 +1076,9 @@
         "directUrl": null
       },
       "addedAt": "2026-12-08",
-      "verifiedAt": "2026-12-09",
+      "verifiedAt": "2026-12-10",
       "featured": true,
-      "popularityScore": 23.557,
+      "popularityScore": 23.562,
       "activeDeals": [],
       "dealHistory": []
     },
@@ -1121,7 +1121,7 @@
           "storePrice": 0,
           "formattedPrice": "Free",
           "rating": 4.75,
-          "ratingCount": 30925,
+          "ratingCount": 30926,
           "version": "2.18.3",
           "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f2/a7/96/f2a796e7-db4e-40a3-f757-e7dd69d8a981/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/256x256bb.jpg",
           "screenshots": [
@@ -1135,7 +1135,7 @@
         "directUrl": null
       },
       "addedAt": "2026-12-08",
-      "verifiedAt": "2026-12-09",
+      "verifiedAt": "2026-12-10",
       "popularityScore": 23.057,
       "activeDeals": [],
       "dealHistory": []
@@ -1191,7 +1191,7 @@
         "directUrl": null
       },
       "addedAt": "2026-12-08",
-      "verifiedAt": "2026-12-09",
+      "verifiedAt": "2026-12-10",
       "featured": true,
       "popularityScore": 23.053,
       "activeDeals": [],
@@ -1236,7 +1236,7 @@
           "storePrice": 0,
           "formattedPrice": "Free",
           "rating": 4.82,
-          "ratingCount": 25657,
+          "ratingCount": 25705,
           "version": "3.5.4",
           "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4f/cb/e1/4fcbe1d6-2f8e-6812-ca75-7fa26da439d4/AppIcon-0-0-1x_U007epad-0-9-0-85-220.png/256x256bb.jpg",
           "screenshots": [
@@ -1250,8 +1250,8 @@
         "directUrl": null
       },
       "addedAt": "2026-12-08",
-      "verifiedAt": "2026-12-09",
-      "popularityScore": 22.975,
+      "verifiedAt": "2026-12-10",
+      "popularityScore": 22.979,
       "activeDeals": [],
       "dealHistory": []
     },
@@ -1293,7 +1293,7 @@
           "storePrice": 0,
           "formattedPrice": "Free",
           "rating": 4.78,
-          "ratingCount": 29404,
+          "ratingCount": 29406,
           "version": "7.7.1",
           "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/30/c6/e3/30c6e311-56b3-bdde-b2b0-1f59eb1744c5/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/256x256bb.jpg",
           "screenshots": [
@@ -1307,7 +1307,7 @@
         "directUrl": null
       },
       "addedAt": "2026-12-08",
-      "verifiedAt": "2026-12-09",
+      "verifiedAt": "2026-12-10",
       "featured": false,
       "popularityScore": 22.428,
       "activeDeals": [],
@@ -1352,7 +1352,7 @@
           "storePrice": 0,
           "formattedPrice": "Free",
           "rating": 4.85,
-          "ratingCount": 4665026,
+          "ratingCount": 4667417,
           "version": "9.2.7",
           "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/10/23/62/10236224-4fbf-2e10-1026-2b6857694d43/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/256x256bb.jpg",
           "screenshots": [
@@ -1366,7 +1366,7 @@
         "directUrl": null
       },
       "addedAt": "2026-12-08",
-      "verifiedAt": "2026-12-09",
+      "verifiedAt": "2026-12-10",
       "featured": false,
       "popularityScore": 22.353,
       "activeDeals": [],
@@ -1425,7 +1425,7 @@
         "directUrl": null
       },
       "addedAt": "2026-12-08",
-      "verifiedAt": "2026-12-09",
+      "verifiedAt": "2026-12-10",
       "featured": false,
       "popularityScore": 22.254,
       "activeDeals": [],
@@ -1468,7 +1468,7 @@
           "storePrice": 0,
           "formattedPrice": "Free",
           "rating": 4.77,
-          "ratingCount": 351651,
+          "ratingCount": 352097,
           "version": "1.12",
           "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/21/ac/78/21ac7835-8a35-8137-b912-890e3d7f1043/journalCalistoga-0-0-1x_U007epad-0-1-85-220.png/256x256bb.jpg",
           "screenshots": [
@@ -1482,7 +1482,7 @@
         "directUrl": null
       },
       "addedAt": "2026-12-08",
-      "verifiedAt": "2026-12-09",
+      "verifiedAt": "2026-12-10",
       "featured": false,
       "popularityScore": 21.985,
       "activeDeals": [],
@@ -1538,7 +1538,7 @@
         "directUrl": null
       },
       "addedAt": "2026-12-08",
-      "verifiedAt": "2026-12-09",
+      "verifiedAt": "2026-12-10",
       "featured": false,
       "popularityScore": 21.933,
       "activeDeals": [],
@@ -1582,7 +1582,7 @@
           "storePrice": 0,
           "formattedPrice": "Free",
           "rating": 4.67,
-          "ratingCount": 28815,
+          "ratingCount": 28821,
           "version": "8.5.12",
           "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f9/b0/28/f9b0288d-2537-4556-9f8a-bdd6ed2b4060/AppIcon-0-0-1x_U007epad-0-11-0-0-0-0-85-220.png/256x256bb.jpg",
           "screenshots": [
@@ -1596,9 +1596,9 @@
         "directUrl": null
       },
       "addedAt": "2026-12-08",
-      "verifiedAt": "2026-12-09",
+      "verifiedAt": "2026-12-10",
       "featured": false,
-      "popularityScore": 21.868,
+      "popularityScore": 21.869,
       "activeDeals": [],
       "dealHistory": []
     },
@@ -1643,9 +1643,9 @@
           "storePrice": 0,
           "formattedPrice": "Free",
           "rating": 4.73,
-          "ratingCount": 1126186,
-          "version": "8.39.1",
-          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f1/ef/bd/f1efbdad-d24b-c242-5cd9-970a15de8904/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-85-220.png/256x256bb.jpg",
+          "ratingCount": 1126853,
+          "version": "8.40",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/99/1b/fa/991bfad8-b33e-f009-4044-abf152b63705/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-85-220.png/256x256bb.jpg",
           "screenshots": [
             "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8f/f9/29/8ff9299e-a322-e85e-8a8e-dd618fbe8125/5.5_Privacy.png/392x696bb.png",
             "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fa/af/35/faaf353c-d6f6-bb00-4780-7e801ed38926/5.5_DisappearingMessages.png/392x696bb.png",
@@ -1657,7 +1657,7 @@
         "directUrl": null
       },
       "addedAt": "2026-12-08",
-      "verifiedAt": "2026-12-09",
+      "verifiedAt": "2026-12-10",
       "popularityScore": 21.8,
       "activeDeals": [],
       "dealHistory": []
@@ -1704,7 +1704,7 @@
           "storePrice": 0,
           "formattedPrice": "Free",
           "rating": 4.72,
-          "ratingCount": 271461,
+          "ratingCount": 271541,
           "version": "2.184",
           "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cf/ad/c9/cfadc937-8c14-8c9e-e7e9-9f4f5a2a8167/To-Do-AppStore-0-1x_U007emarketing-0-11-0-sRGB-85-220-0.png/256x256bb.jpg",
           "screenshots": [
@@ -1718,7 +1718,7 @@
         "directUrl": null
       },
       "addedAt": "2026-12-08",
-      "verifiedAt": "2026-12-09",
+      "verifiedAt": "2026-12-10",
       "popularityScore": 21.754,
       "activeDeals": [],
       "dealHistory": []
@@ -1762,7 +1762,7 @@
           "storePrice": 6.99,
           "formattedPrice": "$6.99",
           "rating": 4.81,
-          "ratingCount": 2508,
+          "ratingCount": 2509,
           "version": "2026.2.4",
           "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/95/a4/33/95a43399-296b-e9b3-0ed7-744f83af262c/lumy_v1-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/256x256bb.jpg",
           "screenshots": [
@@ -1776,9 +1776,9 @@
         "directUrl": null
       },
       "addedAt": "2026-12-08",
-      "verifiedAt": "2026-12-09",
+      "verifiedAt": "2026-12-10",
       "featured": false,
-      "popularityScore": 21.594,
+      "popularityScore": 21.595,
       "activeDeals": [],
       "dealHistory": []
     },
@@ -1819,7 +1819,7 @@
           "storePrice": 0,
           "formattedPrice": "Free",
           "rating": 4.56,
-          "ratingCount": 1274,
+          "ratingCount": 1275,
           "version": "2026.1",
           "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/eb/17/de/eb17de71-4f25-efaa-9726-b419c892502d/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/256x256bb.jpg",
           "screenshots": [
@@ -1833,8 +1833,8 @@
         "directUrl": null
       },
       "addedAt": "2026-12-08",
-      "verifiedAt": "2026-12-09",
-      "popularityScore": 21.518,
+      "verifiedAt": "2026-12-10",
+      "popularityScore": 21.52,
       "activeDeals": [],
       "dealHistory": []
     },
@@ -1877,7 +1877,7 @@
           "storePrice": 0,
           "formattedPrice": "Free",
           "rating": 4.65,
-          "ratingCount": 83587,
+          "ratingCount": 83602,
           "version": "155.0",
           "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/68/db/93/68db9301-1361-2f0e-8514-050819826ffe/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/256x256bb.jpg",
           "screenshots": [
@@ -1891,7 +1891,7 @@
         "directUrl": null
       },
       "addedAt": "2026-12-08",
-      "verifiedAt": "2026-12-09",
+      "verifiedAt": "2026-12-10",
       "popularityScore": 21.432,
       "activeDeals": [],
       "dealHistory": []
@@ -1937,7 +1937,7 @@
           "storePrice": 0,
           "formattedPrice": "Free",
           "rating": 4.65,
-          "ratingCount": 220816,
+          "ratingCount": 220857,
           "version": "162.0",
           "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/eb/93/b2/eb93b27e-5c0a-7789-578a-f800cc6335f7/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/256x256bb.jpg",
           "screenshots": [
@@ -1951,7 +1951,7 @@
         "directUrl": null
       },
       "addedAt": "2026-12-08",
-      "verifiedAt": "2026-12-09",
+      "verifiedAt": "2026-12-10",
       "popularityScore": 21.432,
       "activeDeals": [],
       "dealHistory": []
@@ -2009,7 +2009,7 @@
         "directUrl": null
       },
       "addedAt": "2026-12-08",
-      "verifiedAt": "2026-12-09",
+      "verifiedAt": "2026-12-10",
       "featured": false,
       "popularityScore": 21.287,
       "activeDeals": [],
@@ -2054,7 +2054,7 @@
           "storePrice": 7.99,
           "formattedPrice": "$7.99",
           "rating": 4.66,
-          "ratingCount": 2862,
+          "ratingCount": 2873,
           "version": "26.7",
           "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/80/10/88/801088d3-d576-83f9-25f1-de7f080ea0d3/AppIcon-Default-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/256x256bb.jpg",
           "screenshots": [
@@ -2068,9 +2068,9 @@
         "directUrl": null
       },
       "addedAt": "2026-12-08",
-      "verifiedAt": "2026-12-09",
+      "verifiedAt": "2026-12-10",
       "featured": false,
-      "popularityScore": 21.272,
+      "popularityScore": 21.282,
       "activeDeals": [],
       "dealHistory": []
     },
@@ -2114,7 +2114,7 @@
           "storePrice": 0,
           "formattedPrice": "Free",
           "rating": 4.57,
-          "ratingCount": 113978,
+          "ratingCount": 114010,
           "version": "8.5.2",
           "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/13/b3/37/13b337e2-3351-9147-ecee-b6b48674ed31/AppIconDefault-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/256x256bb.jpg",
           "screenshots": [
@@ -2128,7 +2128,7 @@
         "directUrl": null
       },
       "addedAt": "2026-12-08",
-      "verifiedAt": "2026-12-09",
+      "verifiedAt": "2026-12-10",
       "popularityScore": 21.063,
       "activeDeals": [],
       "dealHistory": []
@@ -2171,7 +2171,7 @@
           "storePrice": 0,
           "formattedPrice": "Free",
           "rating": 4.55,
-          "ratingCount": 455473,
+          "ratingCount": 455815,
           "version": "2.11",
           "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/30/02/e4/3002e4db-623c-9dab-162e-5b59e7d7df1b/FreeformCalistoga-0-0-1x_U007epad-0-1-85-220.png/256x256bb.jpg",
           "screenshots": [
@@ -2185,7 +2185,7 @@
         "directUrl": null
       },
       "addedAt": "2026-12-08",
-      "verifiedAt": "2026-12-09",
+      "verifiedAt": "2026-12-10",
       "featured": false,
       "popularityScore": 20.971,
       "activeDeals": [],
@@ -2229,7 +2229,7 @@
           "storePrice": 0,
           "formattedPrice": "Free",
           "rating": 4.63,
-          "ratingCount": 912,
+          "ratingCount": 913,
           "version": "2.6.2",
           "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/06/71/0b/06710b62-6fa7-e08d-9f2c-cd3585856707/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/256x256bb.jpg",
           "screenshots": [
@@ -2243,9 +2243,9 @@
         "directUrl": null
       },
       "addedAt": "2026-12-08",
-      "verifiedAt": "2026-12-09",
+      "verifiedAt": "2026-12-10",
       "featured": true,
-      "popularityScore": 20.837,
+      "popularityScore": 20.84,
       "activeDeals": [],
       "dealHistory": []
     },
@@ -2286,7 +2286,7 @@
           "storePrice": 5.99,
           "formattedPrice": "$5.99",
           "rating": 3.81,
-          "ratingCount": 13006,
+          "ratingCount": 13007,
           "version": "5.0.3",
           "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c7/ec/1a/c7ec1a3f-fc0c-f1fd-5173-69b5da1cfd1d/AppIcon-pocket-0-0-1x_U007ephone-0-1-0-sRGB-0-85-220.png/256x256bb.jpg",
           "screenshots": [
@@ -2300,7 +2300,7 @@
         "directUrl": null
       },
       "addedAt": "2026-12-08",
-      "verifiedAt": "2026-12-09",
+      "verifiedAt": "2026-12-10",
       "featured": false,
       "popularityScore": 20.693,
       "activeDeals": [],
@@ -2344,7 +2344,7 @@
           "storePrice": 9.99,
           "formattedPrice": "$9.99",
           "rating": 4.73,
-          "ratingCount": 2028,
+          "ratingCount": 2029,
           "version": "1.4.3",
           "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8d/df/57/8ddf5799-ae9f-c92a-967d-70e14e36d4da/AppIcon-0-0-1x_U007ephone-0-1-0-0-sRGB-85-220.png/256x256bb.jpg",
           "screenshots": [
@@ -2358,8 +2358,8 @@
         "directUrl": null
       },
       "addedAt": "2026-12-08",
-      "verifiedAt": "2026-12-09",
-      "popularityScore": 20.661,
+      "verifiedAt": "2026-12-10",
+      "popularityScore": 20.663,
       "activeDeals": [],
       "dealHistory": []
     },
@@ -2402,7 +2402,7 @@
           "storePrice": 0,
           "formattedPrice": "Free",
           "rating": 4.86,
-          "ratingCount": 32916,
+          "ratingCount": 32982,
           "version": "4.2.3",
           "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9c/13/30/9c133006-1e7d-e773-3904-934fce8b51b7/ProdAppIcon-0-0-1x_U007epad-0-0-0-1-0-0-0-85-220.png/256x256bb.jpg",
           "screenshots": [
@@ -2416,8 +2416,8 @@
         "directUrl": null
       },
       "addedAt": "2026-12-08",
-      "verifiedAt": "2026-12-09",
-      "popularityScore": 20.638,
+      "verifiedAt": "2026-12-10",
+      "popularityScore": 20.642,
       "activeDeals": [],
       "dealHistory": []
     },
@@ -2474,7 +2474,7 @@
         "directUrl": null
       },
       "addedAt": "2026-12-08",
-      "verifiedAt": "2026-12-09",
+      "verifiedAt": "2026-12-10",
       "featured": false,
       "popularityScore": 20.469,
       "activeDeals": [],
@@ -2533,7 +2533,7 @@
         "directUrl": null
       },
       "addedAt": "2026-12-08",
-      "verifiedAt": "2026-12-09",
+      "verifiedAt": "2026-12-10",
       "featured": true,
       "popularityScore": 20.446,
       "activeDeals": [],
@@ -2576,7 +2576,7 @@
           "storePrice": 24.99,
           "formattedPrice": "$24.99",
           "rating": 3.92,
-          "ratingCount": 2527,
+          "ratingCount": 2528,
           "version": "26.10.2",
           "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f6/93/7f/f6937f73-323b-e693-9088-88745df2ab39/AppIcon-0-0-1x_U007emarketing-0-5-0-85-220.png/256x256bb.jpg",
           "screenshots": [
@@ -2590,9 +2590,9 @@
         "directUrl": null
       },
       "addedAt": "2026-12-08",
-      "verifiedAt": "2026-12-09",
+      "verifiedAt": "2026-12-10",
       "featured": true,
-      "popularityScore": 20.258,
+      "popularityScore": 20.259,
       "activeDeals": [],
       "dealHistory": []
     },
@@ -2635,7 +2635,7 @@
           "storePrice": 0,
           "formattedPrice": "Free",
           "rating": 4.72,
-          "ratingCount": 36259,
+          "ratingCount": 36273,
           "version": "6.0.4",
           "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0a/e2/77/0ae277fa-dff8-9151-09a8-bb544a9581c2/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/256x256bb.jpg",
           "screenshots": [
@@ -2649,7 +2649,7 @@
         "directUrl": null
       },
       "addedAt": "2026-12-08",
-      "verifiedAt": "2026-12-09",
+      "verifiedAt": "2026-12-10",
       "popularityScore": 20.23,
       "activeDeals": [],
       "dealHistory": []
@@ -2693,7 +2693,7 @@
           "storePrice": 0,
           "formattedPrice": "Free",
           "rating": 4.6,
-          "ratingCount": 2048,
+          "ratingCount": 2049,
           "version": "8.7.5",
           "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/04/81/aa/0481aae0-7e22-8997-f6ce-72b0a2e29480/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/256x256bb.jpg",
           "screenshots": [
@@ -2707,9 +2707,9 @@
         "directUrl": null
       },
       "addedAt": "2026-12-08",
-      "verifiedAt": "2026-12-09",
+      "verifiedAt": "2026-12-10",
       "featured": false,
-      "popularityScore": 20.119,
+      "popularityScore": 20.121,
       "activeDeals": [],
       "dealHistory": []
     },
@@ -2765,7 +2765,7 @@
         "directUrl": null
       },
       "addedAt": "2026-12-08",
-      "verifiedAt": "2026-12-09",
+      "verifiedAt": "2026-12-10",
       "featured": true,
       "popularityScore": 19.702,
       "activeDeals": [],
@@ -2809,7 +2809,7 @@
           "storePrice": 0,
           "formattedPrice": "Free",
           "rating": 4.71,
-          "ratingCount": 8937,
+          "ratingCount": 8940,
           "version": "6.1",
           "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/dd/67/2f/dd672f20-a9ad-143d-3941-9ccd2b796053/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-85-220.png/256x256bb.jpg",
           "screenshots": [
@@ -2823,9 +2823,9 @@
         "directUrl": null
       },
       "addedAt": "2026-12-08",
-      "verifiedAt": "2026-12-09",
+      "verifiedAt": "2026-12-10",
       "featured": false,
-      "popularityScore": 19.543,
+      "popularityScore": 19.544,
       "activeDeals": [],
       "dealHistory": []
     },
@@ -2880,7 +2880,7 @@
         "directUrl": null
       },
       "addedAt": "2026-12-08",
-      "verifiedAt": "2026-12-09",
+      "verifiedAt": "2026-12-10",
       "featured": false,
       "popularityScore": 19.524,
       "activeDeals": [],
@@ -2925,7 +2925,7 @@
           "storePrice": 0,
           "formattedPrice": "Free",
           "rating": 4.75,
-          "ratingCount": 8168,
+          "ratingCount": 8180,
           "version": "5.4.2",
           "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/60/3c/e5/603ce5de-d4ca-6369-25f4-010c642aa4e1/FocusPomoAppIcon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.jpg",
           "screenshots": [
@@ -2939,9 +2939,9 @@
         "directUrl": null
       },
       "addedAt": "2026-12-08",
-      "verifiedAt": "2026-12-09",
+      "verifiedAt": "2026-12-10",
       "featured": false,
-      "popularityScore": 19.514,
+      "popularityScore": 19.518,
       "activeDeals": [],
       "dealHistory": []
     },
@@ -2983,7 +2983,7 @@
           "storePrice": 4.99,
           "formattedPrice": "$4.99",
           "rating": 4.68,
-          "ratingCount": 1400,
+          "ratingCount": 1401,
           "version": "2.48.2",
           "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e6/ce/8f/e6ce8f9a-d4b5-542b-5a90-16755dd47d3c/AppIcon-0-0-1x_U007epad-0-0-0-1-0-85-220.png/256x256bb.jpg",
           "screenshots": [
@@ -2997,9 +2997,9 @@
         "directUrl": null
       },
       "addedAt": "2026-12-08",
-      "verifiedAt": "2026-12-09",
+      "verifiedAt": "2026-12-10",
       "featured": false,
-      "popularityScore": 19.455,
+      "popularityScore": 19.457,
       "activeDeals": [],
       "dealHistory": []
     },
@@ -3041,7 +3041,7 @@
           "storePrice": 0,
           "formattedPrice": "Free",
           "rating": 4.45,
-          "ratingCount": 13764,
+          "ratingCount": 13763,
           "version": "3.4.1",
           "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/46/d4/33/46d4336a-869b-793a-da6f-47141d6c55b0/titanium-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/256x256bb.jpg",
           "screenshots": [
@@ -3055,7 +3055,7 @@
         "directUrl": null
       },
       "addedAt": "2026-12-08",
-      "verifiedAt": "2026-12-09",
+      "verifiedAt": "2026-12-10",
       "popularityScore": 19.34,
       "activeDeals": [],
       "dealHistory": []
@@ -3098,23 +3098,23 @@
           "storePrice": 19.99,
           "formattedPrice": "$19.99",
           "rating": 4.56,
-          "ratingCount": 1573,
-          "version": "8.2.4",
-          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9d/ce/15/9dce152b-ea77-58e1-2df1-38966f390115/Writer-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/256x256bb.jpg",
+          "ratingCount": 1575,
+          "version": "8.2.5",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/90/3b/66/903b6674-1085-55c0-e326-3956752d3834/Writer-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/256x256bb.jpg",
           "screenshots": [
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b7/32/47/b73247fe-c630-d58c-f731-30cde2fd865b/iPhone__U00286.9-inch_U0029_01.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/53/42/ea/5342eab9-135b-a1ee-7c89-d2506dc9cd4b/iPhone__U00286.9-inch_U0029_02.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/40/43/ff/4043ffe6-954e-f534-d218-dc5f411918aa/iPhone__U00286.9-inch_U0029_03.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/58/64/65/58646569-284f-bbe8-b55c-bc61c5435789/iPhone__U00286.9-inch_U0029_04.png/320x480bb.jpg"
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e5/a1/3b/e5a13b1b-fce8-6158-fe6b-5a2e78debe88/iPhone__U00286.9-inch_U0029_01.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5f/54/23/5f542353-32ba-a833-4fe1-67f49a054930/iPhone__U00286.9-inch_U0029_02.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/75/3d/d1/753dd11e-a0f3-6d82-6541-331e449c9cbf/iPhone__U00286.9-inch_U0029_03.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8d/86/5b/8d865bb5-6b6d-a52a-1949-a8e29db4b539/iPhone__U00286.9-inch_U0029_04.png/320x480bb.jpg"
           ]
         },
         "googlePlay": null,
         "directUrl": null
       },
       "addedAt": "2026-12-08",
-      "verifiedAt": "2026-12-09",
+      "verifiedAt": "2026-12-10",
       "featured": false,
-      "popularityScore": 19.258,
+      "popularityScore": 19.262,
       "activeDeals": [],
       "dealHistory": []
     },
@@ -3158,7 +3158,7 @@
           "storePrice": 0,
           "formattedPrice": "Free",
           "rating": 4.58,
-          "ratingCount": 29045,
+          "ratingCount": 29047,
           "version": "2.2026.49100",
           "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d4/c6/eb/d4c6eb1f-a1e2-7dfd-0a35-38f150b598d5/keep_2026_ios-0-0-1x_U007epad-0-0-0-1-0-0-0-85-220.png/256x256bb.jpg",
           "screenshots": [
@@ -3172,7 +3172,7 @@
         "directUrl": null
       },
       "addedAt": "2026-12-08",
-      "verifiedAt": "2026-12-09",
+      "verifiedAt": "2026-12-10",
       "popularityScore": 19.215,
       "activeDeals": [],
       "dealHistory": []
@@ -3215,7 +3215,7 @@
           "storePrice": 5.99,
           "formattedPrice": "$5.99",
           "rating": 4.73,
-          "ratingCount": 1041,
+          "ratingCount": 1040,
           "version": "2.5.6",
           "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9e/b8/d5/9eb8d5a1-2f16-bc08-2563-0d3f2f24f247/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/256x256bb.jpg",
           "screenshots": [
@@ -3229,9 +3229,9 @@
         "directUrl": null
       },
       "addedAt": "2026-12-08",
-      "verifiedAt": "2026-12-09",
+      "verifiedAt": "2026-12-10",
       "featured": false,
-      "popularityScore": 18.866,
+      "popularityScore": 18.863,
       "activeDeals": [],
       "dealHistory": []
     },
@@ -3273,7 +3273,7 @@
           "storePrice": 0,
           "formattedPrice": "Free",
           "rating": 4.73,
-          "ratingCount": 4236,
+          "ratingCount": 4253,
           "version": "2026.12.02",
           "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cd/6f/3a/cd6f3a95-77b2-ec48-9cf2-c51eee90fac4/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/256x256bb.jpg",
           "screenshots": [
@@ -3287,9 +3287,9 @@
         "directUrl": null
       },
       "addedAt": "2026-12-08",
-      "verifiedAt": "2026-12-09",
+      "verifiedAt": "2026-12-10",
       "featured": true,
-      "popularityScore": 18.55,
+      "popularityScore": 18.559,
       "activeDeals": [],
       "dealHistory": []
     },
@@ -3330,8 +3330,8 @@
           "kind": "software",
           "storePrice": 9.99,
           "formattedPrice": "$9.99",
-          "rating": 4.44,
-          "ratingCount": 1237,
+          "rating": 4.43,
+          "ratingCount": 1238,
           "version": "3.1.18",
           "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f8/1d/05/f81d0598-c04b-aac5-1048-47ef376a6e90/AppIcon-0-0-1x_U007emarketing-0-7-0-0-0-85-220.png/256x256bb.jpg",
           "screenshots": [
@@ -3345,8 +3345,8 @@
         "directUrl": null
       },
       "addedAt": "2026-12-08",
-      "verifiedAt": "2026-12-09",
-      "popularityScore": 18.144,
+      "verifiedAt": "2026-12-10",
+      "popularityScore": 18.105,
       "activeDeals": [],
       "dealHistory": []
     },
@@ -3388,7 +3388,7 @@
           "storePrice": 0,
           "formattedPrice": "Free",
           "rating": 4.79,
-          "ratingCount": 3735,
+          "ratingCount": 3736,
           "version": "3.6.1",
           "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a0/69/9f/a0699f97-150e-1f12-e13b-3972adb7bad3/dark-noise-primary-0-0-1x_U007epad-0-1-0-85-220.png/256x256bb.jpg",
           "screenshots": [
@@ -3402,7 +3402,7 @@
         "directUrl": null
       },
       "addedAt": "2026-12-08",
-      "verifiedAt": "2026-12-09",
+      "verifiedAt": "2026-12-10",
       "featured": false,
       "popularityScore": 17.973,
       "activeDeals": [],
@@ -3461,7 +3461,7 @@
         "directUrl": null
       },
       "addedAt": "2026-12-08",
-      "verifiedAt": "2026-12-09",
+      "verifiedAt": "2026-12-10",
       "featured": false,
       "popularityScore": 17.622,
       "activeDeals": [],
@@ -3505,7 +3505,7 @@
           "storePrice": 9.99,
           "formattedPrice": "$9.99",
           "rating": 4.72,
-          "ratingCount": 651,
+          "ratingCount": 652,
           "version": "4.1.3",
           "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/26/ef/a8/26efa829-8302-eff8-25a5-c877794235aa/AppIcon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.jpg",
           "screenshots": [
@@ -3519,9 +3519,9 @@
         "directUrl": null
       },
       "addedAt": "2026-12-08",
-      "verifiedAt": "2026-12-09",
+      "verifiedAt": "2026-12-10",
       "featured": false,
-      "popularityScore": 17.571,
+      "popularityScore": 17.575,
       "activeDeals": [],
       "dealHistory": []
     },
@@ -3563,9 +3563,9 @@
           "storePrice": 0,
           "formattedPrice": "Free",
           "rating": 4.84,
-          "ratingCount": 2682,
-          "version": "1.19.4",
-          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c0/49/81/c0498144-28fc-6ff7-059d-d41013b675f0/NewAppIcon-0-0-1x_U007ephone-0-1-85-220.png/256x256bb.jpg",
+          "ratingCount": 2687,
+          "version": "1.19.5",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ad/34/82/ad3482b2-9505-1c33-648a-2bfe674df99c/NewAppIcon-0-0-1x_U007ephone-0-1-85-220.png/256x256bb.jpg",
           "screenshots": [
             "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/26/78/97/26789724-e33e-807f-0b68-333df201f461/01-progress.png/320x480bb.jpg",
             "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/db/25/e8/db25e8ec-c846-bdc1-5fb5-0986340c62f6/02-widgets.png/320x480bb.jpg",
@@ -3577,9 +3577,9 @@
         "directUrl": null
       },
       "addedAt": "2026-12-08",
-      "verifiedAt": "2026-12-09",
+      "verifiedAt": "2026-12-10",
       "featured": false,
-      "popularityScore": 17.432,
+      "popularityScore": 17.436,
       "activeDeals": [],
       "dealHistory": []
     },
@@ -3635,7 +3635,7 @@
         "directUrl": null
       },
       "addedAt": "2026-12-08",
-      "verifiedAt": "2026-12-09",
+      "verifiedAt": "2026-12-10",
       "featured": false,
       "popularityScore": 17.025,
       "activeDeals": [],
@@ -3680,7 +3680,7 @@
           "storePrice": 0,
           "formattedPrice": "Free",
           "rating": 4.85,
-          "ratingCount": 1599,
+          "ratingCount": 1600,
           "version": "2.4.1",
           "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3b/cc/3c/3bcc3c28-0af2-d2fe-9c5f-8d63db751329/AppIcon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.jpg",
           "screenshots": [
@@ -3694,8 +3694,8 @@
         "directUrl": null
       },
       "addedAt": "2026-12-08",
-      "verifiedAt": "2026-12-09",
-      "popularityScore": 16.811,
+      "verifiedAt": "2026-12-10",
+      "popularityScore": 16.813,
       "activeDeals": [],
       "dealHistory": []
     },
@@ -3753,7 +3753,7 @@
         "directUrl": null
       },
       "addedAt": "2026-12-08",
-      "verifiedAt": "2026-12-09",
+      "verifiedAt": "2026-12-10",
       "featured": true,
       "popularityScore": 16.757,
       "activeDeals": [],
@@ -3798,7 +3798,7 @@
           "storePrice": 0,
           "formattedPrice": "Free",
           "rating": 4.59,
-          "ratingCount": 7048,
+          "ratingCount": 7046,
           "version": "3.27.4",
           "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6c/23/cf/6c23cf8b-e947-0892-6071-3dc3c67cf823/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/256x256bb.jpg",
           "screenshots": [
@@ -3812,9 +3812,9 @@
         "directUrl": null
       },
       "addedAt": "2026-12-08",
-      "verifiedAt": "2026-12-09",
+      "verifiedAt": "2026-12-10",
       "featured": false,
-      "popularityScore": 16.606,
+      "popularityScore": 16.605,
       "activeDeals": [],
       "dealHistory": []
     },
@@ -3868,7 +3868,7 @@
         "directUrl": null
       },
       "addedAt": "2026-12-08",
-      "verifiedAt": "2026-12-09",
+      "verifiedAt": "2026-12-10",
       "featured": false,
       "popularityScore": 16.206,
       "activeDeals": [],
@@ -3930,7 +3930,7 @@
         "directUrl": null
       },
       "addedAt": "2026-12-08",
-      "verifiedAt": "2026-12-09",
+      "verifiedAt": "2026-12-10",
       "popularityScore": 16.205,
       "activeDeals": [],
       "dealHistory": []
@@ -3973,7 +3973,7 @@
           "storePrice": 0,
           "formattedPrice": "Free",
           "rating": 4.6,
-          "ratingCount": 5313,
+          "ratingCount": 5317,
           "version": "2.9.0",
           "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/09/ab/98/09ab9816-1b5d-96bc-4c2c-2d6b404b18e0/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/256x256bb.jpg",
           "screenshots": [
@@ -3987,9 +3987,9 @@
         "directUrl": null
       },
       "addedAt": "2026-12-08",
-      "verifiedAt": "2026-12-09",
+      "verifiedAt": "2026-12-10",
       "featured": false,
-      "popularityScore": 16.112,
+      "popularityScore": 16.113,
       "activeDeals": [],
       "dealHistory": []
     },
@@ -4031,7 +4031,7 @@
           "storePrice": 4.99,
           "formattedPrice": "$4.99",
           "rating": 4.12,
-          "ratingCount": 842,
+          "ratingCount": 841,
           "version": "5.6",
           "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f1/d3/43/f1d3437b-1e5a-9965-849c-f057c94962af/AppIcon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.jpg",
           "screenshots": [
@@ -4045,9 +4045,9 @@
         "directUrl": null
       },
       "addedAt": "2026-12-08",
-      "verifiedAt": "2026-12-09",
+      "verifiedAt": "2026-12-10",
       "featured": false,
-      "popularityScore": 15.937,
+      "popularityScore": 15.934,
       "activeDeals": [],
       "dealHistory": []
     },
@@ -4089,7 +4089,7 @@
           "storePrice": 24,
           "formattedPrice": "$24.00",
           "rating": 4.69,
-          "ratingCount": 345,
+          "ratingCount": 346,
           "version": "1.11.1",
           "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b6/7a/df/b67adf6a-68d2-36cd-f8af-6a64ed2f3b73/AppIcon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.jpg",
           "screenshots": [
@@ -4101,9 +4101,9 @@
         "directUrl": null
       },
       "addedAt": "2026-12-08",
-      "verifiedAt": "2026-12-09",
+      "verifiedAt": "2026-12-10",
       "featured": false,
-      "popularityScore": 15.788,
+      "popularityScore": 15.796,
       "activeDeals": [],
       "dealHistory": []
     },
@@ -4159,7 +4159,7 @@
         "directUrl": null
       },
       "addedAt": "2026-12-08",
-      "verifiedAt": "2026-12-09",
+      "verifiedAt": "2026-12-10",
       "featured": false,
       "popularityScore": 15.748,
       "activeDeals": [],
@@ -4204,7 +4204,7 @@
           "storePrice": 0,
           "formattedPrice": "Free",
           "rating": 4.34,
-          "ratingCount": 6511,
+          "ratingCount": 6515,
           "version": "2026.12.02",
           "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2f/51/f4/2f51f446-37f8-efc2-3f44-bb5fbc2b3bed/wikipedia-app-icon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/256x256bb.jpg",
           "screenshots": [
@@ -4218,8 +4218,8 @@
         "directUrl": null
       },
       "addedAt": "2026-12-08",
-      "verifiedAt": "2026-12-09",
-      "popularityScore": 15.561,
+      "verifiedAt": "2026-12-10",
+      "popularityScore": 15.562,
       "activeDeals": [],
       "dealHistory": []
     },
@@ -4260,8 +4260,8 @@
           "kind": "software",
           "storePrice": 9.99,
           "formattedPrice": "$9.99",
-          "rating": 4.9,
-          "ratingCount": 212,
+          "rating": 4.89,
+          "ratingCount": 215,
           "version": "4.3.8",
           "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/dc/f5/62/dcf5625d-d536-449d-9ba5-0616597acb1d/Icon2Do-0-0-1x_U007ephone-0-1-0-85-220.png/256x256bb.jpg",
           "screenshots": [
@@ -4275,8 +4275,8 @@
         "directUrl": null
       },
       "addedAt": "2026-12-08",
-      "verifiedAt": "2026-12-09",
-      "popularityScore": 15.176,
+      "verifiedAt": "2026-12-10",
+      "popularityScore": 15.183,
       "activeDeals": [],
       "dealHistory": []
     },
@@ -4318,7 +4318,7 @@
           "storePrice": 0,
           "formattedPrice": "Free",
           "rating": 4.78,
-          "ratingCount": 1031,
+          "ratingCount": 1032,
           "version": "9.29",
           "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6f/70/21/6f7021cc-6d6f-8f35-a785-608de2c0c782/IconAssetFree_v1-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/256x256bb.jpg",
           "screenshots": [
@@ -4332,9 +4332,9 @@
         "directUrl": null
       },
       "addedAt": "2026-12-08",
-      "verifiedAt": "2026-12-09",
+      "verifiedAt": "2026-12-10",
       "featured": false,
-      "popularityScore": 15.145,
+      "popularityScore": 15.147,
       "activeDeals": [],
       "dealHistory": []
     },
@@ -4392,7 +4392,7 @@
         "directUrl": null
       },
       "addedAt": "2026-12-08",
-      "verifiedAt": "2026-12-09",
+      "verifiedAt": "2026-12-10",
       "featured": false,
       "popularityScore": 14.95,
       "activeDeals": [],
@@ -4450,7 +4450,7 @@
         "directUrl": null
       },
       "addedAt": "2026-12-08",
-      "verifiedAt": "2026-12-09",
+      "verifiedAt": "2026-12-10",
       "featured": false,
       "popularityScore": 14.89,
       "activeDeals": [],
@@ -4510,7 +4510,7 @@
         "directUrl": null
       },
       "addedAt": "2026-12-08",
-      "verifiedAt": "2026-12-09",
+      "verifiedAt": "2026-12-10",
       "featured": true,
       "popularityScore": 14.256,
       "activeDeals": [],
@@ -4567,7 +4567,7 @@
         "directUrl": null
       },
       "addedAt": "2026-12-08",
-      "verifiedAt": "2026-12-09",
+      "verifiedAt": "2026-12-10",
       "featured": false,
       "popularityScore": 14.184,
       "activeDeals": [],
@@ -4612,7 +4612,7 @@
           "storePrice": 0,
           "formattedPrice": "Free",
           "rating": 4.8,
-          "ratingCount": 489,
+          "ratingCount": 490,
           "version": "3.37",
           "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4c/39/be/4c39be4c-5407-80db-d1b9-33f28168dcec/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/256x256bb.jpg",
           "screenshots": [
@@ -4626,9 +4626,9 @@
         "directUrl": null
       },
       "addedAt": "2026-12-08",
-      "verifiedAt": "2026-12-09",
+      "verifiedAt": "2026-12-10",
       "featured": false,
-      "popularityScore": 13.598,
+      "popularityScore": 13.603,
       "activeDeals": [],
       "dealHistory": []
     },
@@ -4684,7 +4684,7 @@
         "directUrl": null
       },
       "addedAt": "2026-12-08",
-      "verifiedAt": "2026-12-09",
+      "verifiedAt": "2026-12-10",
       "featured": false,
       "popularityScore": 13.464,
       "activeDeals": [],
@@ -4742,7 +4742,7 @@
         "directUrl": null
       },
       "addedAt": "2026-12-08",
-      "verifiedAt": "2026-12-09",
+      "verifiedAt": "2026-12-10",
       "featured": false,
       "popularityScore": 13.223,
       "activeDeals": [],
@@ -4787,7 +4787,7 @@
           "storePrice": 0,
           "formattedPrice": "Free",
           "rating": 4.77,
-          "ratingCount": 355,
+          "ratingCount": 357,
           "version": "4.1.2",
           "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/80/70/89/807089d1-1274-353c-5c7a-89aaa1c378d6/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/256x256bb.jpg",
           "screenshots": [
@@ -4801,9 +4801,9 @@
         "directUrl": null
       },
       "addedAt": "2026-12-08",
-      "verifiedAt": "2026-12-09",
+      "verifiedAt": "2026-12-10",
       "featured": false,
-      "popularityScore": 12.833,
+      "popularityScore": 12.845,
       "activeDeals": [],
       "dealHistory": []
     },
@@ -4845,7 +4845,7 @@
           "storePrice": 0,
           "formattedPrice": "Free",
           "rating": 4.79,
-          "ratingCount": 547,
+          "ratingCount": 548,
           "version": "4.2.0",
           "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/50/6a/19/506a19ee-e1e8-df2c-9df9-aee0265e07dd/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/256x256bb.jpg",
           "screenshots": [
@@ -4857,9 +4857,9 @@
         "directUrl": null
       },
       "addedAt": "2026-12-08",
-      "verifiedAt": "2026-12-09",
+      "verifiedAt": "2026-12-10",
       "featured": false,
-      "popularityScore": 12.363,
+      "popularityScore": 12.367,
       "activeDeals": [],
       "dealHistory": []
     },
@@ -4903,8 +4903,8 @@
           "kind": "software",
           "storePrice": 0,
           "formattedPrice": "Free",
-          "rating": 4.4,
-          "ratingCount": 825,
+          "rating": 4.39,
+          "ratingCount": 828,
           "version": "1.106.4",
           "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/21/eb/48/21eb480a-1232-57a7-3f4e-b7548e5911c0/AppIcon-0-0-1x_U007epad-0-0-0-1-0-85-220.png/256x256bb.jpg",
           "screenshots": [
@@ -4915,8 +4915,8 @@
         "directUrl": null
       },
       "addedAt": "2026-12-08",
-      "verifiedAt": "2026-12-09",
-      "popularityScore": 12.084,
+      "verifiedAt": "2026-12-10",
+      "popularityScore": 12.063,
       "activeDeals": [],
       "dealHistory": []
     },
@@ -4957,7 +4957,7 @@
           "storePrice": 0,
           "formattedPrice": "Free",
           "rating": 4.8,
-          "ratingCount": 415,
+          "ratingCount": 428,
           "version": "3.2",
           "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f1/84/22/f18422f6-2131-392c-2f6c-8fe1bc6a49ef/AppIcon-0-0-1x_U007ephone-0-11-0-85-220.png/256x256bb.jpg",
           "screenshots": [
@@ -4971,9 +4971,9 @@
         "directUrl": null
       },
       "addedAt": "2026-12-08",
-      "verifiedAt": "2026-12-09",
+      "verifiedAt": "2026-12-10",
       "featured": false,
-      "popularityScore": 11.859,
+      "popularityScore": 11.918,
       "activeDeals": [],
       "dealHistory": []
     },
@@ -5032,7 +5032,7 @@
         "directUrl": null
       },
       "addedAt": "2026-12-08",
-      "verifiedAt": "2026-12-09",
+      "verifiedAt": "2026-12-10",
       "featured": false,
       "popularityScore": 10.895,
       "activeDeals": [],
@@ -5090,7 +5090,7 @@
         "directUrl": null
       },
       "addedAt": "2026-12-08",
-      "verifiedAt": "2026-12-09",
+      "verifiedAt": "2026-12-10",
       "popularityScore": 10.464,
       "activeDeals": [],
       "dealHistory": []
@@ -5135,7 +5135,7 @@
           "storePrice": 0,
           "formattedPrice": "Free",
           "rating": 4.52,
-          "ratingCount": 254,
+          "ratingCount": 256,
           "version": "0.49.2",
           "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/34/21/65/342165f8-30c2-fb4b-fd71-302488afc1fb/AppIcon-0-0-1x_U007epad-0-1-P3-85-220.png/256x256bb.jpg",
           "screenshots": [
@@ -5149,8 +5149,8 @@
         "directUrl": null
       },
       "addedAt": "2026-12-08",
-      "verifiedAt": "2026-12-09",
-      "popularityScore": 10.289,
+      "verifiedAt": "2026-12-10",
+      "popularityScore": 10.303,
       "activeDeals": [],
       "dealHistory": []
     },
@@ -5192,8 +5192,8 @@
           "kind": "software",
           "storePrice": 0,
           "formattedPrice": "Free",
-          "rating": 4.14,
-          "ratingCount": 64,
+          "rating": 4.15,
+          "ratingCount": 65,
           "version": "1.0.22",
           "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e3/ba/44/e3ba4457-3100-87a0-bde2-5c88bc04c35c/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/256x256bb.jpg",
           "screenshots": [
@@ -5207,8 +5207,8 @@
         "directUrl": null
       },
       "addedAt": "2026-12-08",
-      "verifiedAt": "2026-12-09",
-      "popularityScore": 10.215,
+      "verifiedAt": "2026-12-10",
+      "popularityScore": 10.272,
       "activeDeals": [],
       "dealHistory": []
     },
@@ -5250,7 +5250,7 @@
           "storePrice": 0,
           "formattedPrice": "Free",
           "rating": 4.94,
-          "ratingCount": 140,
+          "ratingCount": 141,
           "version": "1.4",
           "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2e/69/73/2e6973a7-dae4-8127-0719-f74a5c487521/QuackIcon-0-0-1x_U007ephone-0-1-sRGB-85-220.png/256x256bb.jpg",
           "screenshots": [
@@ -5263,8 +5263,8 @@
         "directUrl": null
       },
       "addedAt": "2026-12-08",
-      "verifiedAt": "2026-12-09",
-      "popularityScore": 10.105,
+      "verifiedAt": "2026-12-10",
+      "popularityScore": 10.118,
       "activeDeals": [],
       "dealHistory": []
     },
@@ -5323,7 +5323,7 @@
         "directUrl": null
       },
       "addedAt": "2026-12-08",
-      "verifiedAt": "2026-12-09",
+      "verifiedAt": "2026-12-10",
       "popularityScore": 10.05,
       "activeDeals": [],
       "dealHistory": []
@@ -5367,7 +5367,7 @@
           "kind": "software",
           "storePrice": 0,
           "formattedPrice": "Free",
-          "rating": 4.24,
+          "rating": 4.23,
           "ratingCount": 285,
           "version": "7.1.6",
           "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a1/62/af/a162af43-f7bb-c990-bec8-04a0bac7374f/AppIcon-0-0-1x_U007emarketing-0-0-0-11-0-0-85-220.png/256x256bb.jpg",
@@ -5382,8 +5382,8 @@
         "directUrl": null
       },
       "addedAt": "2026-12-08",
-      "verifiedAt": "2026-12-09",
-      "popularityScore": 9.844,
+      "verifiedAt": "2026-12-10",
+      "popularityScore": 9.821,
       "activeDeals": [],
       "dealHistory": []
     },
@@ -5424,8 +5424,8 @@
           "kind": "software",
           "storePrice": 0,
           "formattedPrice": "Free",
-          "rating": 4.93,
-          "ratingCount": 75,
+          "rating": 4.94,
+          "ratingCount": 82,
           "version": "2.5.0",
           "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/eb/8d/e1/eb8de19d-eb88-46da-85c1-869d3cf349ea/Selects-icon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.jpg",
           "screenshots": [
@@ -5439,8 +5439,8 @@
         "directUrl": null
       },
       "addedAt": "2026-12-08",
-      "verifiedAt": "2026-12-09",
-      "popularityScore": 8.941,
+      "verifiedAt": "2026-12-10",
+      "popularityScore": 9.119,
       "activeDeals": [],
       "dealHistory": []
     },
@@ -5482,7 +5482,7 @@
           "storePrice": 0,
           "formattedPrice": "Free",
           "rating": 4.96,
-          "ratingCount": 55,
+          "ratingCount": 56,
           "version": "1.4.6",
           "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bc/ce/6c/bcce6c97-2dee-463d-b9a9-4e96bc7e83cd/AppIcon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.jpg",
           "screenshots": [
@@ -5496,8 +5496,8 @@
         "directUrl": null
       },
       "addedAt": "2026-12-08",
-      "verifiedAt": "2026-12-09",
-      "popularityScore": 8.453,
+      "verifiedAt": "2026-12-10",
+      "popularityScore": 8.483,
       "activeDeals": [],
       "dealHistory": []
     },
@@ -5553,7 +5553,7 @@
         "directUrl": null
       },
       "addedAt": "2026-12-08",
-      "verifiedAt": "2026-12-09",
+      "verifiedAt": "2026-12-10",
       "featured": true,
       "popularityScore": 7.579,
       "activeDeals": [],
@@ -5611,7 +5611,7 @@
         "directUrl": null
       },
       "addedAt": "2026-12-08",
-      "verifiedAt": "2026-12-09",
+      "verifiedAt": "2026-12-10",
       "featured": true,
       "popularityScore": 7.2,
       "activeDeals": [],
@@ -5670,7 +5670,7 @@
         "directUrl": null
       },
       "addedAt": "2026-12-08",
-      "verifiedAt": "2026-12-09",
+      "verifiedAt": "2026-12-10",
       "featured": true,
       "popularityScore": 7.101,
       "activeDeals": [],
@@ -5725,7 +5725,7 @@
         "directUrl": null
       },
       "addedAt": "2026-12-08",
-      "verifiedAt": "2026-12-09",
+      "verifiedAt": "2026-12-10",
       "featured": true,
       "popularityScore": 6.831,
       "activeDeals": [],
@@ -5783,7 +5783,7 @@
         "directUrl": null
       },
       "addedAt": "2026-12-08",
-      "verifiedAt": "2026-12-09",
+      "verifiedAt": "2026-12-10",
       "featured": false,
       "popularityScore": 6.83,
       "activeDeals": [],
@@ -5841,7 +5841,7 @@
         "directUrl": null
       },
       "addedAt": "2026-12-08",
-      "verifiedAt": "2026-12-09",
+      "verifiedAt": "2026-12-10",
       "featured": false,
       "popularityScore": 6.322,
       "activeDeals": [],
@@ -5899,7 +5899,7 @@
         "directUrl": null
       },
       "addedAt": "2026-12-08",
-      "verifiedAt": "2026-12-09",
+      "verifiedAt": "2026-12-10",
       "featured": false,
       "popularityScore": 6.284,
       "activeDeals": [],
@@ -5956,7 +5956,7 @@
         "directUrl": null
       },
       "addedAt": "2026-12-08",
-      "verifiedAt": "2026-12-09",
+      "verifiedAt": "2026-12-10",
       "featured": false,
       "popularityScore": 6.107,
       "activeDeals": [],
@@ -6012,7 +6012,7 @@
         "directUrl": null
       },
       "addedAt": "2026-12-08",
-      "verifiedAt": "2026-12-09",
+      "verifiedAt": "2026-12-10",
       "featured": false,
       "popularityScore": 5.94,
       "activeDeals": [],
@@ -6071,7 +6071,7 @@
         "directUrl": null
       },
       "addedAt": "2026-12-08",
-      "verifiedAt": "2026-12-09",
+      "verifiedAt": "2026-12-10",
       "featured": false,
       "popularityScore": 5.666,
       "activeDeals": [],

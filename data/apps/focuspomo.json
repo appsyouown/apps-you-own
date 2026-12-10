@@ -37,7 +37,7 @@
       "storePrice": 0,
       "formattedPrice": "Free",
       "rating": 4.75,
-      "ratingCount": 8168,
+      "ratingCount": 8180,
       "version": "5.4.2",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/60/3c/e5/603ce5de-d4ca-6369-25f4-010c642aa4e1/FocusPomoAppIcon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.jpg",
       "screenshots": [
@@ -51,6 +51,6 @@
     "directUrl": null
   },
   "addedAt": "2026-12-08",
-  "verifiedAt": "2026-12-09",
+  "verifiedAt": "2026-12-10",
   "featured": false
 }

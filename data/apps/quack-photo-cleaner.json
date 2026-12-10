@@ -36,7 +36,7 @@
       "storePrice": 0,
       "formattedPrice": "Free",
       "rating": 4.94,
-      "ratingCount": 140,
+      "ratingCount": 141,
       "version": "1.4",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2e/69/73/2e6973a7-dae4-8127-0719-f74a5c487521/QuackIcon-0-0-1x_U007ephone-0-1-sRGB-85-220.png/256x256bb.jpg",
       "screenshots": [
@@ -49,5 +49,5 @@
     "directUrl": null
   },
   "addedAt": "2026-12-08",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

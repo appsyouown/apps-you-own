@@ -38,7 +38,7 @@
       "storePrice": 0,
       "formattedPrice": "Free",
       "rating": 4.58,
-      "ratingCount": 29045,
+      "ratingCount": 29047,
       "version": "2.2026.49100",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d4/c6/eb/d4c6eb1f-a1e2-7dfd-0a35-38f150b598d5/keep_2026_ios-0-0-1x_U007epad-0-0-0-1-0-0-0-85-220.png/256x256bb.jpg",
       "screenshots": [
@@ -52,5 +52,5 @@
     "directUrl": null
   },
   "addedAt": "2026-12-08",
-  "verifiedAt": "2026-12-09"
+  "verifiedAt": "2026-12-10"
 }

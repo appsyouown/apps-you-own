@@ -83,7 +83,7 @@ curl -s https://appsyouown.com/deals.xml
 
 ## Active Deals & Price Drops
 
-No verified active deals right now (last checked 2026-12-09). Our automated daily radar monitors App Store price drops, r/AppHookup, r/iosapps, and indie submissions. [Submit a verified lifetime deal or Offer Code](https://github.com/appsyouown/apps-you-own/issues/new?template=submit-deal.yml).
+No verified active deals right now (last checked 2026-12-10). Our automated daily radar monitors App Store price drops, r/AppHookup, r/iosapps, and indie submissions. [Submit a verified lifetime deal or Offer Code](https://github.com/appsyouown/apps-you-own/issues/new?template=submit-deal.yml).
 
 ## Categories
 
@@ -293,4 +293,4 @@ Offline maps, sun trackers, media logs, journals, and travel tools free from sub
   </a>
 </details>
 
-*Auto-generated from `data/` on 2026-12-09. Edit files in `data/apps/` or `data/deals.json` and run `npm run build`.*
+*Auto-generated from `data/` on 2026-12-10. Edit files in `data/apps/` or `data/deals.json` and run `npm run build`.*
