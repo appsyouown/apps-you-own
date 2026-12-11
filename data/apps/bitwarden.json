@@ -40,9 +40,9 @@
       "storePrice": 0,
       "formattedPrice": "Free",
       "rating": 4.76,
-      "ratingCount": 37938,
-      "version": "2026.11.0",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5d/10/c7/5d10c767-7445-7be0-3fc0-7b358e4b2be0/AppIcon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.jpg",
+      "ratingCount": 37983,
+      "version": "2026.12.0",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d2/17/d7/d217d7b3-67ba-c28b-8a2d-ab8eddab66de/AppIcon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.jpg",
       "screenshots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b3/81/4f/b3814f0f-daec-d0a0-dd7a-44a2345b1cdd/apple-store-mobile-1.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/15/9f/45/159f45b7-cd76-7dee-5d3a-934d0760b0f2/apple-store-mobile-2.png/320x480bb.jpg",
@@ -54,6 +54,6 @@
     "directUrl": null
   },
   "addedAt": "2026-12-08",
-  "verifiedAt": "2026-12-10",
+  "verifiedAt": "2026-12-11",
   "featured": true
 }

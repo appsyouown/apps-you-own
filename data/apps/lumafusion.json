@@ -18,9 +18,9 @@
   ],
   "pricing": {
     "model": "pay-once",
-    "label": "$29.99 one-time",
-    "upfrontPrice": 29.99,
-    "lifetimePrice": 29.99,
+    "label": "$19.99 one-time",
+    "upfrontPrice": 19.99,
+    "lifetimePrice": 19.99,
     "subscriptionPrice": null,
     "notes": "Sold once for $29.99 on iPhone and iPad with core multitrack editing included and zero mandatory subscription. Optional specialized add-ons (like Storyblocks or Multicam) are separate."
   },
@@ -34,10 +34,10 @@
       "bundleId": "com.luma-touch.LumaFusion",
       "url": "https://apps.apple.com/us/app/lumafusion/id1062022008",
       "kind": "software",
-      "storePrice": 29.99,
-      "formattedPrice": "$29.99",
+      "storePrice": 19.99,
+      "formattedPrice": "$19.99",
       "rating": 4.75,
-      "ratingCount": 24875,
+      "ratingCount": 24878,
       "version": "5.6.2",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8a/52/45/8a5245e8-55d1-cd55-da16-238df7b0ddca/LumaFusionComposerIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/256x256bb.jpg",
       "screenshots": [
@@ -51,5 +51,5 @@
     "directUrl": null
   },
   "addedAt": "2026-12-08",
-  "verifiedAt": "2026-12-10"
+  "verifiedAt": "2026-12-11"
 }

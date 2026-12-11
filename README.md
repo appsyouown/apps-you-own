@@ -83,7 +83,9 @@ curl -s https://appsyouown.com/deals.xml
 
 ## Active Deals & Price Drops
 
-No verified active deals right now (last checked 2026-12-10). Our automated daily radar monitors App Store price drops, r/AppHookup, r/iosapps, and indie submissions. [Submit a verified lifetime deal or Offer Code](https://github.com/appsyouown/apps-you-own/issues/new?template=submit-deal.yml).
+| App | Deal | Price | Code | Expires |
+| --- | --- | --- | --- | --- |
+| [LumaFusion](https://appsyouown.com/app/lumafusion) | LumaFusion dropped 33% on the App Store | ~~$29.99~~ **$19.99** | Direct drop | 2026-12-14 |
 
 ## Categories
 
@@ -199,7 +201,7 @@ Illustration studios, photo editors, sheet music readers, and music players buil
 | App | Pricing | Platforms | What it does |
 | --- | --- | --- | --- |
 | [**forScore**](https://appsyouown.com/app/forscore) ★ | Pay Once ($24.99 one-time) | iOS, iPadOS, macOS | Professional sheet music PDF reader with setlists, pedal page turns, and annotations paid once. |
-| [**LumaFusion**](https://appsyouown.com/app/lumafusion) ★ | Pay Once ($29.99 one-time) | iOS, iPadOS, Android | Multi-track 4K ProRes and HDR video editor for iPhone and iPad sold for a single purchase. |
+| [**LumaFusion**](https://appsyouown.com/app/lumafusion) ★ | Pay Once ($19.99 one-time) | iOS, iPadOS, Android | Multi-track 4K ProRes and HDR video editor for iPhone and iPad sold for a single purchase. |
 | [**Procreate**](https://appsyouown.com/app/procreate) ★ | Pay Once ($12.99 one-time) | iPadOS | Industry-standard iPad illustration and painting studio sold for a single $12.99 payment. |
 | [**Blackmagic Camera**](https://appsyouown.com/app/blackmagic-camera) ★ | Free Forever (Free forever) | iOS, iPadOS, Android | Cinema-grade manual iPhone and iPad video camera with ProRes, LUTs, and DaVinci workflow free. |
 | [**Darkroom**](https://appsyouown.com/app/darkroom) | Lifetime Option (Free · $74.99 lifetime) | iOS, iPadOS, macOS | Fast native photo and video color-grading studio wired directly into Apple Photos with Forever unlock. |
@@ -293,4 +295,4 @@ Offline maps, sun trackers, media logs, journals, and travel tools free from sub
   </a>
 </details>
 
-*Auto-generated from `data/` on 2026-12-10. Edit files in `data/apps/` or `data/deals.json` and run `npm run build`.*
+*Auto-generated from `data/` on 2026-12-11. Edit files in `data/apps/` or `data/deals.json` and run `npm run build`.*

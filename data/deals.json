@@ -1,5 +1,22 @@
 {
-  "updatedAt": "2026-12-08",
-  "active": [],
+  "updatedAt": "2026-12-11",
+  "active": [
+    {
+      "id": "lumafusion-drop-2026-12-11",
+      "appSlug": "lumafusion",
+      "title": "LumaFusion dropped 33% on the App Store",
+      "dealType": "price-drop",
+      "originalPrice": "$29.99",
+      "dealPrice": "$19.99",
+      "discountPercent": 33,
+      "promoCode": null,
+      "redeemUrl": "https://apps.apple.com/us/app/lumafusion/id1062022008",
+      "sourceName": "Apple App Store Price Monitor",
+      "sourceUrl": "https://apps.apple.com/us/app/lumafusion/id1062022008",
+      "verifiedAt": "2026-12-11",
+      "expiresAt": "2026-12-14",
+      "note": "Auto-detected upfront App Store price drop from $29.99 to $19.99."
+    }
+  ],
   "history": []
 }
