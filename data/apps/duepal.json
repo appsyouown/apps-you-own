@@ -38,8 +38,8 @@
       "formattedPrice": "Free",
       "rating": 5,
       "ratingCount": 2,
-      "version": "4.10.1",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/04/37/3c/04373cad-b46f-0bb5-4f2c-285bd9abbdbe/DuePal-0-0-1x_U007epad-0-1-85-220.png/256x256bb.jpg",
+      "version": "4.11",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/40/e7/94/40e794cb-a86e-7203-0403-c03b0c28b57b/DuePal-0-0-1x_U007epad-0-1-85-220.png/256x256bb.jpg",
       "screenshots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c7/1f/be/c71fbed3-919e-42d6-09c0-bd672e25c21b/01.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/91/c7/de/91c7de37-9cf1-94aa-9801-cc6649017df9/02.png/320x480bb.jpg",
@@ -51,6 +51,6 @@
     "directUrl": null
   },
   "addedAt": "2026-12-08",
-  "verifiedAt": "2026-12-12",
+  "verifiedAt": "2026-12-13",
   "featured": false
 }

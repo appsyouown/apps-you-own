@@ -34,21 +34,21 @@
       "kind": "software",
       "storePrice": 0,
       "formattedPrice": "Free",
-      "rating": 4.81,
-      "ratingCount": 443,
-      "version": "3.2.1",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/de/77/60/de7760df-40fd-f0d8-1ebb-3c8ee18ba903/AppIcon-0-0-1x_U007ephone-0-11-0-85-220.png/256x256bb.jpg",
+      "rating": 4.8,
+      "ratingCount": 450,
+      "version": "3.2.2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7c/48/9c/7c489cd2-9094-bbd1-2db3-d7e04a90cfc8/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/256x256bb.jpg",
       "screenshots": [
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e5/e0/80/e5e080dd-b880-d682-c263-0aa00b0bada7/01-hero-left-1206x2622.png/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a5/66/51/a56651cc-f380-2d38-7564-e6ed8078a6a2/02-hero-right-1206x2622.png/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/33/e0/c1/33e0c126-2824-855f-d9ec-c265f7ca102c/03-input-1206x2622.png/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a3/1e/6e/a31e6edf-6241-0beb-7bd0-1c6c3362fec9/04-charts-1206x2622.png/320x480bb.jpg"
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f2/25/48/f2254830-9b7c-4bde-49a6-31b7a9d58134/01-hero-left-1206x2622.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/41/c6/64/41c66459-a303-14af-37c6-7c98fa8b0e0c/02-hero-right-1206x2622.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a7/49/91/a749913a-bd70-9d0b-6382-f339749eafa6/03-input-1206x2622.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/19/09/44/19094424-194e-f5d9-67bd-25f83101d74b/04-charts-1206x2622.png/320x480bb.jpg"
       ]
     },
     "googlePlay": null,
     "directUrl": null
   },
   "addedAt": "2026-12-08",
-  "verifiedAt": "2026-12-12",
+  "verifiedAt": "2026-12-13",
   "featured": false
 }

@@ -36,7 +36,7 @@
       "storePrice": 19.99,
       "formattedPrice": "$19.99",
       "rating": 4.56,
-      "ratingCount": 1575,
+      "ratingCount": 1576,
       "version": "8.2.5",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/90/3b/66/903b6674-1085-55c0-e326-3956752d3834/Writer-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/256x256bb.jpg",
       "screenshots": [
@@ -50,6 +50,6 @@
     "directUrl": null
   },
   "addedAt": "2026-12-08",
-  "verifiedAt": "2026-12-12",
+  "verifiedAt": "2026-12-13",
   "featured": false
 }

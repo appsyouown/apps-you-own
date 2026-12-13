@@ -295,4 +295,4 @@ Offline maps, sun trackers, media logs, journals, and travel tools free from sub
   </a>
 </details>
 
-*Auto-generated from `data/` on 2026-12-12. Edit files in `data/apps/` or `data/deals.json` and run `npm run build`.*
+*Auto-generated from `data/` on 2026-12-13. Edit files in `data/apps/` or `data/deals.json` and run `npm run build`.*
