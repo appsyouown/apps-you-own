@@ -39,19 +39,19 @@
       "storePrice": 0,
       "formattedPrice": "Free",
       "rating": 4.65,
-      "ratingCount": 220969,
-      "version": "162.0",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/eb/93/b2/eb93b27e-5c0a-7789-578a-f800cc6335f7/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/256x256bb.jpg",
+      "ratingCount": 221010,
+      "version": "162.1",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8b/b0/49/8bb049f8-605f-25f8-83e5-280af2161752/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/256x256bb.jpg",
       "screenshots": [
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/17/9d/4b/179d4b43-d18e-8e8b-d091-d3707cff305e/Ease_of_Use_iOS_Phone_EN-US_01.jpg/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7c/a0/70/7ca070e1-f281-d2cb-34d9-401b0ad86b52/Ease_of_Use_iOS_Phone_EN-US_02.jpg/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e1/3d/6d/e13d6dc7-0cbe-f15c-6771-c0712eef5bc3/Ease_of_Use_iOS_Phone_EN-US_03.jpg/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5d/38/9d/5d389d5b-1ba2-9825-c3ef-4a7e9236bc58/Ease_of_Use_iOS_Phone_EN-US_04.jpg/320x480bb.jpg"
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d9/af/3b/d9af3bfb-a3e2-227c-ab62-2fcacfd935fc/Ease_of_Use_iOS_Phone_EN-US_01.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b5/91/5f/b5915f51-e38e-d618-1d36-76fd7d23d7fd/Ease_of_Use_iOS_Phone_EN-US_02.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/27/38/ab/2738abe6-a36e-4ef5-13c1-09fa6906f2ba/Ease_of_Use_iOS_Phone_EN-US_03.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5c/26/46/5c2646f5-9c44-1ab3-e89a-69a90b9623b2/Ease_of_Use_iOS_Phone_EN-US_04.jpg/320x480bb.jpg"
       ]
     },
     "googlePlay": null,
     "directUrl": null
   },
   "addedAt": "2026-12-08",
-  "verifiedAt": "2026-12-13"
+  "verifiedAt": "2026-12-15"
 }

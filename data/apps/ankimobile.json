@@ -35,7 +35,7 @@
       "storePrice": 24.99,
       "formattedPrice": "$24.99",
       "rating": 3.92,
-      "ratingCount": 2530,
+      "ratingCount": 2532,
       "version": "26.10.3",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c8/7e/30/c87e3072-cc08-8200-b367-ddd8230ad3bf/AppIcon-0-0-1x_U007emarketing-0-5-0-85-220.png/256x256bb.jpg",
       "screenshots": [
@@ -49,6 +49,6 @@
     "directUrl": null
   },
   "addedAt": "2026-12-08",
-  "verifiedAt": "2026-12-13",
+  "verifiedAt": "2026-12-15",
   "featured": true
 }

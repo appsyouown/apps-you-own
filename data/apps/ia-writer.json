@@ -36,9 +36,9 @@
       "storePrice": 19.99,
       "formattedPrice": "$19.99",
       "rating": 4.56,
-      "ratingCount": 1576,
-      "version": "8.2.5",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/90/3b/66/903b6674-1085-55c0-e326-3956752d3834/Writer-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/256x256bb.jpg",
+      "ratingCount": 1577,
+      "version": "8.3",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ab/22/95/ab229504-c44f-335b-4afd-6bf01035844a/Writer-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/256x256bb.jpg",
       "screenshots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e5/a1/3b/e5a13b1b-fce8-6158-fe6b-5a2e78debe88/iPhone__U00286.9-inch_U0029_01.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5f/54/23/5f542353-32ba-a833-4fe1-67f49a054930/iPhone__U00286.9-inch_U0029_02.png/320x480bb.jpg",
@@ -50,6 +50,6 @@
     "directUrl": null
   },
   "addedAt": "2026-12-08",
-  "verifiedAt": "2026-12-13",
+  "verifiedAt": "2026-12-15",
   "featured": false
 }

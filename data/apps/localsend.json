@@ -37,8 +37,8 @@
       "kind": "software",
       "storePrice": 0,
       "formattedPrice": "Free",
-      "rating": 4.53,
-      "ratingCount": 809,
+      "rating": 4.54,
+      "ratingCount": 811,
       "version": "1.19.1",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d8/5f/c4/d85fc429-67ad-872b-bc00-76b89da08eb9/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/256x256bb.jpg",
       "screenshots": [
@@ -52,6 +52,6 @@
     "directUrl": null
   },
   "addedAt": "2026-12-08",
-  "verifiedAt": "2026-12-13",
+  "verifiedAt": "2026-12-15",
   "featured": true
 }

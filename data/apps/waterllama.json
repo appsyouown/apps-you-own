@@ -36,9 +36,9 @@
       "storePrice": 0,
       "formattedPrice": "Free",
       "rating": 4.87,
-      "ratingCount": 166300,
-      "version": "1.94.30",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/31/b5/6c/31b56c91-99de-2aea-ed44-448ed05345d0/AppIcon-Main-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/256x256bb.jpg",
+      "ratingCount": 166353,
+      "version": "1.94.100",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/84/8d/b7/848db70e-a638-51e4-7e9e-86be11c79d1b/AppIcon-Main-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/256x256bb.jpg",
       "screenshots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a9/04/e4/a904e43c-1136-5ab6-ef19-a5ddefa452db/094f4379-ff77-490a-80d4-f89ce9d37a85_1---water-tracker---water-reminder---drink.png/392x696bb.png",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a8/5e/41/a85e417c-4fea-ff6c-b7f7-190f88952443/180cb97f-35b4-4623-a4a8-e5d94ebbcda3_2---drink-water-tracker---drink-water-reminder---drink-tracker.png/392x696bb.png",
@@ -50,6 +50,6 @@
     "directUrl": null
   },
   "addedAt": "2026-12-08",
-  "verifiedAt": "2026-12-13",
+  "verifiedAt": "2026-12-15",
   "featured": false
 }
