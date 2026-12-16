@@ -39,20 +39,20 @@
       "storePrice": 0,
       "formattedPrice": "Free",
       "rating": 4.88,
-      "ratingCount": 54901,
-      "version": "4.0.28",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fb/f4/0d/fbf40dfa-cd15-7efa-f390-b68548ea1962/Paprika4-Cutout-Curl-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/256x256bb.jpg",
+      "ratingCount": 54916,
+      "version": "4.0.29",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/83/40/e1/8340e1d3-0a48-2018-0a26-fa7d60b56d88/Paprika4-Cutout-Curl-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/256x256bb.jpg",
       "screenshots": [
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9d/a9/fb/9da9fb1f-e019-c924-5e90-ba90b7e3a575/01-recipes.png/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d1/9c/ac/d19cacd4-de8d-4667-22f0-105f3951c516/02-recipe.png/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8b/40/cc/8b40ccac-4e86-ef78-2f62-6b0cb83eb256/04-groceries.png/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/97/13/5f/97135fd3-4999-78c1-c0bf-bd3a950afd2e/05-meals.png/320x480bb.jpg"
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ad/62/2b/ad622bda-8b19-fe6a-c2e8-f5b6f00758b8/01-recipes.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a8/7f/32/a87f322e-6e99-d424-46a2-a0a72e03295b/02-recipe.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bd/a5/ea/bda5ea22-1962-95a8-757d-c0e0545ed6eb/04-groceries.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c2/2b/32/c22b3236-0cf4-2388-4480-e5c8d7205810/05-meals.png/320x480bb.jpg"
       ]
     },
     "googlePlay": null,
     "directUrl": null
   },
   "addedAt": "2026-12-08",
-  "verifiedAt": "2026-12-15",
+  "verifiedAt": "2026-12-16",
   "featured": true
 }

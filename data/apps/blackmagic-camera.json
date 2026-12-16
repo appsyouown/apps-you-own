@@ -37,19 +37,19 @@
       "storePrice": 0,
       "formattedPrice": "Free",
       "rating": 4.82,
-      "ratingCount": 25852,
-      "version": "3.5.4",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4f/cb/e1/4fcbe1d6-2f8e-6812-ca75-7fa26da439d4/AppIcon-0-0-1x_U007epad-0-9-0-85-220.png/256x256bb.jpg",
+      "ratingCount": 25874,
+      "version": "3.6",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/68/a9/0e/68a90e8a-2b6e-7b70-448e-cd5088277f37/AppIcon-0-0-1x_U007epad-0-9-0-85-220.png/256x256bb.jpg",
       "screenshots": [
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ef/45/b6/ef45b6e6-d8f9-5266-2c79-6741124c266c/5e275a60-9b80-4a07-b80e-29f211424d93_01_Camera_Recording.jpg/406x228bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bb/ff/de/bbffdec1-e9a9-0e5a-ae4e-cf1e0245c11b/0dcff140-b261-4c92-bcaf-a724e49f2fe3_02_Camera_ISO.jpg/406x228bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/30/2d/bf/302dbf6d-f94f-82e7-049b-f5c3ff7963b9/4e6800df-1f4e-4fd5-a583-d04b9aab0dfb_03_Camera_Focus_Assist.jpg/406x228bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7c/bb/6d/7cbb6dbe-ed28-6893-2267-6fe0e991677d/bb881f2c-99ce-4380-97bf-58701ad7d163_04_Camera_Slate.jpg/406x228bb.jpg"
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/08/14/9e/08149e68-c61e-4a57-75af-ca4f40ad3b1d/5e275a60-9b80-4a07-b80e-29f211424d93_01_Camera_Recording.jpg/406x228bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4a/13/8a/4a138aa1-1909-e83a-7030-498ee8b8312f/0dcff140-b261-4c92-bcaf-a724e49f2fe3_02_Camera_ISO.jpg/406x228bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a6/1b/98/a61b9827-8b0d-c503-7856-89d3633ea3b2/4e6800df-1f4e-4fd5-a583-d04b9aab0dfb_03_Camera_Focus_Assist.jpg/406x228bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/44/f6/ba/44f6baf8-0fed-befc-9a24-6260729d8f1b/bb881f2c-99ce-4380-97bf-58701ad7d163_04_Camera_Slate.jpg/406x228bb.jpg"
       ]
     },
     "googlePlay": null,
     "directUrl": null
   },
   "addedAt": "2026-12-08",
-  "verifiedAt": "2026-12-15"
+  "verifiedAt": "2026-12-16"
 }

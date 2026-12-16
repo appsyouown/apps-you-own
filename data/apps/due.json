@@ -37,9 +37,9 @@
       "storePrice": 7.99,
       "formattedPrice": "$7.99",
       "rating": 4.66,
-      "ratingCount": 2874,
+      "ratingCount": 2875,
       "version": "26.7",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/80/10/88/801088d3-d576-83f9-25f1-de7f080ea0d3/AppIcon-Default-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/256x256bb.jpg",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/12/21/8a/12218ab0-6350-f00a-a266-58141590012e/AppIcon-Default-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/256x256bb.jpg",
       "screenshots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/46/7e/41/467e412a-9a61-fa7a-2efd-621db37c56d5/01-Keeps-reminding.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cc/5f/e3/cc5fe359-cec2-08ac-7287-7a6507e51b2d/02-Snooze-from-Lock-Screen.png/320x480bb.jpg",
@@ -51,6 +51,6 @@
     "directUrl": null
   },
   "addedAt": "2026-12-08",
-  "verifiedAt": "2026-12-15",
+  "verifiedAt": "2026-12-16",
   "featured": false
 }

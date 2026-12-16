@@ -38,9 +38,9 @@
       "storePrice": 0,
       "formattedPrice": "Free",
       "rating": 4.79,
-      "ratingCount": 170027,
-      "version": "5.0.1",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/97/3e/25/973e2530-6714-c1c0-06aa-fee654f1d188/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/256x256bb.jpg",
+      "ratingCount": 170039,
+      "version": "5.0.2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3c/56/38/3c56384c-96b4-df67-a380-7e31e8f25dc8/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/256x256bb.jpg",
       "screenshots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a7/02/35/a70235c7-bf98-15a8-7cc3-e6c597c2ca2d/6.9_baseline_1.jpg/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/08/16/1f/08161f74-1e5b-3317-1a09-78fc6d0b4a87/6.9__baseline_2.jpg/320x480bb.jpg",
@@ -52,6 +52,6 @@
     "directUrl": null
   },
   "addedAt": "2026-12-08",
-  "verifiedAt": "2026-12-15",
+  "verifiedAt": "2026-12-16",
   "featured": true
 }

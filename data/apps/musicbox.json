@@ -37,8 +37,8 @@
       "formattedPrice": "Free",
       "rating": 4.75,
       "ratingCount": 227,
-      "version": "1.8.8",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/46/54/74/46547489-b9e2-4e68-8f4a-cd6d51d110a6/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/256x256bb.jpg",
+      "version": "1.8.9",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/54/df/2d/54df2d45-dd27-1c28-79d1-3b11370b2a44/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/256x256bb.jpg",
       "screenshots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3a/20/29/3a20299d-cb53-cab7-453d-c2162957cf0a/slice1.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1f/59/cb/1f59cb0c-ba78-ccb2-c119-6064072420fb/slice2.png/320x480bb.jpg",
@@ -50,6 +50,6 @@
     "directUrl": null
   },
   "addedAt": "2026-12-08",
-  "verifiedAt": "2026-12-15",
+  "verifiedAt": "2026-12-16",
   "featured": false
 }
