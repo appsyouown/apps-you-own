@@ -39,7 +39,7 @@
       "storePrice": 0,
       "formattedPrice": "Free",
       "rating": 4.88,
-      "ratingCount": 54930,
+      "ratingCount": 54942,
       "version": "4.0.29",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/83/40/e1/8340e1d3-0a48-2018-0a26-fa7d60b56d88/Paprika4-Cutout-Curl-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/256x256bb.jpg",
       "screenshots": [
@@ -53,6 +53,6 @@
     "directUrl": null
   },
   "addedAt": "2026-12-08",
-  "verifiedAt": "2026-12-16",
+  "verifiedAt": "2026-12-17",
   "featured": true
 }

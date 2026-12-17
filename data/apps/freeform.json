@@ -36,7 +36,7 @@
       "storePrice": 0,
       "formattedPrice": "Free",
       "rating": 4.55,
-      "ratingCount": 457452,
+      "ratingCount": 457673,
       "version": "2.12",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8c/2e/c4/8c2ec47c-5b01-7a2c-75b4-267bc34e828f/FreeformCalistoga-0-0-1x_U007epad-0-1-85-220.png/256x256bb.jpg",
       "screenshots": [
@@ -50,6 +50,6 @@
     "directUrl": null
   },
   "addedAt": "2026-12-08",
-  "verifiedAt": "2026-12-16",
+  "verifiedAt": "2026-12-17",
   "featured": false
 }

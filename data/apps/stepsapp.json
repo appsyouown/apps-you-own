@@ -37,9 +37,9 @@
       "storePrice": 0,
       "formattedPrice": "Free",
       "rating": 4.81,
-      "ratingCount": 308964,
-      "version": "8.16.3",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4d/a7/47/4da7479b-dd21-2a95-966e-acb756ad0514/AppIconNew-0-0-1x_U007ephone-0-1-0-sRGB-0-85-220.png/256x256bb.jpg",
+      "ratingCount": 309100,
+      "version": "8.16.4",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/43/20/fe/4320fecc-64ef-f12e-23eb-b2cfc6f9c3f9/AppIconNew-0-0-1x_U007ephone-0-1-0-sRGB-0-85-220.png/256x256bb.jpg",
       "screenshots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f8/f2/64/f8f2645a-f5b6-9c29-6e42-6b28783755a1/2259ae29-c352-4f85-87ff-2599f6490dd1_0_APP_IPHONE_55_0.png/392x696bb.png",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9a/69/cc/9a69cc0d-2126-bea8-d355-c8ddb847488b/3fb04dc2-bcb4-4a4d-8001-c7f8172fbdbd_2_APP_IPHONE_55_2.png/392x696bb.png",
@@ -51,6 +51,6 @@
     "directUrl": null
   },
   "addedAt": "2026-12-08",
-  "verifiedAt": "2026-12-16",
+  "verifiedAt": "2026-12-17",
   "featured": false
 }

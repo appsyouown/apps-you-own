@@ -37,9 +37,9 @@
       "storePrice": 0,
       "formattedPrice": "Free",
       "rating": 4.75,
-      "ratingCount": 8223,
+      "ratingCount": 8227,
       "version": "5.4.2",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/60/3c/e5/603ce5de-d4ca-6369-25f4-010c642aa4e1/FocusPomoAppIcon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.jpg",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/63/0b/7c/630b7cb5-6587-886b-4a83-ee2b4087a67f/FocusPomoAppIcon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.jpg",
       "screenshots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/44/ee/c5/44eec5a8-766c-1c85-d749-189a72c3666d/ad11fc6a-8dad-4e7a-b4bc-26b2aedc134d_en001.jpg/392x696bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/86/d8/e1/86d8e12e-fa20-5dc1-4414-dc4cb8f9ddce/e4981262-a4c3-4f36-b0ae-9f7349e4e010_en002.jpg/392x696bb.jpg",
@@ -51,6 +51,6 @@
     "directUrl": null
   },
   "addedAt": "2026-12-08",
-  "verifiedAt": "2026-12-16",
+  "verifiedAt": "2026-12-17",
   "featured": false
 }

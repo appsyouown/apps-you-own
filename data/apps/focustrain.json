@@ -39,7 +39,7 @@
       "rating": 5,
       "ratingCount": 5,
       "version": "8.1",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9d/f0/71/9df07111-b5fc-0203-a2a6-ebdd26f105aa/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/256x256bb.jpg",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ba/82/9b/ba829b2e-62fa-bc13-20d6-411ec80f4edc/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/256x256bb.jpg",
       "screenshots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7b/9a/61/7b9a61e4-d58c-a482-4d2c-926a7aea5c72/01.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/46/29/eb/4629ebbc-9bd0-448e-6fda-cf463131b096/02.png/320x480bb.jpg",
@@ -51,6 +51,6 @@
     "directUrl": null
   },
   "addedAt": "2026-12-08",
-  "verifiedAt": "2026-12-16",
+  "verifiedAt": "2026-12-17",
   "featured": true
 }
