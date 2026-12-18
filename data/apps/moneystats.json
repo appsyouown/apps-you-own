@@ -37,8 +37,8 @@
       "formattedPrice": "Free",
       "rating": 4.78,
       "ratingCount": 1035,
-      "version": "9.29",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6f/70/21/6f7021cc-6d6f-8f35-a785-608de2c0c782/IconAssetFree_v1-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/256x256bb.jpg",
+      "version": "9.30",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e0/65/de/e065de14-d8c2-bfb9-f5d1-e16c9672ca17/IconAssetFree_v1-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/256x256bb.jpg",
       "screenshots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/81/4f/f9/814ff9ac-8ad9-f9bc-d291-e91b1e135358/2368d6e5-d2f7-48c0-80b3-ae715a14dc3d_iPhone8_en_1.png/392x696bb.png",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/54/4b/16/544b16b8-f062-01ea-ed41-a82783696a7b/0f6901a1-d56d-4dcf-a73b-54cfa281eff1_iPhone8_en_2.png/392x696bb.png",
@@ -50,6 +50,6 @@
     "directUrl": null
   },
   "addedAt": "2026-12-08",
-  "verifiedAt": "2026-12-17",
+  "verifiedAt": "2026-12-18",
   "featured": false
 }

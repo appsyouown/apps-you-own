@@ -34,8 +34,8 @@
       "kind": "software",
       "storePrice": 0,
       "formattedPrice": "Free",
-      "rating": 4.8,
-      "ratingCount": 481,
+      "rating": 4.81,
+      "ratingCount": 492,
       "version": "3.2.2",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7c/48/9c/7c489cd2-9094-bbd1-2db3-d7e04a90cfc8/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/256x256bb.jpg",
       "screenshots": [
@@ -49,6 +49,6 @@
     "directUrl": null
   },
   "addedAt": "2026-12-08",
-  "verifiedAt": "2026-12-17",
+  "verifiedAt": "2026-12-18",
   "featured": false
 }

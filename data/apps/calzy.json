@@ -37,7 +37,7 @@
       "storePrice": 1.99,
       "formattedPrice": "$1.99",
       "rating": 4.71,
-      "ratingCount": 1952,
+      "ratingCount": 1953,
       "version": "4.0",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/28/b9/17/28b9177d-4094-844a-24be-787599ed8da0/calzy_v3-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/256x256bb.jpg",
       "screenshots": [
@@ -51,6 +51,6 @@
     "directUrl": null
   },
   "addedAt": "2026-12-08",
-  "verifiedAt": "2026-12-17",
+  "verifiedAt": "2026-12-18",
   "featured": false
 }

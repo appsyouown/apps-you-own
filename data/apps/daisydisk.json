@@ -35,8 +35,8 @@
       "formattedPrice": "$9.99",
       "rating": null,
       "ratingCount": 0,
-      "version": "4.34.3",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/05/ca/e6/05cae623-544c-7541-47b6-748f3eb07347/DaisyDisk-0-0-85-220-0-6-0-2x.png/256x256bb.png",
+      "version": "4.34.5",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/20/a1/f6/20a1f6ef-eeee-2ce1-bae6-04c13dab537b/DaisyDisk-0-0-85-220-0-6-0-2x.png/256x256bb.png",
       "screenshots": [
         "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/9e/de/b8/9edeb884-12d1-2cee-f521-1339b43700c2/cef30890-2c98-4e99-b7cd-a9184533d0a0_SunburstMap.png/800x500bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/54/3e/96/543e963b-fdd6-8fb5-2e0a-49e4738b2869/2d5a3833-3759-470e-816c-682de745d02d_DiskOverview.png/800x500bb.jpg",
@@ -47,6 +47,6 @@
     "directUrl": null
   },
   "addedAt": "2026-12-08",
-  "verifiedAt": "2026-12-17",
+  "verifiedAt": "2026-12-18",
   "featured": true
 }

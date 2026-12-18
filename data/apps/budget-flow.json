@@ -38,8 +38,8 @@
       "formattedPrice": "Free",
       "rating": 4.77,
       "ratingCount": 358,
-      "version": "4.1.3",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7e/25/e3/7e25e32b-9b0c-4685-67d0-4a75db7bde22/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/256x256bb.jpg",
+      "version": "4.1.4",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0a/6c/8c/0a6c8c17-08ca-98d7-7cfb-7d5d73ad7615/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/256x256bb.jpg",
       "screenshots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9f/76/8f/9f768f96-497f-430e-c4f5-bfdcd7adb1bc/iPhone-0-Transaction-View.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/59/24/60/59246043-b889-9d2e-c224-5ed6de47e4c9/iPhone-1-Dashboard-View.png/320x480bb.jpg",
@@ -51,6 +51,6 @@
     "directUrl": null
   },
   "addedAt": "2026-12-08",
-  "verifiedAt": "2026-12-17",
+  "verifiedAt": "2026-12-18",
   "featured": false
 }

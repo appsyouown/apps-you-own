@@ -35,10 +35,10 @@
       "kind": "software",
       "storePrice": 0,
       "formattedPrice": "Free",
-      "rating": 4.93,
-      "ratingCount": 151,
-      "version": "1.4",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2e/69/73/2e6973a7-dae4-8127-0719-f74a5c487521/QuackIcon-0-0-1x_U007ephone-0-1-sRGB-85-220.png/256x256bb.jpg",
+      "rating": 4.94,
+      "ratingCount": 157,
+      "version": "1.5",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f5/8b/8f/f58b8f6a-f56e-afaa-cca2-557e8b702bdd/QuackIcon-0-0-1x_U007ephone-0-1-sRGB-85-220.png/256x256bb.jpg",
       "screenshots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a7/de/39/a7de3972-df8e-60dc-78ff-e3c254fec92b/01-clean-for-free.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d0/5e/b5/d05eb5d0-4913-556c-3557-25774f113c22/02-swipe-to-decide.png/320x480bb.jpg",
@@ -49,5 +49,5 @@
     "directUrl": null
   },
   "addedAt": "2026-12-08",
-  "verifiedAt": "2026-12-17"
+  "verifiedAt": "2026-12-18"
 }
