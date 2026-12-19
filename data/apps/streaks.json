@@ -38,8 +38,8 @@
       "formattedPrice": "$5.99",
       "rating": 4.81,
       "ratingCount": 27359,
-      "version": "11.6.3",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bd/51/30/bd51307e-5c87-c0e6-d59e-268be46810c5/orange_normal-0-0-1x_U007epad-0-1-0-85-220.png/256x256bb.jpg",
+      "version": "11.6.4",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/55/e7/68/55e768da-7213-b686-6bb3-9eda062a920d/orange_normal-0-0-1x_U007epad-0-1-0-85-220.png/256x256bb.jpg",
       "screenshots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9d/a4/ec/9da4ece5-35ab-49ed-8fcc-a3cbd3733213/iPhone_18_Pro_Max-05-tasks.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9f/4f/7c/9f4f7c8c-1596-df27-531c-82a8786c230e/iPhone_18_Pro_Max-10-stats.png/320x480bb.jpg",
@@ -51,6 +51,6 @@
     "directUrl": null
   },
   "addedAt": "2026-12-08",
-  "verifiedAt": "2026-12-18",
+  "verifiedAt": "2026-12-19",
   "featured": true
 }

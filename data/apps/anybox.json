@@ -37,8 +37,8 @@
       "formattedPrice": "Free",
       "rating": 4.69,
       "ratingCount": 536,
-      "version": "2.16",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/71/b0/fb/71b0fba0-0435-fc58-733d-6965136db761/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/256x256bb.jpg",
+      "version": "2.17",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/43/a8/07/43a80712-37a5-1045-4b6c-4ebf01414bf4/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/256x256bb.jpg",
       "screenshots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d0/f8/e6/d0f8e64b-f729-a311-5f9b-c4f5101c0307/c054b61a-388c-41ff-86c6-b649bc9a6866_Simulator_Screenshot_-_iPhone_8_Plus_-_2023-12-14_at_10.05.52.png/392x696bb.png",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a7/88/c7/a788c740-23c9-3dff-7530-8c6a1305ff49/cb06f194-debf-432e-8cb1-da5d466c9921_Simulator_Screenshot_-_iPhone_8_Plus_-_2023-12-14_at_10.06.22.png/392x696bb.png",
@@ -50,6 +50,6 @@
     "directUrl": null
   },
   "addedAt": "2026-12-08",
-  "verifiedAt": "2026-12-18",
+  "verifiedAt": "2026-12-19",
   "featured": false
 }

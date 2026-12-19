@@ -38,7 +38,7 @@
       "rating": 5,
       "ratingCount": 10,
       "version": "6.19",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b3/56/5f/b3565f55-f5ea-5719-be96-20a6ba0f9a02/AppIcon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.jpg",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/09/94/1f/09941fac-9234-6cd3-b502-a2e3f21b21d3/AppIcon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.jpg",
       "screenshots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d6/9d/00/d69d0041-f368-55f1-9de9-7d4ece90001d/01_iphone619.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/34/bf/a0/34bfa060-67e0-5aa0-6ab1-e91e94b4a278/02_iphone619.png/320x480bb.jpg",
@@ -50,6 +50,6 @@
     "directUrl": null
   },
   "addedAt": "2026-12-08",
-  "verifiedAt": "2026-12-18",
+  "verifiedAt": "2026-12-19",
   "featured": false
 }

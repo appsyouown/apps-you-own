@@ -38,7 +38,7 @@
       "rating": 4.6,
       "ratingCount": 10,
       "version": "6.9",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/10/0c/e2/100ce21b-63b0-666d-37f1-fa99b0a23d14/3Things-0-0-1x_U007epad-0-1-sRGB-85-220.png/256x256bb.jpg",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/27/50/1c/27501c4a-f1fb-20cc-e3e3-e80d2a0b3cbf/3Things-0-0-1x_U007epad-0-1-sRGB-85-220.png/256x256bb.jpg",
       "screenshots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/16/30/1b/16301ba5-4ac6-9795-0881-092b5ffc25b5/01.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8d/4b/58/8d4b58af-7e9a-d6ad-eba6-a327f7e8b5b0/02.png/320x480bb.jpg",
@@ -50,6 +50,6 @@
     "directUrl": null
   },
   "addedAt": "2026-12-08",
-  "verifiedAt": "2026-12-18",
+  "verifiedAt": "2026-12-19",
   "featured": false
 }
