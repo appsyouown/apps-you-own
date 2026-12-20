@@ -121,7 +121,7 @@ Task managers, note-taking apps, and daily planners you can buy once or use free
 | [**Joplin**](https://appsyouown.com/app/joplin) | Free Forever (Free forever) | iOS, iPadOS, macOS, Android, Windows | Open-source Markdown note taker and Evernote alternative with end-to-end encrypted sync. |
 | [**Anytype**](https://appsyouown.com/app/anytype) | Free Forever (Free forever) | iOS, iPadOS, macOS, Android | Local-first, encrypted Notion-style workspace with free peer-to-peer sync across devices. |
 | [**Logseq**](https://appsyouown.com/app/logseq) | Free Forever (Free forever) | iOS, iPadOS, macOS, Android, Windows | Open-source local-first outliner and bidirectional knowledge graph stored in plain files. |
-| [**3 Things Pal**](https://appsyouown.com/app/3thingspal) <sup>*</sup> | Lifetime Option (Free · $59.99 lifetime) | iOS, iPadOS, watchOS | ADHD-friendly daily to-do app capped at three priorities with carry-over and evening check-in. |
+| [**3 Things Pal**](https://appsyouown.com/app/3thingspal) <sup>*</sup> | Lifetime Option (Free · $39.99 lifetime) | iOS, iPadOS, watchOS | ADHD-friendly daily to-do app capped at three priorities with carry-over and evening check-in. |
 
 ## Focus & Timers
 
@@ -135,8 +135,8 @@ Pomodoro timers, ADHD visual countdowns, ambient soundscapes, and time blockers 
 | [**Be Focused Pro**](https://appsyouown.com/app/be-focused-pro) | Pay Once ($19.99 one-time) | iOS, iPadOS, macOS, watchOS | Classic Pomodoro timer with task intervals, CSV export, and iCloud sync paid once. |
 | [**FocusPomo**](https://appsyouown.com/app/focuspomo) | Lifetime Option (Free · $29.99 lifetime) | iOS, iPadOS, macOS, watchOS | Clean Pomodoro timer with visual daily tomato log, Screen Time strict mode, and widgets. |
 | [**Dark Noise**](https://appsyouown.com/app/dark-noise) | Lifetime Option (Free · $49.99 lifetime) | iOS, iPadOS, macOS | Native ambient soundscape mixer with 50+ studio sounds, Shortcuts, and widgets. |
-| [**Focus Train**](https://appsyouown.com/app/focustrain) ★ <sup>*</sup> | Lifetime Option (Free · $69.99 lifetime) | iOS, iPadOS, macOS, watchOS | Pomodoro focus timer that turns every deep-work session into a live train ride across real rail maps. |
-| [**Due Pal**](https://appsyouown.com/app/duepal) <sup>*</sup> | Lifetime Option (Free · $79.99 lifetime) | iOS, iPadOS, macOS, watchOS | Always-visible Lock Screen and Watch countdowns to daily milestones for tackling time blindness. |
+| [**Focus Train**](https://appsyouown.com/app/focustrain) ★ <sup>*</sup> | Lifetime Option (Free · $39.99 lifetime) | iOS, iPadOS, macOS, watchOS | Pomodoro focus timer that turns every deep-work session into a live train ride across real rail maps. |
+| [**Due Pal**](https://appsyouown.com/app/duepal) <sup>*</sup> | Lifetime Option (Free · $39.99 lifetime) | iOS, iPadOS, macOS, watchOS | Always-visible Lock Screen and Watch countdowns to daily milestones for tackling time blindness. |
 
 ## Health & Fitness
 
@@ -154,7 +154,7 @@ Sleep trackers, workout logs, habit trackers, and symptom journals that respect 
 | [**Gentler Streak**](https://appsyouown.com/app/gentler-streak) | Lifetime Option (Free · $129.99 lifetime) | iOS, iPadOS, watchOS | Sustainable fitness tracker that balances workouts with rest days and offers Lifetime Pro. |
 | [**HabitKit**](https://appsyouown.com/app/habitkit) | Lifetime Option (Free · $29.99 lifetime) | iOS, iPadOS, Android | Tile-grid habit tracker inspired by GitHub contribution graphs with a clean lifetime option. |
 | [**openGym**](https://appsyouown.com/app/opengym) | Free Forever (Free forever) | iOS, iPadOS | Open-source, ad-free gym workout tracker with linear and double progression rules. |
-| [**MigrainePal**](https://appsyouown.com/app/migrainepal) ★ <sup>*</sup> | Lifetime Option (Free · $79.99 lifetime) | iOS, iPadOS, watchOS | Low-glare migraine diary with trigger patterns, barometric tracking, and doctor-ready PDF exports. |
+| [**MigrainePal**](https://appsyouown.com/app/migrainepal) ★ <sup>*</sup> | Lifetime Option (Free · $59.99 lifetime) | iOS, iPadOS, watchOS | Low-glare migraine diary with trigger patterns, barometric tracking, and doctor-ready PDF exports. |
 
 ## Finance & Budgets
 
@@ -189,7 +189,7 @@ Plant care journals, bonsai logs, and citizen-science nature identifiers without
 | [**Seek by iNaturalist**](https://appsyouown.com/app/seek-by-inaturalist) ★ | Free Forever (Free forever) | iOS, iPadOS, Android | Instant offline camera ID for plants, insects, birds, and wildlife, 100% free and nonprofit. |
 | [**PlantNet**](https://appsyouown.com/app/plantnet) | Free Forever (Free forever) | iOS, iPadOS, Android, Web | 100% free citizen-science plant identification backed by research institutes, with zero paywall. |
 | [**Bonsai**](https://appsyouown.com/app/bonsai) ★ <sup>*</sup> | Lifetime Option (Free · $79.99 lifetime) | iOS, iPadOS, watchOS | Dedicated bonsai care diary and multi-year photo timeline for tracking pruning, wiring, and repotting. |
-| [**Succulent**](https://appsyouown.com/app/succulent) <sup>*</sup> | Lifetime Option (Free · $79.99 lifetime) | iOS, iPadOS, watchOS | Visual cactus and succulent care journal tracking dormancy, watering gaps, and seasonal color shifts. |
+| [**Succulent**](https://appsyouown.com/app/succulent) <sup>*</sup> | Lifetime Option (Free · $39.99 lifetime) | iOS, iPadOS, watchOS | Visual cactus and succulent care journal tracking dormancy, watering gaps, and seasonal color shifts. |
 | [**Fern (StaghornPal)**](https://appsyouown.com/app/fern) <sup>*</sup> | Lifetime Option (Free · $79.99 lifetime) | iOS, iPadOS, watchOS | Specialized care log and growth journal built for staghorn ferns, epiphytes, and collector plants. |
 
 ## Creative & Audio
@@ -269,7 +269,7 @@ Offline maps, sun trackers, media logs, journals, and travel tools free from sub
 | [**Organic Maps**](https://appsyouown.com/app/organic-maps) ★ | Free Forever (Free & open-source) | iOS, iPadOS, Android | Free, open-source offline hiking, cycling, and driving maps with zero ads or location tracking. |
 | [**Sequel**](https://appsyouown.com/app/sequel) | Lifetime Option (Free · $59.99 lifetime) | iOS, iPadOS, macOS | Clean media tracker for movies, TV shows, books, games, and audiobooks with Lifetime option. |
 | [**MusicBox**](https://appsyouown.com/app/musicbox) | Pay Once (Free core · ~$2.99 unlock) | iOS, iPadOS, macOS | Read-later inbox for albums and tracks so music recommendations stop getting lost in chats. |
-| [**Map Poster**](https://appsyouown.com/app/mapposter) <sup>*</sup> | Lifetime Option (Free · $59.99 lifetime) | iOS, iPadOS | Turn city travels, hikes, and GPX footprints into minimalist high-res wall posters and wallpapers. |
+| [**Map Poster**](https://appsyouown.com/app/mapposter) <sup>*</sup> | Lifetime Option (Free · $39.99 lifetime) | iOS, iPadOS | Turn city travels, hikes, and GPX footprints into minimalist high-res wall posters and wallpapers. |
 
 ---
 

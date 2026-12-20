@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T11:41:13.586Z",
+  "generatedAt": "2026-12-20T11:48:51.851Z",
   "updatedDate": "2026-12-20",
   "stats": {
     "totalApps": 103,
@@ -5615,11 +5615,11 @@
       ],
       "pricing": {
         "model": "lifetime-option",
-        "label": "Free · $79.99 lifetime",
+        "label": "Free · $59.99 lifetime",
         "upfrontPrice": 0,
-        "lifetimePrice": 79.99,
+        "lifetimePrice": 59.99,
         "subscriptionPrice": "$29.99/yr optional",
-        "notes": "Free episode logging; optional $79.99 one-time Lifetime Pro (or $29.99/yr) unlocks full trigger analytics, weather pressure history, and doctor PDF exports."
+        "notes": "Free episode logging; optional $59.99 one-time Lifetime Pro (or $29.99/yr) unlocks full trigger analytics, weather pressure history, and doctor PDF exports."
       },
       "developer": "帅 陈",
       "website": "https://elevenapril.com/migrainepal",
@@ -5674,11 +5674,11 @@
       ],
       "pricing": {
         "model": "lifetime-option",
-        "label": "Free · $69.99 lifetime",
+        "label": "Free · $39.99 lifetime",
         "upfrontPrice": 0,
-        "lifetimePrice": 69.99,
-        "subscriptionPrice": "$29.99/yr optional",
-        "notes": "Free starter rides; optional $69.99 one-time Lifetime Pro (or $29.99/yr) unlocks unlimited routes, 120-min expeditions, all soundscapes, and iCloud sync."
+        "lifetimePrice": 39.99,
+        "subscriptionPrice": "$19.99/yr optional",
+        "notes": "Free starter rides; optional $39.99 one-time Lifetime Pro (or $19.99/yr) unlocks unlimited routes, 120-min expeditions, all soundscapes, and iCloud sync."
       },
       "developer": "帅 陈",
       "website": "https://focustrain.app/",
@@ -5787,11 +5787,11 @@
       ],
       "pricing": {
         "model": "lifetime-option",
-        "label": "Free · $79.99 lifetime",
+        "label": "Free · $39.99 lifetime",
         "upfrontPrice": 0,
-        "lifetimePrice": 79.99,
-        "subscriptionPrice": "$29.99/yr optional",
-        "notes": "Free starter collection; optional $79.99 one-time Lifetime Pro (or $29.99/yr) unlocks unlimited plants, timelines, and custom care logs."
+        "lifetimePrice": 39.99,
+        "subscriptionPrice": "$24.99/yr optional",
+        "notes": "Free starter collection; optional $39.99 one-time Lifetime Pro (or $24.99/yr) unlocks unlimited plants, timelines, and custom care logs."
       },
       "developer": "帅 陈",
       "website": "https://elevenapril.com/succulent",
@@ -5903,11 +5903,11 @@
       ],
       "pricing": {
         "model": "lifetime-option",
-        "label": "Free · $59.99 lifetime",
+        "label": "Free · $39.99 lifetime",
         "upfrontPrice": 0,
-        "lifetimePrice": 59.99,
+        "lifetimePrice": 39.99,
         "subscriptionPrice": "$24.99/yr optional",
-        "notes": "Free core includes your daily three, carry-over, and widgets. Optional $59.99 one-time Lifetime Pro (or $24.99/yr) unlocks Later list, trends, search, and widget completion."
+        "notes": "Free core includes your daily three, carry-over, and widgets. Optional $39.99 one-time Lifetime Pro (or $24.99/yr) unlocks Later list, trends, search, and widget completion."
       },
       "developer": "帅 陈",
       "website": "https://elevenapril.com/3thingspal",
@@ -5960,11 +5960,11 @@
       ],
       "pricing": {
         "model": "lifetime-option",
-        "label": "Free · $59.99 lifetime",
+        "label": "Free · $39.99 lifetime",
         "upfrontPrice": 0,
-        "lifetimePrice": 59.99,
+        "lifetimePrice": 39.99,
         "subscriptionPrice": "$24.99/yr optional",
-        "notes": "Free preview; optional $59.99 one-time Lifetime Pro (or $24.99/yr) unlocks unlimited high-res poster exports, custom themes, and GPX route styling."
+        "notes": "Free preview; optional $39.99 one-time Lifetime Pro (or $24.99/yr) unlocks unlimited high-res poster exports, custom themes, and GPX route styling."
       },
       "developer": "帅 陈",
       "website": "https://elevenapril.com/mapposter",
@@ -6075,11 +6075,11 @@
       ],
       "pricing": {
         "model": "lifetime-option",
-        "label": "Free · $79.99 lifetime",
+        "label": "Free · $39.99 lifetime",
         "upfrontPrice": 0,
-        "lifetimePrice": 79.99,
-        "subscriptionPrice": "$29.99/yr optional",
-        "notes": "Free core includes 2 dues and 2 countdowns; optional $79.99 one-time Lifetime Pro (or $29.99/yr) unlocks all widget sizes, silent-mode alarms, and holiday skipping."
+        "lifetimePrice": 39.99,
+        "subscriptionPrice": "$24.99/yr optional",
+        "notes": "Free core includes 1 active due and 2 countdowns; optional $39.99 one-time Lifetime Pro (or $24.99/yr) unlocks all widget sizes, silent-mode alarms, and holiday skipping."
       },
       "developer": "帅 陈",
       "website": "https://duepal.app/",

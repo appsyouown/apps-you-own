@@ -18,11 +18,11 @@
   ],
   "pricing": {
     "model": "lifetime-option",
-    "label": "Free · $79.99 lifetime",
+    "label": "Free · $59.99 lifetime",
     "upfrontPrice": 0,
-    "lifetimePrice": 79.99,
+    "lifetimePrice": 59.99,
     "subscriptionPrice": "$29.99/yr optional",
-    "notes": "Free episode logging; optional $79.99 one-time Lifetime Pro (or $29.99/yr) unlocks full trigger analytics, weather pressure history, and doctor PDF exports."
+    "notes": "Free episode logging; optional $59.99 one-time Lifetime Pro (or $29.99/yr) unlocks full trigger analytics, weather pressure history, and doctor PDF exports."
   },
   "developer": "帅 陈",
   "website": "https://elevenapril.com/migrainepal",

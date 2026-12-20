@@ -19,11 +19,11 @@
   ],
   "pricing": {
     "model": "lifetime-option",
-    "label": "Free · $69.99 lifetime",
+    "label": "Free · $39.99 lifetime",
     "upfrontPrice": 0,
-    "lifetimePrice": 69.99,
-    "subscriptionPrice": "$29.99/yr optional",
-    "notes": "Free starter rides; optional $69.99 one-time Lifetime Pro (or $29.99/yr) unlocks unlimited routes, 120-min expeditions, all soundscapes, and iCloud sync."
+    "lifetimePrice": 39.99,
+    "subscriptionPrice": "$19.99/yr optional",
+    "notes": "Free starter rides; optional $39.99 one-time Lifetime Pro (or $19.99/yr) unlocks unlimited routes, 120-min expeditions, all soundscapes, and iCloud sync."
   },
   "developer": "帅 陈",
   "website": "https://focustrain.app/",

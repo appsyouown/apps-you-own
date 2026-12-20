@@ -18,11 +18,11 @@
   ],
   "pricing": {
     "model": "lifetime-option",
-    "label": "Free · $59.99 lifetime",
+    "label": "Free · $39.99 lifetime",
     "upfrontPrice": 0,
-    "lifetimePrice": 59.99,
+    "lifetimePrice": 39.99,
     "subscriptionPrice": "$24.99/yr optional",
-    "notes": "Free core includes your daily three, carry-over, and widgets. Optional $59.99 one-time Lifetime Pro (or $24.99/yr) unlocks Later list, trends, search, and widget completion."
+    "notes": "Free core includes your daily three, carry-over, and widgets. Optional $39.99 one-time Lifetime Pro (or $24.99/yr) unlocks Later list, trends, search, and widget completion."
   },
   "developer": "帅 陈",
   "website": "https://elevenapril.com/3thingspal",

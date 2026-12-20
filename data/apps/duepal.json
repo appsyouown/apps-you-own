@@ -19,11 +19,11 @@
   ],
   "pricing": {
     "model": "lifetime-option",
-    "label": "Free · $79.99 lifetime",
+    "label": "Free · $39.99 lifetime",
     "upfrontPrice": 0,
-    "lifetimePrice": 79.99,
-    "subscriptionPrice": "$29.99/yr optional",
-    "notes": "Free core includes 2 dues and 2 countdowns; optional $79.99 one-time Lifetime Pro (or $29.99/yr) unlocks all widget sizes, silent-mode alarms, and holiday skipping."
+    "lifetimePrice": 39.99,
+    "subscriptionPrice": "$24.99/yr optional",
+    "notes": "Free core includes 1 active due and 2 countdowns; optional $39.99 one-time Lifetime Pro (or $24.99/yr) unlocks all widget sizes, silent-mode alarms, and holiday skipping."
   },
   "developer": "帅 陈",
   "website": "https://duepal.app/",
