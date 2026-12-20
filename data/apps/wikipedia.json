@@ -37,7 +37,7 @@
       "storePrice": 0,
       "formattedPrice": "Free",
       "rating": 4.34,
-      "ratingCount": 6522,
+      "ratingCount": 6524,
       "version": "2026.12.15",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6f/db/96/6fdb9662-7ad9-c2f3-40c7-07f79b5bccfe/wikipedia-app-icon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/256x256bb.jpg",
       "screenshots": [
@@ -51,5 +51,5 @@
     "directUrl": null
   },
   "addedAt": "2026-12-08",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-20"
 }

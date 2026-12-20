@@ -36,7 +36,7 @@
       "storePrice": 0,
       "formattedPrice": "Free",
       "rating": 4.45,
-      "ratingCount": 13791,
+      "ratingCount": 13793,
       "version": "3.5.0",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/54/f0/df/54f0df4c-2989-d420-0062-369c873b6c51/titanium-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/256x256bb.jpg",
       "screenshots": [
@@ -50,5 +50,5 @@
     "directUrl": null
   },
   "addedAt": "2026-12-08",
-  "verifiedAt": "2026-12-19"
+  "verifiedAt": "2026-12-20"
 }

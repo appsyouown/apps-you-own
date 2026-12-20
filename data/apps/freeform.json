@@ -36,20 +36,20 @@
       "storePrice": 0,
       "formattedPrice": "Free",
       "rating": 4.55,
-      "ratingCount": 457924,
-      "version": "2.12",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8c/2e/c4/8c2ec47c-5b01-7a2c-75b4-267bc34e828f/FreeformCalistoga-0-0-1x_U007epad-0-1-85-220.png/256x256bb.jpg",
+      "ratingCount": 458342,
+      "version": "2.13",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/af/24/d6/af24d694-fbef-aab2-0625-3d5bffdbd255/FreeformCalistoga-0-0-1x_U007epad-0-1-85-220.png/256x256bb.jpg",
       "screenshots": [
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3d/c7/ac/3dc7ac26-4512-790a-2970-317396331f1b/00_CreatorStudio-iPhone6p9-iOS26-USEN-Wrapper4.png/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f4/2d/d0/f42dd0b2-38fa-d517-7205-e712c42694d2/01_01_rich-media.png/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1f/ef/76/1fef76aa-e97f-550c-f11d-85cdfe040d60/02_02_pattern-study.png/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/51/16/fb/5116fb3d-5d65-3388-04f2-f17304a29c5c/03_03_collaboration.png/320x480bb.jpg"
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8d/02/d3/8d02d30a-9187-998c-16fc-23d8bd8301a8/00_CreatorStudio-iPhone6p9-iOS26-USEN-Wrapper4.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/db/cc/8e/dbcc8eb4-f1af-3fd8-dfcf-42b0ee96d588/01_01_rich-media.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ff/17/67/ff1767e0-c660-e4d7-bf39-42db1eb48051/02_02_pattern-study.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/74/a0/6c/74a06cf0-564f-8f17-d412-2e51b5d65c6c/03_03_collaboration.png/320x480bb.jpg"
       ]
     },
     "googlePlay": null,
     "directUrl": null
   },
   "addedAt": "2026-12-08",
-  "verifiedAt": "2026-12-19",
+  "verifiedAt": "2026-12-20",
   "featured": false
 }
