@@ -83,7 +83,7 @@ curl -s https://appsyouown.com/deals.xml
 
 ## Active Deals & Price Drops
 
-No verified active deals right now (last checked 2026-12-20). Our automated daily radar monitors App Store price drops, r/AppHookup, r/iosapps, and indie submissions. [Submit a verified lifetime deal or Offer Code](https://github.com/appsyouown/apps-you-own/issues/new?template=submit-deal.yml).
+No verified active deals right now (last checked 2026-12-21). Our automated daily radar monitors App Store price drops, r/AppHookup, r/iosapps, and indie submissions. [Submit a verified lifetime deal or Offer Code](https://github.com/appsyouown/apps-you-own/issues/new?template=submit-deal.yml).
 
 ## Categories
 
@@ -241,8 +241,8 @@ Password managers, Safari blockers, calculators, local file sharing, and macOS p
 | [**Signal**](https://appsyouown.com/app/signal) | Free Forever (Free forever) | iOS, iPadOS, macOS, Android, Windows | Nonprofit, open-source end-to-end encrypted messenger and calling app free forever. |
 | [**Firefox Focus**](https://appsyouown.com/app/firefox-focus) | Free Forever (Free forever) | iOS, iPadOS, Android | Dedicated one-tap private browser that erases history, cookies, and trackers automatically. |
 | [**Firefox**](https://appsyouown.com/app/firefox) | Free Forever (Free forever) | iOS, iPadOS, macOS, Android, Windows | Open-source privacy browser backed by Mozilla with tracker blocking and free tab sync. |
-| [**Calzy**](https://appsyouown.com/app/calzy) | Pay Once ($1.99 one-time) | iOS, iPadOS, macOS, watchOS | Apple Design Award everyday calculator with drag-and-drop Memory Area and tax/history bookmarks. |
 | [**PCalc**](https://appsyouown.com/app/pcalc) ★ | Pay Once ($9.99 one-time) | iOS, iPadOS, macOS, watchOS | Legendary scientific, RPN, programmer, and unit-conversion calculator built for power users. |
+| [**Calzy**](https://appsyouown.com/app/calzy) | Pay Once ($1.99 one-time) | iOS, iPadOS, macOS, watchOS | Apple Design Award everyday calculator with drag-and-drop Memory Area and tax/history bookmarks. |
 | [**2FAS Authenticator**](https://appsyouown.com/app/2fas) | Free Forever (Free forever) | iOS, iPadOS, Android | Open-source two-factor authenticator with encrypted iCloud backup and zero ads or accounts. |
 | [**Wipr 2**](https://appsyouown.com/app/wipr-2) | Pay Once ($4.99 one-time) | iOS, iPadOS, macOS | Set-and-forget Safari ad, tracker, and cookie-banner blocker across iPhone, iPad, and Mac. |
 | [**Yoink**](https://appsyouown.com/app/yoink) | Pay Once ($5.99 one-time) | iOS, iPadOS, macOS | Temporary drag-and-drop shelf and clipboard history manager for moving files smoothly across apps. |
@@ -293,4 +293,4 @@ Offline maps, sun trackers, media logs, journals, and travel tools free from sub
   </a>
 </details>
 
-*Auto-generated from `data/` on 2026-12-20. Edit files in `data/apps/` or `data/deals.json` and run `npm run build`.*
+*Auto-generated from `data/` on 2026-12-21. Edit files in `data/apps/` or `data/deals.json` and run `npm run build`.*
