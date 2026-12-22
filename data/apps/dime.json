@@ -35,7 +35,7 @@
       "storePrice": 0,
       "formattedPrice": "Free",
       "rating": 4.82,
-      "ratingCount": 513,
+      "ratingCount": 517,
       "version": "3.2.3",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ff/1b/07/ff1b0736-32e4-cfb6-bfe8-ca89d76d8830/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/256x256bb.jpg",
       "screenshots": [
@@ -49,6 +49,6 @@
     "directUrl": null
   },
   "addedAt": "2026-12-08",
-  "verifiedAt": "2026-12-21",
+  "verifiedAt": "2026-12-22",
   "featured": false
 }

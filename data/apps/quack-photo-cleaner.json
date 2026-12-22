@@ -35,8 +35,8 @@
       "kind": "software",
       "storePrice": 0,
       "formattedPrice": "Free",
-      "rating": 4.93,
-      "ratingCount": 167,
+      "rating": 4.94,
+      "ratingCount": 172,
       "version": "1.5",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f5/8b/8f/f58b8f6a-f56e-afaa-cca2-557e8b702bdd/QuackIcon-0-0-1x_U007ephone-0-1-sRGB-85-220.png/256x256bb.jpg",
       "screenshots": [
@@ -49,5 +49,5 @@
     "directUrl": null
   },
   "addedAt": "2026-12-08",
-  "verifiedAt": "2026-12-21"
+  "verifiedAt": "2026-12-22"
 }
