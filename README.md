@@ -83,7 +83,7 @@ curl -s https://appsyouown.com/deals.xml
 
 ## Active Deals & Price Drops
 
-No verified active deals right now (last checked 2026-12-22). Our automated daily radar monitors App Store price drops, r/AppHookup, r/iosapps, and indie submissions. [Submit a verified lifetime deal or Offer Code](https://github.com/appsyouown/apps-you-own/issues/new?template=submit-deal.yml).
+No verified active deals right now (last checked 2026-12-23). Our automated daily radar monitors App Store price drops, r/AppHookup, r/iosapps, and indie submissions. [Submit a verified lifetime deal or Offer Code](https://github.com/appsyouown/apps-you-own/issues/new?template=submit-deal.yml).
 
 ## Categories
 
@@ -205,9 +205,9 @@ Illustration studios, photo editors, sheet music readers, and music players buil
 | [**Darkroom**](https://appsyouown.com/app/darkroom) | Lifetime Option (Free · $74.99 lifetime) | iOS, iPadOS, macOS | Fast native photo and video color-grading studio wired directly into Apple Photos with Forever unlock. |
 | [**Lumy**](https://appsyouown.com/app/lumy) | Pay Once ($9.99 one-time) | iOS, iPadOS, macOS, watchOS | Golden hour, blue hour, sun azimuth, and moonrise planner for photographers and filmmakers. |
 | [**Freeform**](https://appsyouown.com/app/freeform) | Free Forever (Free forever) | iOS, iPadOS, macOS | Infinite Apple-native whiteboard canvas for moodboards, diagrams, and Apple Pencil brainstorming. |
-| [**Kino**](https://appsyouown.com/app/kino) | Pay Once ($9.99 one-time) | iOS, iPadOS | Pro cinema video camera for iPhone with instant LUT grades and manual controls for $9.99 once. |
-| [**Procreate Pocket**](https://appsyouown.com/app/procreate-pocket) | Pay Once ($5.99 one-time) | iOS, iPadOS | Full-featured Procreate illustration engine scaled for sketching on iPhone, paid once. |
 | [**Snapseed**](https://appsyouown.com/app/snapseed) | Free Forever (Free forever) | iOS, iPadOS, Android | Full-featured RAW photo editor with selective masking and healing tools completely free. |
+| [**Procreate Pocket**](https://appsyouown.com/app/procreate-pocket) | Pay Once ($5.99 one-time) | iOS, iPadOS | Full-featured Procreate illustration engine scaled for sketching on iPhone, paid once. |
+| [**Kino**](https://appsyouown.com/app/kino) | Pay Once ($9.99 one-time) | iOS, iPadOS | Pro cinema video camera for iPhone with instant LUT grades and manual controls for $9.99 once. |
 | [**Marvis Pro**](https://appsyouown.com/app/marvis-pro) | Pay Once ($11.99 one-time) | iOS, iPadOS | Deeply customizable Apple Music and local library client with smart rules and Last.fm scrobbling. |
 | [**Halide Mark III**](https://appsyouown.com/app/halide-mark-iii) | Lifetime Option (Free · $59.99 lifetime) | iOS, iPadOS | Pro manual RAW and Process Zero iPhone camera with an explicit one-time lifetime buyout. |
 | [**Pixelmator Classic**](https://appsyouown.com/app/pixelmator-classic-ios) | Pay Once ($9.99 one-time) | iOS, iPadOS | Layer-based image editor and retouching studio for iPhone and iPad for a single $9.99 buy. |
@@ -293,4 +293,4 @@ Offline maps, sun trackers, media logs, journals, and travel tools free from sub
   </a>
 </details>
 
-*Auto-generated from `data/` on 2026-12-22. Edit files in `data/apps/` or `data/deals.json` and run `npm run build`.*
+*Auto-generated from `data/` on 2026-12-23. Edit files in `data/apps/` or `data/deals.json` and run `npm run build`.*

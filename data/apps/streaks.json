@@ -37,7 +37,7 @@
       "storePrice": 5.99,
       "formattedPrice": "$5.99",
       "rating": 4.81,
-      "ratingCount": 27360,
+      "ratingCount": 27363,
       "version": "11.6.4",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/55/e7/68/55e768da-7213-b686-6bb3-9eda062a920d/orange_normal-0-0-1x_U007epad-0-1-0-85-220.png/256x256bb.jpg",
       "screenshots": [
@@ -51,6 +51,6 @@
     "directUrl": null
   },
   "addedAt": "2026-12-08",
-  "verifiedAt": "2026-12-22",
+  "verifiedAt": "2026-12-23",
   "featured": true
 }

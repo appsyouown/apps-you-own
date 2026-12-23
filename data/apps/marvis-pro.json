@@ -34,8 +34,8 @@
       "kind": "software",
       "storePrice": 11.99,
       "formattedPrice": "$11.99",
-      "rating": 4.75,
-      "ratingCount": 1293,
+      "rating": 4.76,
+      "ratingCount": 1294,
       "version": "11.2.1",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0e/2e/e9/0e2ee9e9-238d-341c-cbbc-e2c17f8df3fa/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/256x256bb.jpg",
       "screenshots": [
@@ -49,6 +49,6 @@
     "directUrl": null
   },
   "addedAt": "2026-12-08",
-  "verifiedAt": "2026-12-22",
+  "verifiedAt": "2026-12-23",
   "featured": false
 }

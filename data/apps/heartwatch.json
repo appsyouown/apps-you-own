@@ -35,7 +35,7 @@
       "storePrice": 8.99,
       "formattedPrice": "$8.99",
       "rating": 4.68,
-      "ratingCount": 13662,
+      "ratingCount": 13663,
       "version": "4.12",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3c/74/18/3c7418cd-251e-6bd5-b6ab-0cab1885cc12/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/256x256bb.jpg",
       "screenshots": [
@@ -49,6 +49,6 @@
     "directUrl": null
   },
   "addedAt": "2026-12-08",
-  "verifiedAt": "2026-12-22",
+  "verifiedAt": "2026-12-23",
   "featured": false
 }

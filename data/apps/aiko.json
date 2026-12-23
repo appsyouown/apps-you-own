@@ -38,7 +38,7 @@
       "rating": 4.7,
       "ratingCount": 351,
       "version": "1.11.1",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b6/7a/df/b67adf6a-68d2-36cd-f8af-6a64ed2f3b73/AppIcon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.jpg",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3b/0e/11/3b0e113d-5586-dec4-7563-b41aa6921009/AppIcon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.jpg",
       "screenshots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/51/66/5c/51665ca0-9be6-5f64-4863-3c5b438c0e71/11d4e44f-588a-4782-9d4b-01e221af2656_Simulator_Screen_Shot_-_iPhone_8_Plus_-_2023-03-03_at_01.45.13.png/392x696bb.png",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/d4/fe/c4/d4fec4d1-43e2-68a3-d07c-3cf47d5e8170/8ff55810-9dd9-418e-bd83-23f161a35fc9_Simulator_Screen_Shot_-_iPhone_8_Plus_-_2023-03-03_at_01.46.53.png/392x696bb.png"
@@ -48,6 +48,6 @@
     "directUrl": null
   },
   "addedAt": "2026-12-08",
-  "verifiedAt": "2026-12-22",
+  "verifiedAt": "2026-12-23",
   "featured": false
 }
