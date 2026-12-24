@@ -36,9 +36,9 @@
       "storePrice": 9.99,
       "formattedPrice": "$9.99",
       "rating": 4.72,
-      "ratingCount": 655,
-      "version": "4.2",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/25/19/6f/25196fc8-316e-e640-9183-0dd6d7a61fd9/AppIcon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.jpg",
+      "ratingCount": 654,
+      "version": "4.2.1",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a6/80/43/a68043fd-d4ca-0854-4ca4-14ad2aa4abfc/AppIcon-0-0-1x_U007epad-0-1-85-220.png/256x256bb.jpg",
       "screenshots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c1/87/de/c187de84-b658-35f3-d582-04ba2003a9dd/iphone-appstore-01.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0d/1f/87/0d1f87a5-821a-7be6-1aab-d1ccd0c4a1f2/iphone-appstore-02.png/320x480bb.jpg",
@@ -50,6 +50,6 @@
     "directUrl": null
   },
   "addedAt": "2026-12-08",
-  "verifiedAt": "2026-12-23",
+  "verifiedAt": "2026-12-24",
   "featured": false
 }

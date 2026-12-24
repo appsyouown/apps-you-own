@@ -37,20 +37,20 @@
       "storePrice": 1.99,
       "formattedPrice": "$1.99",
       "rating": 4.71,
-      "ratingCount": 1955,
-      "version": "4.1",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/60/11/ce/6011ced1-3446-2514-0424-1d138dfb4d01/calzy_v3-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/256x256bb.jpg",
+      "ratingCount": 1958,
+      "version": "4.1.1",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/39/47/c4/3947c4f0-953e-d302-9469-404cd6da37d4/calzy_v3-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/256x256bb.jpg",
       "screenshots": [
-        "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/60/7e/8f/607e8f64-b445-f6d1-9baf-1154f6dc0254/8de63a39-ed0d-4373-aa13-9de27e808587_01_APP_IPHONE_55.png/392x696bb.png",
-        "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/68/6f/9e/686f9ecd-1e42-9fac-fdc8-6680ef673d27/b526234f-f077-4e40-b679-a88a6045c72a_02_APP_IPHONE_55.png/392x696bb.png",
-        "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6e/3c/40/6e3c40c0-7d24-7af5-e0a4-d8e2a5d7bcc9/5a75e6b4-f3db-4646-bcd1-d00de4c55269_03_APP_IPHONE_55.png/392x696bb.png",
-        "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3e/3e/69/3e3e69ee-b091-e105-3312-8e6d6d8fc07b/2ca664b5-f2a7-4559-90dc-2f1dd8527c50_04_APP_IPHONE_55.png/392x696bb.png"
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/27/8e/fc/278efca8-a706-22d3-b7da-755afe92f90a/8de63a39-ed0d-4373-aa13-9de27e808587_01_APP_IPHONE_55.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b3/62/21/b362217c-22a8-8d12-34d1-19865a227ec4/b526234f-f077-4e40-b679-a88a6045c72a_02_APP_IPHONE_55.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/37/e7/9d/37e79d65-8790-3d10-b0eb-bca2eee8ebd0/5a75e6b4-f3db-4646-bcd1-d00de4c55269_03_APP_IPHONE_55.png/392x696bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1f/08/f1/1f08f190-ed06-adb8-0bcd-cc8f9535a328/2ca664b5-f2a7-4559-90dc-2f1dd8527c50_04_APP_IPHONE_55.png/392x696bb.png"
       ]
     },
     "googlePlay": null,
     "directUrl": null
   },
   "addedAt": "2026-12-08",
-  "verifiedAt": "2026-12-23",
+  "verifiedAt": "2026-12-24",
   "featured": false
 }

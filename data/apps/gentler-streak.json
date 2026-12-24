@@ -36,20 +36,20 @@
       "storePrice": 0,
       "formattedPrice": "Free",
       "rating": 4.71,
-      "ratingCount": 8980,
-      "version": "6.1.1",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/24/e0/80/24e0800d-e9f8-cca1-bf1a-c36576c45b3d/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-85-220.png/256x256bb.jpg",
+      "ratingCount": 8984,
+      "version": "6.2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/04/25/b5/0425b5c5-d749-f07d-1fc1-71d939335cbc/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-85-220.png/256x256bb.jpg",
       "screenshots": [
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/13/31/9a/13319aab-6044-e9db-84b4-bd70b88cb010/product_page_alt_1_iphone_1@3x.png/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/57/f9/f9/57f9f963-0094-fe4e-28c0-c629114c546c/product_page_alt_1_iphone_2@3x.png/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2a/86/50/2a8650f1-2e59-294a-4bda-1b8bc7ac5ae4/product_page_alt_1_iphone_3@3x.png/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c3/eb/0c/c3eb0cb0-6412-ac95-8ef1-13bc75d8866a/product_page_alt_1_iphone_4@3x.png/320x480bb.jpg"
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/07/ad/78/07ad78ce-c46b-7b2f-e43a-c5ad5425c03a/product_page_alt_1_iphone_1@3x.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ce/9e/22/ce9e22ca-2c93-2cc9-1068-f2c444e13a68/product_page_alt_1_iphone_2@3x.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c0/43/7d/c0437dda-d425-2432-f640-be4b1018df38/product_page_alt_1_iphone_3@3x.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/55/6d/08/556d080e-4aed-4065-e4d0-dfd9ce108418/product_page_alt_1_iphone_4@3x.png/320x480bb.jpg"
       ]
     },
     "googlePlay": null,
     "directUrl": null
   },
   "addedAt": "2026-12-08",
-  "verifiedAt": "2026-12-23",
+  "verifiedAt": "2026-12-24",
   "featured": false
 }
