@@ -36,10 +36,10 @@
       "kind": "software",
       "storePrice": 9.99,
       "formattedPrice": "$9.99",
-      "rating": 4.81,
-      "ratingCount": 2533,
-      "version": "2026.2.5",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/73/51/e7/7351e73a-2d35-56be-35a9-0715cec3a5f9/lumy_v1-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/256x256bb.jpg",
+      "rating": 4.82,
+      "ratingCount": 2540,
+      "version": "2026.2.6",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c6/fc/af/c6fcafbb-1852-90ce-73bd-09bbbb91a465/lumy_v2-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/256x256bb.jpg",
       "screenshots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d3/81/ff/d381ff02-5c70-1f03-b737-e760893b4a24/01_APP_IPHONE_67.png/320x480bb.jpg",
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ce/69/9c/ce699cdb-6980-ac3a-4a48-87c17587f033/03_APP_IPHONE_65.png/320x480bb.jpg",
@@ -51,6 +51,6 @@
     "directUrl": null
   },
   "addedAt": "2026-12-08",
-  "verifiedAt": "2026-12-26",
+  "verifiedAt": "2026-12-27",
   "featured": false
 }

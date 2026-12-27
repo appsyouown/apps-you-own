@@ -37,9 +37,9 @@
       "storePrice": 1.99,
       "formattedPrice": "$1.99",
       "rating": 4.7,
-      "ratingCount": 1959,
-      "version": "4.1.1",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/39/47/c4/3947c4f0-953e-d302-9469-404cd6da37d4/calzy_v3-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/256x256bb.jpg",
+      "ratingCount": 1961,
+      "version": "4.1.2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ab/2d/f6/ab2df60d-d842-78a7-339f-5d8f88ed20dc/calzy_v9-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/256x256bb.jpg",
       "screenshots": [
         "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/27/8e/fc/278efca8-a706-22d3-b7da-755afe92f90a/8de63a39-ed0d-4373-aa13-9de27e808587_01_APP_IPHONE_55.png/392x696bb.png",
         "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b3/62/21/b362217c-22a8-8d12-34d1-19865a227ec4/b526234f-f077-4e40-b679-a88a6045c72a_02_APP_IPHONE_55.png/392x696bb.png",
@@ -51,6 +51,6 @@
     "directUrl": null
   },
   "addedAt": "2026-12-08",
-  "verifiedAt": "2026-12-26",
+  "verifiedAt": "2026-12-27",
   "featured": false
 }

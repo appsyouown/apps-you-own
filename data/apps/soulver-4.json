@@ -36,7 +36,7 @@
       "storePrice": 0,
       "formattedPrice": "Free",
       "rating": 4.89,
-      "ratingCount": 442,
+      "ratingCount": 443,
       "version": "4.0.6",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0c/1d/3e/0c1d3eea-98b6-a546-4f07-a9659d7eb4b8/Soulver-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/256x256bb.jpg",
       "screenshots": [
@@ -50,6 +50,6 @@
     "directUrl": null
   },
   "addedAt": "2026-12-08",
-  "verifiedAt": "2026-12-26",
+  "verifiedAt": "2026-12-27",
   "featured": true
 }
