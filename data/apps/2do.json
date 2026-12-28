@@ -36,19 +36,19 @@
       "storePrice": 9.99,
       "formattedPrice": "$9.99",
       "rating": 4.9,
-      "ratingCount": 229,
-      "version": "4.3.9",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/59/26/23/592623b7-20b3-5007-8792-1d99b5c52972/Icon2Do-0-0-1x_U007ephone-0-1-0-85-220.png/256x256bb.jpg",
+      "ratingCount": 231,
+      "version": "4.4.0",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ea/71/34/ea7134b1-f935-eb82-2a43-21ab3fccce36/Icon2Do-0-0-1x_U007ephone-0-1-0-85-220.png/256x256bb.jpg",
       "screenshots": [
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2c/ba/9c/2cba9c0d-025f-c57e-b18d-22499e47853d/iphone-01-day.png/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/11/07/2c/11072ce7-fe58-2fb7-6693-12b7ea83d940/iphone-board-view.png/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2c/bf/7d/2cbf7df0-a657-93ed-1708-a24e799fde13/iphone-02-projects.png/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/15/c4/37/15c437ae-5edc-9d6c-8e18-c3562a0c236a/iphone-03-details.png/320x480bb.jpg"
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/42/d2/3b/42d23bda-1ff1-7e27-4d29-e0a47acbb680/iphone-01-day.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5e/21/41/5e214173-86f7-a44f-74f5-37d826190f81/iphone-board-view.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c6/e4/f6/c6e4f60f-66c5-8c01-6ab2-7b6c8ba953e5/iphone-02-projects.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/00/63/cd/0063cd8e-6d6e-122c-a3c4-792e0700eda4/iphone-03-details.png/320x480bb.jpg"
       ]
     },
     "googlePlay": null,
     "directUrl": null
   },
   "addedAt": "2026-12-08",
-  "verifiedAt": "2026-12-27"
+  "verifiedAt": "2026-12-28"
 }
