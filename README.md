@@ -83,7 +83,7 @@ curl -s https://appsyouown.com/deals.xml
 
 ## Active Deals & Price Drops
 
-No verified active deals right now (last checked 2026-12-28). Our automated daily radar monitors App Store price drops, r/AppHookup, r/iosapps, and indie submissions. [Submit a verified lifetime deal or Offer Code](https://github.com/appsyouown/apps-you-own/issues/new?template=submit-deal.yml).
+No verified active deals right now (last checked 2026-12-29). Our automated daily radar monitors App Store price drops, r/AppHookup, r/iosapps, and indie submissions. [Submit a verified lifetime deal or Offer Code](https://github.com/appsyouown/apps-you-own/issues/new?template=submit-deal.yml).
 
 ## Categories
 
@@ -253,8 +253,8 @@ Password managers, Safari blockers, calculators, local file sharing, and macOS p
 | [**Tailscale**](https://appsyouown.com/app/tailscale) | Free Forever (Free forever) | iOS, iPadOS, macOS, Android, Windows | Zero-config WireGuard mesh VPN connecting your personal Apple and home devices free. |
 | [**Ente Auth**](https://appsyouown.com/app/ente-auth) | Free Forever (Free & open-source) | iOS, iPadOS, macOS, Android, Windows, Web | Free, open-source 2FA authenticator with end-to-end encrypted cloud backup across every device. |
 | [**Quack Photo Cleaner**](https://appsyouown.com/app/quack-photo-cleaner) | Free Forever (Free forever) | iOS, iPadOS | Offline swipe-to-clean iPhone photo library declutterer completely free with zero subscriptions. |
-| [**SimpleX Chat**](https://appsyouown.com/app/simplex-chat) | Free Forever (Free forever) | iOS, iPadOS, macOS, Android | Open-source private messenger with zero user IDs, no phone number required, and free use. |
 | [**Selects Photo Cleaner**](https://appsyouown.com/app/selects-photo-cleaner) | Free Forever (Free forever) | iOS, iPadOS | Smart photoshoot grouping and swipe curation for your Apple Photos library, 100% free. |
+| [**SimpleX Chat**](https://appsyouown.com/app/simplex-chat) | Free Forever (Free forever) | iOS, iPadOS, macOS, Android | Open-source private messenger with zero user IDs, no phone number required, and free use. |
 | [**DaisyDisk**](https://appsyouown.com/app/daisydisk) ★ | Pay Once ($9.99 one-time) | macOS | Interactive sunburst disk analyzer for macOS that finds hidden gigabytes in seconds. |
 
 ## Lifestyle & Media
@@ -293,4 +293,4 @@ Offline maps, sun trackers, media logs, journals, and travel tools free from sub
   </a>
 </details>
 
-*Auto-generated from `data/` on 2026-12-28. Edit files in `data/apps/` or `data/deals.json` and run `npm run build`.*
+*Auto-generated from `data/` on 2026-12-29. Edit files in `data/apps/` or `data/deals.json` and run `npm run build`.*

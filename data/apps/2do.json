@@ -35,8 +35,8 @@
       "kind": "software",
       "storePrice": 9.99,
       "formattedPrice": "$9.99",
-      "rating": 4.9,
-      "ratingCount": 231,
+      "rating": 4.89,
+      "ratingCount": 235,
       "version": "4.4.0",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ea/71/34/ea7134b1-f935-eb82-2a43-21ab3fccce36/Icon2Do-0-0-1x_U007ephone-0-1-0-85-220.png/256x256bb.jpg",
       "screenshots": [
@@ -50,5 +50,5 @@
     "directUrl": null
   },
   "addedAt": "2026-12-08",
-  "verifiedAt": "2026-12-28"
+  "verifiedAt": "2026-12-29"
 }
