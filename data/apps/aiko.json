@@ -18,9 +18,9 @@
   ],
   "pricing": {
     "model": "pay-once",
-    "label": "$24.00 one-time",
-    "upfrontPrice": 24,
-    "lifetimePrice": 24,
+    "label": "$26.00 one-time",
+    "upfrontPrice": 26,
+    "lifetimePrice": 26,
     "subscriptionPrice": null,
     "notes": "Single $24.00 universal purchase across iPhone, iPad, and Mac. Unlimited offline transcriptions, zero API subscription."
   },
@@ -33,8 +33,8 @@
       "bundleId": "com.sindresorhus.Aiko",
       "url": "https://apps.apple.com/us/app/aiko/id1672085276",
       "kind": "software",
-      "storePrice": 24,
-      "formattedPrice": "$24.00",
+      "storePrice": 26,
+      "formattedPrice": "$26.00",
       "rating": 4.7,
       "ratingCount": 351,
       "version": "1.11.1",
@@ -48,6 +48,6 @@
     "directUrl": null
   },
   "addedAt": "2026-12-08",
-  "verifiedAt": "2026-12-29",
+  "verifiedAt": "2026-12-30",
   "featured": false
 }

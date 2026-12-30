@@ -83,7 +83,7 @@ curl -s https://appsyouown.com/deals.xml
 
 ## Active Deals & Price Drops
 
-No verified active deals right now (last checked 2026-12-29). Our automated daily radar monitors App Store price drops, r/AppHookup, r/iosapps, and indie submissions. [Submit a verified lifetime deal or Offer Code](https://github.com/appsyouown/apps-you-own/issues/new?template=submit-deal.yml).
+No verified active deals right now (last checked 2026-12-30). Our automated daily radar monitors App Store price drops, r/AppHookup, r/iosapps, and indie submissions. [Submit a verified lifetime deal or Offer Code](https://github.com/appsyouown/apps-you-own/issues/new?template=submit-deal.yml).
 
 ## Categories
 
@@ -247,7 +247,7 @@ Password managers, Safari blockers, calculators, local file sharing, and macOS p
 | [**Wipr 2**](https://appsyouown.com/app/wipr-2) | Pay Once ($4.99 one-time) | iOS, iPadOS, macOS | Set-and-forget Safari ad, tracker, and cookie-banner blocker across iPhone, iPad, and Mac. |
 | [**Yoink**](https://appsyouown.com/app/yoink) | Pay Once ($5.99 one-time) | iOS, iPadOS, macOS | Temporary drag-and-drop shelf and clipboard history manager for moving files smoothly across apps. |
 | [**Vinegar**](https://appsyouown.com/app/vinegar) | Pay Once ($1.99 one-time) | iOS, iPadOS, macOS | Safari extension that replaces the bloated YouTube player with native HTML5, PiP, and background audio. |
-| [**Aiko**](https://appsyouown.com/app/aiko) | Pay Once ($24.00 one-time) | iOS, iPadOS, macOS | 100% on-device Whisper speech-to-text transcription across 100 languages with zero cloud fees. |
+| [**Aiko**](https://appsyouown.com/app/aiko) | Pay Once ($26.00 one-time) | iOS, iPadOS, macOS | 100% on-device Whisper speech-to-text transcription across 100 languages with zero cloud fees. |
 | [**LocalSend**](https://appsyouown.com/app/localsend) ★ | Free Forever (Free & open-source) | iOS, iPadOS, macOS, Android, Windows | Free, open-source AirDrop alternative that transfers files locally across Apple, Windows, and Android. |
 | [**Actions**](https://appsyouown.com/app/actions-shortcuts) | Free Forever (Free & open-source) | iOS, iPadOS, macOS | Free, open-source pack of 100+ missing utility actions for Apple Shortcuts across iOS and Mac. |
 | [**Tailscale**](https://appsyouown.com/app/tailscale) | Free Forever (Free forever) | iOS, iPadOS, macOS, Android, Windows | Zero-config WireGuard mesh VPN connecting your personal Apple and home devices free. |
@@ -293,4 +293,4 @@ Offline maps, sun trackers, media logs, journals, and travel tools free from sub
   </a>
 </details>
 
-*Auto-generated from `data/` on 2026-12-29. Edit files in `data/apps/` or `data/deals.json` and run `npm run build`.*
+*Auto-generated from `data/` on 2026-12-30. Edit files in `data/apps/` or `data/deals.json` and run `npm run build`.*
