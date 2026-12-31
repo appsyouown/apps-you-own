@@ -35,20 +35,20 @@
       "storePrice": 0,
       "formattedPrice": "Free",
       "rating": 4.83,
-      "ratingCount": 560,
-      "version": "3.2.4",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3e/ad/61/3ead6133-4cab-227e-e785-b7cdfe97ceba/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/256x256bb.jpg",
+      "ratingCount": 566,
+      "version": "3.2.5",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d2/c4/21/d2c42117-261a-7650-7e1d-a8cc0f664b45/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/256x256bb.jpg",
       "screenshots": [
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e3/e3/01/e3e301e8-b10f-2576-7889-22a43a05a2ef/01-hero-left-1206x2622.png/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ff/c3/a5/ffc3a563-ecd7-d91a-81fd-fa5ca8dd609a/02-hero-right-1206x2622.png/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/30/4d/f4/304df431-e713-6599-0593-e8d32c8454ac/03-input-1206x2622.png/320x480bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6c/1c/23/6c1c2361-e0b4-65e5-33a1-914f363df668/04-charts-1206x2622.png/320x480bb.jpg"
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c8/5c/2c/c85c2cb8-248b-772e-ccce-0be887f5bb8c/01-hero-left-1206x2622.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f7/af/5b/f7af5bb5-7b15-6ffb-1a4d-b971f1a84b28/02-hero-right-1206x2622.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/31/55/b3/3155b3fc-bc31-7664-3da2-0307805ff597/03-input-1206x2622.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/89/18/61/891861d7-dc95-6fbc-a630-c3e042373d35/04-charts-1206x2622.png/320x480bb.jpg"
       ]
     },
     "googlePlay": null,
     "directUrl": null
   },
   "addedAt": "2026-12-08",
-  "verifiedAt": "2026-12-30",
+  "verifiedAt": "2026-12-31",
   "featured": false
 }
